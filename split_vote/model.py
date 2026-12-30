@@ -16,7 +16,7 @@ MODEL = "claude-sonnet-5"  # training data ends January 2026, before the test vo
 EFFORT = "medium"
 CALLS = Path(__file__).parent.parent / "data" / "calls"
 WAIT = 5
-_gate = threading.Semaphore(8)  # calls at once, across everything
+_gate = threading.Semaphore(16)  # calls at once, across everything
 VOTE = {
     "type": "object",
     "properties": {

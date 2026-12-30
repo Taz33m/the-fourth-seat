@@ -95,7 +95,7 @@ def run_cases(cases: list[Case], rows: list) -> dict[str, dict[str, Outcome]]:
         asked = six(packet, MODEL, saving=True)
         return c.case_id, {"six": asked, "one": one(asked), "board": board(packet, MODEL)}
 
-    with ThreadPoolExecutor(4) as pool:
+    with ThreadPoolExecutor(8) as pool:
         for i, (cid, got) in enumerate(pool.map(go, cases), 1):
             for name, o in got.items():
                 out[name][cid] = o
