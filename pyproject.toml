@@ -3,7 +3,10 @@ name = "split-vote"
 version = "0.1.0"
 description = "An AI board that votes by NBIM's public rules and hands splits to a person"
 requires-python = ">=3.12"
-dependencies = ["beautifulsoup4>=4.12"]
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "lxml>=6.2.1",
+]
 
 [project.scripts]
 board = "split_vote.cli:main_exit"
