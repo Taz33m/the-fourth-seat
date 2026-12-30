@@ -5,6 +5,7 @@ import json
 import re
 import subprocess
 import tempfile
+import threading
 import time
 from dataclasses import dataclass
 from pathlib import Path
@@ -14,6 +15,7 @@ MODEL = "claude-sonnet-5"  # training data ends January 2026, before the test vo
 EFFORT = "medium"
 CALLS = Path(__file__).parent.parent / "data" / "calls"
 WAIT = 5
+_gate = threading.Semaphore(8)  # calls at once, across everything
 VOTE = {
     "type": "object",
     "properties": {
@@ -90,7 +92,8 @@ def _call(system: str, user: str, model: str, tag: str, schema: dict) -> dict:
         if attempt:
             time.sleep(WAIT * attempt)
         try:
-            result = _attempt(system, user, model, schema)
+            with _gate:
+                result = _attempt(system, user, model, schema)
         except UsageLimit:
             raise
         except (ValueError, KeyError, TypeError, subprocess.TimeoutExpired) as e:
