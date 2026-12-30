@@ -1,0 +1,202 @@
+[
+ {
+  "ticker": "COST",
+  "company": "Costco",
+  "met_in_2026": "2026-01-15"
+ },
+ {
+  "ticker": "DHI",
+  "company": "D. R. Horton",
+  "met_in_2026": "2026-01-15"
+ },
+ {
+  "ticker": "MU",
+  "company": "Micron Technology",
+  "met_in_2026": "2026-01-15"
+ },
+ {
+  "ticker": "INTU",
+  "company": "Intuit",
+  "met_in_2026": "2026-01-22"
+ },
+ {
+  "ticker": "JBL",
+  "company": "Jabil",
+  "met_in_2026": "2026-01-22"
+ },
+ {
+  "ticker": "BDX",
+  "company": "Becton Dickinson",
+  "met_in_2026": "2026-01-27"
+ },
+ {
+  "ticker": "HRL",
+  "company": "Hormel Foods",
+  "met_in_2026": "2026-01-27"
+ },
+ {
+  "ticker": "V",
+  "company": "Visa Inc.",
+  "met_in_2026": "2026-01-27"
+ },
+ {
+  "ticker": "APD",
+  "company": "Air Products",
+  "met_in_2026": "2026-01-28"
+ },
+ {
+  "ticker": "BEN",
+  "company": "Franklin Resources",
+  "met_in_2026": "2026-02-03"
+ },
+ {
+  "ticker": "EMR",
+  "company": "Emerson Electric",
+  "met_in_2026": "2026-02-03"
+ },
+ {
+  "ticker": "ATO",
+  "company": "Atmos Energy",
+  "met_in_2026": "2026-02-04"
+ },
+ {
+  "ticker": "TSN",
+  "company": "Tyson Foods",
+  "met_in_2026": "2026-02-05"
+ },
+ {
+  "ticker": "ROK",
+  "company": "Rockwell Automation",
+  "met_in_2026": "2026-02-10"
+ },
+ {
+  "ticker": "PTC",
+  "company": "PTC Inc.",
+  "met_in_2026": "2026-02-11"
+ },
+ {
+  "ticker": "RJF",
+  "company": "Raymond James Financial",
+  "met_in_2026": "2026-02-19"
+ },
+ {
+  "ticker": "AAPL",
+  "company": "Apple Inc.",
+  "met_in_2026": "2026-02-24"
+ },
+ {
+  "ticker": "DE",
+  "company": "Deere & Company",
+  "met_in_2026": "2026-02-25"
+ },
+ {
+  "ticker": "NDSN",
+  "company": "Nordson Corporation",
+  "met_in_2026": "2026-03-02"
+ },
+ {
+  "ticker": "FICO",
+  "company": "Fair Isaac",
+  "met_in_2026": "2026-03-04"
+ },
+ {
+  "ticker": "COR",
+  "company": "Cencora",
+  "met_in_2026": "2026-03-05"
+ },
+ {
+  "ticker": "TDG",
+  "company": "TransDigm Group",
+  "met_in_2026": "2026-03-05"
+ },
+ {
+  "ticker": "ADI",
+  "company": "Analog Devices",
+  "met_in_2026": "2026-03-11"
+ },
+ {
+  "ticker": "AMAT",
+  "company": "Applied Materials",
+  "met_in_2026": "2026-03-12"
+ },
+ {
+  "ticker": "FFIV",
+  "company": "F5, Inc.",
+  "met_in_2026": "2026-03-12"
+ },
+ {
+  "ticker": "QCOM",
+  "company": "Qualcomm",
+  "met_in_2026": "2026-03-17"
+ },
+ {
+  "ticker": "A",
+  "company": "Agilent Technologies",
+  "met_in_2026": "2026-03-18"
+ },
+ {
+  "ticker": "DIS",
+  "company": "Walt Disney Company (The)",
+  "met_in_2026": "2026-03-18"
+ },
+ {
+  "ticker": "KEYS",
+  "company": "Keysight Technologies",
+  "met_in_2026": "2026-03-19"
+ },
+ {
+  "ticker": "SBUX",
+  "company": "Starbucks",
+  "met_in_2026": "2026-03-25"
+ },
+ {
+  "ticker": "CIEN",
+  "company": "Ciena",
+  "met_in_2026": "2026-03-26"
+ },
+ {
+  "ticker": "CMC",
+  "company": "Commercial Metals",
+  "met_in_2026": "2026-01-14"
+ },
+ {
+  "ticker": "AYI",
+  "company": "Acuity Inc.[3]",
+  "met_in_2026": "2026-01-21"
+ },
+ {
+  "ticker": "MSM",
+  "company": "MSC Industrial Direct",
+  "met_in_2026": "2026-01-21"
+ },
+ {
+  "ticker": "NJR",
+  "company": "New Jersey Resources",
+  "met_in_2026": "2026-01-21"
+ },
+ {
+  "ticker": "SMG",
+  "company": "Scotts Miracle-Gro Company",
+  "met_in_2026": "2026-01-26"
+ },
+ {
+  "ticker": "VVV",
+  "company": "Valvoline",
+  "met_in_2026": "2026-01-28"
+ },
+ {
+  "ticker": "WWD",
+  "company": "Woodward, Inc.",
+  "met_in_2026": "2026-01-28"
+ },
+ {
+  "ticker": "POST",
+  "company": "Post Holdings",
+  "met_in_2026": "2026-01-29"
+ },
+ {
+  "ticker": "SR",
+  "company": "Spire",
+  "met_in_2026": "2026-01-29"
+ }
+]
