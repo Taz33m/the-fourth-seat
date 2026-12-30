@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import os
 import re
 import subprocess
 import tempfile
@@ -58,7 +59,7 @@ class Answer:
 
 def _command(system: str, model: str, schema: dict) -> list[str]:
     return [
-        "claude", "-p", "--restricted", "--tools", "", "--no-session-persistence", "--model", model,
+        "claude", "-p", "--restricted", "--strict-mcp-config", "--tools", "", "--no-session-persistence", "--model", model,
         "--effort", EFFORT, "--output-format", "json", "--json-schema", json.dumps(schema), "--system-prompt", system,
     ]  # fmt: skip
 
@@ -100,7 +101,9 @@ def _call(system: str, user: str, model: str, tag: str, schema: dict) -> dict:
             problem = e
             continue
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(result | {"tag": tag, "model": model}))
+        part = path.with_suffix(f".{os.getpid()}-{threading.get_ident()}")  # a stopped run must not leave half a file
+        part.write_text(json.dumps(result | {"tag": tag, "model": model}))
+        part.replace(path)
         return result["output"]
     raise CallFailed(f"{tag}: {problem}")
 

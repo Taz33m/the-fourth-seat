@@ -1,3 +1,4 @@
+import json
 import subprocess
 from datetime import date
 
@@ -7,7 +8,7 @@ from split_vote import run
 from split_vote.nbim import Meeting, Resolution
 from split_vote.run import NotFrozen, check_frozen, eligible, evaluate, headline, sample
 
-from .helpers import outcome
+from .helpers import answers, outcome
 
 SPRING = (date(2026, 4, 1), date(2026, 6, 30))
 
@@ -76,6 +77,15 @@ def repo(tmp_path, monkeypatch):
         else:
             p.mkdir(parents=True, exist_ok=True)
             (p / "company.md").write_text("x")
+    (tmp_path / "votes.jsonl").write_text("one\n")
+    (tmp_path / "proxies").mkdir()
+    (tmp_path / "proxies" / "T1-2026-05-06.txt").write_text("the proxy statement")
+    monkeypatch.setattr(run, "VOTES", tmp_path / "votes.jsonl")
+    monkeypatch.setattr(run, "PROXIES", tmp_path / "proxies")
+    proxies = {"T1-2026-05-06": run.sha256(tmp_path / "proxies" / "T1-2026-05-06.txt")}
+    note = {"votes_sha256": run.sha256(run.VOTES), "proxies_sha256": proxies}
+    (tmp_path / "data/results/sample.json").write_text(json.dumps(note))
+    (tmp_path / ".gitignore").write_text("votes.jsonl\nproxies/\n")
     git("init", "-q")
     git("add", "-A")
     git("commit", "-qm", "x")
@@ -97,18 +107,85 @@ def test_full_run_refuses_changed_prompts(repo):
         check_frozen()
 
 
-def test_freeze_covers_the_voting_record_too(repo, monkeypatch):
+def test_freeze_covers_the_evidence_that_is_too_big_for_git(repo):
     path, git = repo
-    votes_file = path / "votes.jsonl"
-    votes_file.write_text("one\n")
-    monkeypatch.setattr(run, "VOTES", votes_file)
-    (path / "data/results/sample.json").write_text('{"votes_sha256": "%s"}' % run.votes_sha256())
-    git("commit", "-qam", "sample")
     git("tag", "freeze-v1")
-    check_frozen()
-    votes_file.write_text("one\ntwo\n")
-    with pytest.raises(NotFrozen, match="voting record"):
+    for file, words in ((path / "votes.jsonl", "voting record"), (path / "proxies/T1-2026-05-06.txt", "T1-2026-05-06")):
+        before = file.read_text()
+        file.write_text("changed")
+        with pytest.raises(NotFrozen, match=words):
+            check_frozen()
+        file.unlink()
+        with pytest.raises(NotFrozen, match=words):
+            check_frozen()
+        file.write_text(before)
         check_frozen()
+
+
+@pytest.mark.parametrize("name", ["split_vote/run.py", "split_vote/nbim.py", "split_vote/score.py"])
+def test_scoring_and_case_rules_are_frozen_too(repo, name):
+    path, git = repo
+    git("tag", "freeze-v1")
+    (path / name).write_text("changed")
+    with pytest.raises(NotFrozen):
+        check_frozen()
+
+
+def test_freeze_needs_every_piece_in_the_tag(repo):
+    path, git = repo
+    git("rm", "-q", "--cached", "data/results/sample.json")
+    git("commit", "-qm", "forgot the sample")
+    git("tag", "freeze-v1")
+    with pytest.raises(NotFrozen, match="sample.json"):
+        check_frozen()
+
+
+def test_freeze_needs_the_fingerprints(repo):
+    path, git = repo
+    (path / "data/results/sample.json").write_text("{}")
+    git("commit", "-qam", "no fingerprints")
+    git("tag", "freeze-v1")
+    with pytest.raises(NotFrozen, match="fingerprint"):
+        check_frozen()
+
+
+def test_report_is_refused_once_the_scoring_has_changed(repo, capsys):
+    assert run.main(["report"]) == 1 and "Not frozen" in capsys.readouterr().out
+
+
+def test_the_same_ballot_listed_twice_counts_once():
+    # Newmont, 2026-05-12: two meeting ids, one ballot
+    a = (Meeting("1", "Newmont", "NEM", date(2026, 5, 12), "Annual", "United States"), [res("1", "Elect Director A")])
+    b = (Meeting("2", "Newmont", "NEM", date(2026, 5, 12), "Annual", "United States"), [res("1", "Elect Director A")])
+    assert eligible([a, b], *SPRING) == [a]
+
+
+def test_a_run_with_failed_calls_is_not_saved_as_a_result(tmp_path, monkeypatch, capsys):
+    cs = sample(votes(), *SPRING, dissents=2, agreements=4)
+    bad = {c.case_id: outcome(["with"] * 3, case_id=c.case_id) for c in cs}
+    bad[cs[0].case_id].failures = 2
+    good = {c.case_id: outcome(["with"] * 6, case_id=c.case_id, method="six") for c in cs}
+    monkeypatch.setattr(run, "RESULTS", tmp_path)
+    monkeypatch.setattr(run, "load", lambda: [])
+    monkeypatch.setattr(run, "run_cases", lambda cases, rows: {"board": bad, "six": good, "one": good})
+    with pytest.raises(run.CallFailed, match="2 calls failed"):
+        run._run_and_save("full", cs)
+    assert not (tmp_path / "full.json").exists()
+    run._run_and_save("full", cs, accept_failures=True)
+    assert json.loads((tmp_path / "full.json").read_text())["failed_calls"] == 2
+
+
+def test_memory_check_compares_with_always_agree():
+    cs = sample(votes(), *SPRING, dissents=60, agreements=200)
+
+    def says(rule):
+        return {c.case_id: answers([rule(c)])[0] for c in cs}
+
+    guess = run.memory_report(cs, says(lambda c: "against" if c.category == "shareholder" or c.dissent else "with"))
+    assert guess["dissents_called_against"] == "60 of 60" and guess["agreements_called_against"] == "60 of 200"
+    assert guess["beats_always_agree"] is False  # 90 real objections found, 90 real agreements lost
+    assert run.memory_report(cs, says(lambda c: "against" if c.dissent else "with"))["beats_always_agree"] is True
+    assert run.memory_report(cs, says(lambda c: "with"))["beats_always_agree"] is False
 
 
 def test_headline_never_oversells():

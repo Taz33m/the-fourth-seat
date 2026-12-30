@@ -15,7 +15,7 @@ from .fetch import FetchError
 from .methods import Outcome, board, one, six
 from .model import CALLS, MODEL, Answer, CallFailed, UsageLimit, ask
 from .nbim import VOTES, load
-from .packet import NoProxy, build, case_id, proxy_text
+from .packet import PROXIES, NoProxy, build, case_id, proxy_text
 from .score import Case, alarm, catch_rate, checklist_alarm, difference, review_share
 
 ROOT = Path(__file__).parent.parent
@@ -23,6 +23,7 @@ RESULTS = ROOT / "data" / "results"
 TAG = "freeze-v1"
 FROZEN = [
     "prompts", "split_vote/methods.py", "split_vote/packet.py", "split_vote/score.py", "split_vote/model.py",
+    "split_vote/nbim.py", "split_vote/run.py",
     "data/guidelines.txt", "data/results/sample.json",
 ]  # fmt: skip
 SPRING = (date(2026, 4, 1), date(2026, 6, 30))  # the test: after the model's training data ends
@@ -39,11 +40,12 @@ class NotFrozen(Exception):
 
 def eligible(rows: list, start: date, end: date) -> list:
     """Ordinary annual meetings in the window. Proxy fights are left out: they have two ballots."""
-    return [
-        (m, items)
-        for m, items in rows
-        if start <= m.date <= end and "Annual" in m.type and not any(r.vote.lower() == "do not vote" for r in items)
-    ]
+    found = {}
+    for m, items in rows:
+        contested = any(r.vote.lower() == "do not vote" for r in items)
+        if start <= m.date <= end and "Annual" in m.type and not contested:
+            found.setdefault((m.ticker, m.date), (m, items))  # NBIM lists some ballots twice
+    return list(found.values())
 
 
 def sample(rows: list, start: date, end: date, dissents: int, agreements: int, seed: int = 2027) -> list[Case]:
@@ -107,17 +109,26 @@ def check_frozen() -> None:
     done = subprocess.run(["git", "-C", ROOT, "diff", "--quiet", TAG, "--", *FROZEN], capture_output=True, text=True)
     if done.returncode:
         raise NotFrozen(done.stderr.strip() or f"prompts, methods or cases differ from {TAG}")
-    try:
-        expected = json.loads((ROOT / "data/results/sample.json").read_text()).get("votes_sha256")
-    except json.JSONDecodeError:
-        expected = None
-    if expected and expected != votes_sha256():
+    for name in FROZEN:  # git diff says nothing about a file that was never committed
+        if subprocess.run(["git", "-C", ROOT, "cat-file", "-e", f"{TAG}:{name}"], capture_output=True).returncode:
+            raise NotFrozen(f"{name} is not part of {TAG}")
+    note = json.loads((ROOT / "data/results/sample.json").read_text())
+    if not note.get("votes_sha256") or not note.get("proxies_sha256"):
+        raise NotFrozen("the sample has no fingerprint for its evidence")
+    if not _same(VOTES, note["votes_sha256"]):
         raise NotFrozen("the voting record has changed since the cases were drawn")
+    for name, fingerprint in note["proxies_sha256"].items():
+        if not _same(PROXIES / f"{name}.txt", fingerprint):
+            raise NotFrozen(f"the proxy statement for {name} has changed since the cases were drawn")
 
 
-def votes_sha256() -> str:
-    """The past votes shown to the seats are too big for git, so their fingerprint is frozen instead."""
-    return hashlib.sha256(VOTES.read_bytes()).hexdigest()
+def sha256(path: Path) -> str:
+    """The evidence is too big for git, so its fingerprint is frozen instead."""
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _same(path: Path, fingerprint: str) -> bool:
+    return path.exists() and sha256(path) == fingerprint
 
 
 # --- reading the result ----------------------------------------------------------------------
@@ -180,6 +191,21 @@ def memory(cases: list[Case], rows: list) -> dict[str, Answer]:
         return dict(pool.map(go, cases))
 
 
+def memory_report(cases: list[Case], recalled: dict[str, Answer]) -> dict:
+    """Does the model know the answers without evidence? Only if it does better than always saying "with"."""
+
+    def called_against(dissent: bool) -> str:
+        group = [c for c in cases if c.dissent == dissent]
+        return f"{sum(recalled[c.case_id].vote == 'against' for c in group)} of {len(group)}"
+
+    right = sum(c.weight for c in cases if (recalled[c.case_id].vote == "against") == c.dissent)
+    return {
+        "dissents_called_against": called_against(True),
+        "agreements_called_against": called_against(False),
+        "beats_always_agree": right > sum(c.weight for c in cases if not c.dissent) + 1e-6,
+    }
+
+
 # --- commands --------------------------------------------------------------------------------
 
 
@@ -205,9 +231,12 @@ def _draw(name: str, window: tuple[date, date], dissents: int, agreements: int) 
     usable = with_proxies(rows)
     cases = sample(usable, *window, dissents=dissents, agreements=agreements)
     note = {"meetings_in_window": len(rows), "with_a_usable_proxy": len(usable), "window": [str(d) for d in window]}
-    note["votes_sha256"] = votes_sha256()
-    _write(name, note | {"cases": [asdict(c) for c in cases]})
     print(note, dict(Counter("dissent" if c.dissent else c.category for c in cases)))
+    drawn = {c.meeting_id for c in cases}
+    names = sorted(f"{m.ticker}-{m.date}" for m, _ in usable if m.id in drawn)
+    note["votes_sha256"] = sha256(VOTES)
+    note["proxies_sha256"] = {n: sha256(PROXIES / f"{n}.txt") for n in names}
+    _write(name, note | {"cases": [asdict(c) for c in cases]})
     return cases
 
 
@@ -215,10 +244,17 @@ def _spent() -> float:
     return sum(json.loads(p.read_text()).get("cost", 0) for p in CALLS.glob("*.json")) if CALLS.exists() else 0.0
 
 
-def _run_and_save(name: str, cases: list[Case]) -> None:
+def _run_and_save(name: str, cases: list[Case], accept_failures: bool = False) -> None:
     before = _spent()
     results = run_cases(cases, load())
-    _write(name, {"model": MODEL, "outcomes": {k: {c: asdict(o) for c, o in v.items()} for k, v in results.items()}})
+    failed = sum(o.failures for method in ("board", "six") for o in results[method].values())
+    if failed and not accept_failures:
+        raise CallFailed(
+            f"{failed} calls failed, so nothing was saved as a result. If the same calls keep failing, "
+            "add --accept-failures: those cases then count as sent to a person."
+        )
+    outcomes = {k: {c: asdict(o) for c, o in v.items()} for k, v in results.items()}
+    _write(name, {"model": MODEL, "failed_calls": failed, "outcomes": outcomes})
     print(f"list price of new calls: ${_spent() - before:.2f}")
 
 
@@ -226,21 +262,23 @@ def main(argv: list[str]) -> int:
     command = argv[0] if argv else ""
     try:
         if command == "sample":
-            _draw("sample", SPRING, dissents=60, agreements=200)
+            _draw("sample", SPRING, dissents=150, agreements=350)
         elif command == "pilot":
             _run_and_save("pilot", _draw("pilot_sample", WINTER, dissents=10, agreements=10))
         elif command == "full":
             check_frozen()
-            _run_and_save("full", _read_cases("sample"))
+            _run_and_save("full", _read_cases("sample"), accept_failures="--accept-failures" in argv)
         elif command == "memory":
             check_frozen()
             _write("memory", {k: asdict(a) for k, a in memory(_read_cases("sample"), load()).items()})
         elif command == "report":
+            check_frozen()
             cases, results = _read_cases("sample"), _read_outcomes("full")
             report = evaluate(cases, results)
-            recalled = json.loads((RESULTS / "memory.json").read_text())
-            known = {c.case_id for c in cases if c.dissent and recalled[c.case_id]["vote"] == "against"}
-            report["dissents_the_model_may_remember"] = len(known)
+            report["failed_calls"] = json.loads((RESULTS / "full.json").read_text())["failed_calls"]
+            recalled = {k: Answer(**a) for k, a in json.loads((RESULTS / "memory.json").read_text()).items()}
+            report["memory"] = memory_report(cases, recalled)
+            known = {c.case_id for c in cases if c.dissent and recalled[c.case_id].vote == "against"}
             if known:
                 report["without_remembered_cases"] = evaluate([c for c in cases if c.case_id not in known], results)
             _write("report", report)

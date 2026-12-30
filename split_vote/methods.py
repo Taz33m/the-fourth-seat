@@ -22,14 +22,15 @@ class Outcome:
     method: str
     first: list[str]
     final: list[str]
-    trusted: list[bool]  # did each final answer arrive, with a real quote?
+    trusted: list[bool]  # for every call made: did an answer arrive, with a real quote?
     answers: list[Answer] = field(default_factory=list)
     question: str = ""
+    failures: int = 0  # calls that never answered
 
     @property
     def invalid(self) -> bool:
-        """Too shaky to use: at least a third of the final answers failed or misquoted."""
-        return self.trusted.count(False) * 3 >= len(self.trusted)
+        """Too shaky to use: a call failed or misquoted twice. The same rule for every method, over all its calls."""
+        return not all(self.trusted)
 
     @property
     def split(self) -> bool:
@@ -69,6 +70,10 @@ def _round(packet: Packet, users: dict[str, str], model: str, saving: bool = Fal
         return lead + list(pool.map(lambda item: _seat(packet, item[1], model, item[0]), items[len(lead) :]))
 
 
+def _failures(got: list[tuple[Answer, bool]]) -> int:
+    return sum(a.quote == "" for a, _ in got)
+
+
 def _views(answers: list[Answer]) -> str:
     return "\n\n".join(
         f"{seat.capitalize()} seat voted {a.vote} ({a.confidence}% sure).\nArgument: {a.argument}\nQuote: \"{a.quote}\""
@@ -82,10 +87,9 @@ def board(packet: Packet, model: str) -> Outcome:
     first = _round(packet, {f"board-1-{s}": asks[s] for s in SEATS}, model)
     views = _prompt("round2").replace("{views}", _views([a for a, _ in first]))
     final = _round(packet, {f"board-2-{s}": f"{asks[s]}\n\n{views}" for s in SEATS}, model)
-    arrived = [a.quote != "" for a, _ in first]
     return Outcome(
         packet.case_id, "board", [a.vote for a, _ in first], [a.vote for a, _ in final],
-        [ok and came for (_, ok), came in zip(final, arrived)], [a for a, _ in final],
+        [ok for _, ok in first + final], [a for a, _ in final], failures=_failures(first + final),
     )  # fmt: skip
 
 
@@ -94,7 +98,9 @@ def six(packet: Packet, model: str, saving: bool = False) -> Outcome:
     user = f"{_prompt('rules')}\n\n{_prompt('solo')}"
     got = _round(packet, {f"solo-{i}": user for i in range(1, 7)}, model, saving)
     votes = [a.vote for a, _ in got]
-    return Outcome(packet.case_id, "six", votes, votes, [ok for _, ok in got], [a for a, _ in got])
+    return Outcome(
+        packet.case_id, "six", votes, votes, [ok for _, ok in got], [a for a, _ in got], failures=_failures(got)
+    )
 
 
 def one(asked: Outcome) -> Outcome:

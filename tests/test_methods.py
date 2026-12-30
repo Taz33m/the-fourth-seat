@@ -107,13 +107,27 @@ def test_bad_quote_gets_one_retry_then_goes_to_a_person(fake_ask):
     assert board(PACKET, "m").invalid
 
 
-def test_six_asks_are_not_penalised_for_having_more_chances_to_slip(fake_ask):
-    # one bad seat in three sends a case to a person, so it takes two bad answers in six
-    slip = {f"solo-{i}{s}": BAD for i in (2,) for s in ("", "-requote")}
-    fake_ask.quotes = slip
-    assert six(PACKET, "m").invalid is False
-    fake_ask.quotes = slip | {"solo-5": BAD, "solo-5-requote": BAD}
-    assert six(PACKET, "m").invalid is True
+@pytest.mark.parametrize("tag", ["board-1-rulebook", "board-2-company", "solo-4"])
+@pytest.mark.parametrize("how", ["misquote", "failed call"])
+def test_one_bad_answer_in_six_calls_counts_the_same_for_board_and_six(fake_ask, tag, how):
+    if how == "misquote":
+        fake_ask.quotes = {tag: BAD, f"{tag}-requote": BAD}
+    else:
+        fake_ask.fail = {tag}
+    b, s = board(PACKET, "m"), six(PACKET, "m")
+    hit, clean = (b, s) if tag.startswith("board") else (s, b)
+    assert hit.invalid and hit.decision == "person" and not clean.invalid
+    assert (hit.failures, clean.failures) == (int(how == "failed call"), 0)
+    assert len(b.trusted) == len(s.trusted) == 6
+
+
+def test_reading_advice_is_shared_and_seats_only_get_a_role(fake_ask):
+    # otherwise the board could win on better instructions instead of on arguing
+    board(PACKET, "m")
+    six(PACKET, "m")
+    for hint in ("we will not support", "first line", "deliberately mix", "own history", "counts, dates and percentages"):
+        assert all(hint in c.user for c in fake_ask.calls)
+        assert not any(hint in methods._prompt(p) for p in ("rulebook", "precedent", "company", "solo"))
 
 
 def test_one_is_judged_on_its_own_quote_only(fake_ask):
@@ -193,3 +207,19 @@ def test_ai_votes_alone_only_if_no_seat_ever_objected():
     assert outcome(["with"] * 3).decision == "ai_votes"
     assert outcome(["with"] * 3, first=["with", "against", "with"]).decision == "person"
     assert outcome(["against"] * 3).decision == "person"
+
+
+def test_a_half_written_answer_never_reaches_the_disk(fake_cli, monkeypatch, tmp_path):
+    def cut_off(self, text):
+        raise KeyboardInterrupt
+
+    monkeypatch.setattr("pathlib.Path.replace", cut_off)
+    with pytest.raises(KeyboardInterrupt):
+        ask("s", "u", "m", "t")
+    monkeypatch.undo()
+    assert list((tmp_path / "calls").glob("*.json")) == []
+
+
+def test_calls_load_no_outside_servers(fake_cli):
+    ask("s", "u", "m", "t")
+    assert "--strict-mcp-config" in fake_cli.commands[0][0]

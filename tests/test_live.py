@@ -19,7 +19,7 @@ ITEMS = [
 
 def write_locked(folder, entry):
     p = folder / "X.json"
-    lock(p, entry)
+    p.with_suffix(".sha256").write_text(lock(p, entry) + "\n")
     return p
 
 
@@ -27,6 +27,12 @@ def test_changed_prediction_fails_verification(tmp_path):
     p = write_locked(tmp_path, {"case": "X-4", "final": ["with", "against", "with"]})
     assert verify(p)
     p.write_text(p.read_text().replace("against", "with", 1))
+    assert not verify(p)
+
+
+def test_recomputing_the_fingerprint_does_not_hide_a_change(tmp_path):
+    p = write_locked(tmp_path, {"case": "X-4", "final": ["with"] * 3})
+    lock(p, {"case": "X-4", "final": ["against"] * 3})  # rewritten file, but the stamped fingerprint is the old one
     assert not verify(p)
 
 
@@ -69,6 +75,73 @@ def test_a_missed_stamp_is_retried_later(world, monkeypatch):
     monkeypatch.setattr(live, "stamp", good)
     assert predict("X", "Example")["status"] == "already locked"
     assert len(world["stamped"]) == 1
+
+
+def log(folder):
+    return [json.loads(line) for line in (folder / "log.jsonl").read_text().splitlines()]
+
+
+def test_every_outcome_is_logged_with_a_time_and_chained(world, tmp_path, monkeypatch):
+    world["proxy_day"] = None
+    live.predict_all([{"ticker": "X", "company": "Example"}])
+    live.predict_all([{"ticker": "X", "company": "Example"}])  # nothing new, so nothing is added
+    world["proxy_day"] = DAY
+    live.predict_all([{"ticker": "X", "company": "Example"}, {"ticker": "Y", "company": "Other"}])
+    rows = log(tmp_path)
+    assert [(r["ticker"], r["status"]) for r in rows] == [
+        ("X", "waiting: no proxy statement yet"), ("X", "locked"), ("Y", "locked"),
+    ]  # fmt: skip
+    assert all(r["at"] for r in rows)
+    x, y = (json.loads((tmp_path / f"{t}-2027-01-20.json").read_text()) for t in "XY")
+    assert x["entry"]["previous"] == "" and y["entry"]["previous"] == x["fingerprint"] == rows[1]["fingerprint"]
+
+
+def test_one_broken_company_does_not_stop_the_others(world, tmp_path, monkeypatch):
+    real = live.predict
+
+    def flaky(ticker, name):
+        if ticker == "BAD":
+            raise live.FetchError("503")
+        if ticker == "SLOW":
+            raise live.subprocess.TimeoutExpired("ots", 120)
+        return real(ticker, name)
+
+    monkeypatch.setattr(live, "predict", flaky)
+    live.predict_all([{"ticker": t, "company": t} for t in ("BAD", "SLOW", "X")])
+    assert [(r["ticker"], r["status"].split(":")[0]) for r in log(tmp_path)] == [
+        ("BAD", "not predicted"), ("SLOW", "not predicted"), ("X", "locked"),
+    ]  # fmt: skip
+
+
+def test_nothing_is_locked_when_a_seat_did_not_answer(world, tmp_path, monkeypatch):
+    broken = outcome(["with"] * 3, invalid=True)
+    broken.failures = 1
+    monkeypatch.setattr(live, "board", lambda packet, model: broken)
+    with pytest.raises(live.CallFailed):
+        predict("X", "Example")
+    assert not (tmp_path / "X-2027-01-20.json").exists()
+
+
+def test_an_unreadable_nbim_page_is_not_taken_for_no_vote(monkeypatch):
+    monkeypatch.setattr(live, "get", lambda url, fresh=False: "<html>Down for maintenance</html>")
+    with pytest.raises(live.FetchError, match="lists no meetings"):
+        live.nbim_meetings("X", "Example")
+    listed = Meeting("9", "Example", "X", date(2027, 1, 20), "Annual", "United States")
+    monkeypatch.setattr(live, "TODAY", lambda: date(2027, 1, 5))
+    monkeypatch.setattr(live, "parse_search", lambda html, ticker: [listed])
+    with pytest.raises(live.FetchError, match="empty"):
+        live.nbim_meetings("X", "Example")
+
+
+def test_reveal_lists_every_meeting_including_ones_never_predicted(world, tmp_path, capsys):
+    listing = [{"ticker": "X", "company": "Example"}, {"ticker": "Z", "company": "Never"}]
+    (tmp_path / "meetings.json").write_text(json.dumps(listing))
+    live.predict_all(listing[:1])
+    (tmp_path / "X-2027-01-20.json").unlink()
+    assert live.main(["reveal"]) == 0
+    out = capsys.readouterr().out
+    assert "X" in out and "MISSING" in out  # it was logged as locked, but the file is gone
+    assert "Z  no prediction" in out
 
 
 def test_skips_when_nbim_already_voted(world, tmp_path):

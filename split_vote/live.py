@@ -14,7 +14,7 @@ from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote
 
-from .fetch import get
+from .fetch import FetchError, get
 from .methods import Outcome, _prompt, board
 from .model import MODEL, CallFailed, UsageLimit, ask_json
 from .nbim import BASE, REAL_VOTES, Meeting, Resolution, load, parse_meeting, parse_search
@@ -108,8 +108,13 @@ def nbim_meetings(ticker: str, name: str) -> list[tuple[Meeting, list[Resolution
         found = parse_search(get(f"{BASE}?st={kind}&votingquery={quote(query)}", fresh=True), ticker)
         if found:
             break
+    if not found:  # every company on our list has past meetings there, so this page is broken, not empty
+        raise FetchError(f"NBIM's site lists no meetings for {ticker}")
     recent = [m for m in found if m.date >= TODAY() - timedelta(days=120)]
-    return [(m, parse_meeting(get(f"{BASE}meeting?m={m.id}", fresh=True), m.id)) for m in recent]
+    rows = [(m, parse_meeting(get(f"{BASE}meeting?m={m.id}", fresh=True), m.id)) for m in recent]
+    if any(not items for _, items in rows):  # NBIM lists a meeting only once it has voted
+        raise FetchError(f"NBIM's page for a {ticker} meeting came back empty")
+    return rows
 
 
 def _nbim_vote(ticker: str, name: str, day: date) -> list[Resolution]:
@@ -136,16 +141,21 @@ def lock(path: Path, entry: dict) -> str:
 
 
 def verify(path: Path) -> bool:
-    body = json.loads(path.read_text())
-    return _fingerprint(body["entry"], body["salt"]) == body["fingerprint"]
+    """Does the prediction still match the fingerprint that was stamped? `ots verify` then proves when that was."""
+    body, mark = json.loads(path.read_text()), path.with_suffix(".sha256")
+    stamped = mark.read_text().strip() if mark.exists() else ""
+    return stamped == body["fingerprint"] == _fingerprint(body["entry"], body["salt"])
 
 
 def stamp(path: Path) -> bool:
     """Anchor the fingerprint in Bitcoin through OpenTimestamps. Only the fingerprint leaves this computer."""
-    done = subprocess.run(
-        ["uvx", "--python", "3.12", "--from", "opentimestamps-client", "ots", "stamp", str(path)],
-        capture_output=True, text=True, timeout=120,
-    )  # fmt: skip
+    try:
+        done = subprocess.run(
+            ["uvx", "--python", "3.12", "--from", "opentimestamps-client", "ots", "stamp", str(path)],
+            capture_output=True, text=True, timeout=120,
+        )  # fmt: skip
+    except subprocess.TimeoutExpired:
+        return False  # tried again on the next run
     return done.returncode == 0 and path.with_name(path.name + ".ots").exists()
 
 
@@ -199,7 +209,7 @@ def predict(ticker: str, name: str) -> dict:
     if path.exists():
         if not mark.with_name(mark.name + ".ots").exists():
             stamp(mark)
-        return {"ticker": ticker, "status": "already locked"}
+        return {"ticker": ticker, "status": "already locked", "fingerprint": json.loads(path.read_text())["fingerprint"]}
     if _nbim_vote(ticker, name, day):
         return {"ticker": ticker, "status": "skipped: NBIM vote already public"}
     meeting = Meeting(f"live-{ticker}-{day}", name, ticker, day, "Annual", "United States")
@@ -208,6 +218,9 @@ def predict(ticker: str, name: str) -> dict:
     items = [r for r in listed if r.rec != "None"]
     with ThreadPoolExecutor(8) as pool:
         outcomes = list(pool.map(lambda r: board(build(meeting, r, history, proxy), MODEL), items))
+    failed = sum(o.failures for o in outcomes)
+    if failed:
+        raise CallFailed(f"{failed} calls failed; try again")
     if _nbim_vote(ticker, name, day):  # it may have appeared while we were working
         return {"ticker": ticker, "status": "skipped: NBIM vote already public"}
     entry = {
@@ -216,6 +229,7 @@ def predict(ticker: str, name: str) -> dict:
         "meeting_date": day.isoformat(),
         "predicted_at": datetime.now(UTC).isoformat(timespec="seconds"),
         "model": MODEL,
+        "previous": next((r["fingerprint"] for r in reversed(_log()) if r.get("fingerprint")), ""),
         "items": [
             {"number": r.number, "title": r.title, "by_shareholder": r.by_shareholder, "rec": r.rec, "result": _result(o)}
             | {"first": o.first, "final": o.final, "sure": [a.confidence for a in o.answers]}
@@ -223,8 +237,36 @@ def predict(ticker: str, name: str) -> dict:
         ],
         "left_out": [f"{r.number} {r.title}" for r in listed if r.rec == "None"],
     }
-    mark.write_text(lock(path, entry) + "\n")
-    return {"ticker": ticker, "status": "locked" if stamp(mark) else "locked, but not stamped yet"}
+    fingerprint = lock(path, entry)
+    mark.write_text(fingerprint + "\n")
+    status = "locked" if stamp(mark) else "locked, but not stamped yet"
+    return {"ticker": ticker, "status": status, "fingerprint": fingerprint}
+
+
+def _log() -> list[dict]:
+    path = LIVE / "log.jsonl"
+    return [json.loads(line) for line in path.read_text().splitlines()] if path.exists() else []
+
+
+def _record(row: dict) -> None:
+    """Keep every outcome, including skipped meetings, so nothing can quietly go missing."""
+    rows = _log()
+    last = next((r for r in reversed(rows) if r["ticker"] == row["ticker"]), {})
+    known = row.get("fingerprint") and any(r.get("fingerprint") == row["fingerprint"] for r in rows)
+    if known or last.get("status") == row["status"]:
+        return
+    with (LIVE / "log.jsonl").open("a") as f:
+        f.write(json.dumps({"at": datetime.now(UTC).isoformat(timespec="seconds")} | row) + "\n")
+
+
+def predict_all(listing: list[dict]) -> None:
+    for c in listing:
+        try:
+            row = predict(c["ticker"], c["company"])
+        except (NoProxy, BadBallot, CallFailed, FetchError, subprocess.TimeoutExpired) as e:
+            row = {"ticker": c["ticker"], "status": f"not predicted: {e}"}
+        _record(row)
+        print(row["ticker"], row["status"], flush=True)
 
 
 def _plain(text: str) -> str:
@@ -293,19 +335,28 @@ def main(argv: list[str]) -> int:
         except NotFrozen as e:
             print(f"Not frozen: {e}")
             return 1
-        for c in json.loads(listing.read_text()):
-            try:
-                print(predict(c["ticker"], c["company"]), flush=True)
-            except UsageLimit as e:
-                print(f"Stopped: {e}")
-                return 1
-            except (NoProxy, BadBallot, CallFailed) as e:
-                print({"ticker": c["ticker"], "status": f"skipped: {e}"}, flush=True)
+        try:
+            predict_all(json.loads(listing.read_text()))
+        except UsageLimit as e:
+            print(f"Stopped: {e}")
+            return 1
     elif command == "reveal":
-        names = {c["ticker"]: c["company"] for c in json.loads(listing.read_text())}
-        for path in sorted(LIVE.glob("*-20??-??-??.json")):
-            ticker = json.loads(path.read_text())["entry"]["ticker"]
-            print(path.stem, "verified" if verify(path) else "CHANGED", reveal(path, names[ticker])["status"])
+        rows = _log()
+        for c in json.loads(listing.read_text()):
+            mine = [r for r in rows if r["ticker"] == c["ticker"]]
+            logged = {r["fingerprint"] for r in mine if r.get("fingerprint")}
+            paths = sorted(LIVE.glob(f"{c['ticker']}-20??-??-??.json"))
+            if len(paths) < len(logged):
+                print(f"{c['ticker']}  MISSING: a prediction was logged but its file is gone")
+            elif not paths:
+                print(f"{c['ticker']}  no prediction ({mine[-1]['status'] if mine else 'not tried yet'})")
+            for path in paths:
+                good = verify(path) and json.loads(path.read_text())["fingerprint"] in logged
+                try:
+                    status = reveal(path, c["company"])["status"]
+                except FetchError as e:
+                    status = f"could not check: {e}"
+                print(f"{path.stem}  {'verified' if good else 'CHANGED'}  {status}")
     else:
         print("usage: python -m split_vote.live list | predict | reveal")
         return 2

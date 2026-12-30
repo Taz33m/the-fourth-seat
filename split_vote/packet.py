@@ -18,6 +18,7 @@ from .nbim import Meeting, Resolution
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)  # SEC pages are XHTML; the HTML parser is right for them
 
 DATA = Path(__file__).parent.parent / "data"
+PROXIES = DATA / "proxies"
 CHUNK = 1000  # characters
 LIMIT = 20  # passages per packet
 WINDOW = 12  # passages in a row for a proposal and the board's reply to it
@@ -139,7 +140,7 @@ def filing_text(row: dict) -> str:
 
 
 def proxy_text(meeting: Meeting) -> str:
-    path = DATA / "proxies" / f"{meeting.ticker}-{meeting.date}.txt"
+    path = PROXIES / f"{meeting.ticker}-{meeting.date}.txt"
     if path.exists():
         return path.read_text()
     text = filing_text(find_proxy(filings(meeting.ticker, meeting.date), meeting.date))
