@@ -28,7 +28,8 @@ class Outcome:
 
     @property
     def invalid(self) -> bool:
-        return not all(self.trusted)
+        """Too shaky to use: at least a third of the final answers failed or misquoted."""
+        return self.trusted.count(False) * 3 >= len(self.trusted)
 
     @property
     def split(self) -> bool:

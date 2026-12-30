@@ -184,9 +184,13 @@ def pick_precedents(res: Resolution, meeting: Meeting, history: list) -> list[st
     return [_describe(m, r) for m, r in same[:8] + against + agreed]
 
 
+def case_id(meeting: Meeting, res: Resolution) -> str:
+    return f"{meeting.ticker}-{meeting.date}-{res.number}"
+
+
 def build(meeting: Meeting, res: Resolution, history: list, proxy: str) -> Packet:
     return Packet(
-        case_id=f"{meeting.ticker}-{meeting.date}-{res.number}",
+        case_id=case_id(meeting, res),
         company=meeting.company,
         date=meeting.date.isoformat(),
         title=res.title,

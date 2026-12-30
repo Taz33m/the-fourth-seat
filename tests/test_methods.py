@@ -104,8 +104,17 @@ def test_bad_quote_gets_one_retry_then_goes_to_a_person(fake_ask):
     fake_ask.quotes = {"solo-2": BAD}
     o = six(PACKET, "m")
     assert not o.invalid and [c.tag for c in fake_ask.calls].count("solo-2-requote") == 1
-    fake_ask.quotes = {"solo-2": BAD, "solo-2-requote": BAD}
-    assert six(PACKET, "m").invalid
+    fake_ask.quotes = {"board-2-company": BAD, "board-2-company-requote": BAD}
+    assert board(PACKET, "m").invalid
+
+
+def test_six_asks_are_not_penalised_for_having_more_chances_to_slip(fake_ask):
+    # one bad seat in three sends a case to a person, so it takes two bad answers in six
+    slip = {f"solo-{i}{s}": BAD for i in (2,) for s in ("", "-requote")}
+    fake_ask.quotes = slip
+    assert six(PACKET, "m").invalid is False
+    fake_ask.quotes = slip | {"solo-5": BAD, "solo-5-requote": BAD}
+    assert six(PACKET, "m").invalid is True
 
 
 def test_one_is_judged_on_its_own_quote_only(fake_ask):
