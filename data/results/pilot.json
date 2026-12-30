@@ -1,0 +1,2591 @@
+{
+ "model": "claude-sonnet-5",
+ "outcomes": {
+  "board": {
+   "CBT-2026-03-12-1.3": {
+    "case_id": "CBT-2026-03-12-1.3",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "against"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 62,
+      "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles",
+      "argument": "The Company seat flags Vanlancker chairing Aliaxis and Sika plus Cabot board membership, but NBIM's overboarding rule only bites above two board chairs or five boards\u2014he holds exactly two chairs, not \"more than two.\" The cured attendance deficiency (last year's stated reason) resolves the prior objection, and no other bright-line \"will not support\" ground is met."
+     },
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "During fiscal 2025, each director attended at least 75% of the aggregate of the total Board meetings and the total meetings held by all of the Committees on which he or she served during the periods that he or she served.",
+      "argument": "Last year's against vote was explicitly attendance-based, and the proxy confirms 75% attendance was met in fiscal 2025. The Company seat's overboarding concern doesn't meet NBIM's stated bright-line test: Vanlancker holds two board chairs (Aliaxis, Sika), not \"more than two,\" so that specific guideline threshold isn't crossed. No past vote shows NBIM dissenting on this director for overboarding."
+     },
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "During fiscal 2025, each director attended at least 75% of the aggregate of the total Board meetings and the total meetings held by all of the Committees on which he or she served",
+      "argument": "I'm persuaded by Rulebook/Precedent: the proxy explicitly states Vanlancker met the 75% attendance threshold, curing last year's stated reason for opposition. My overboarding concern doesn't actually breach NBIM's bright line either\u2014holding two board chairs (Aliaxis, Sika) is at, not above, the \"more than two chairs\" threshold, so no stated rule is violated."
+     }
+    ],
+    "question": ""
+   },
+   "QCOM-2026-03-17-6": {
+    "case_id": "QCOM-2026-03-17-6",
+    "method": "board",
+    "first": [
+     "against",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 55,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "Qualcomm's new 25% threshold sits at the upper bound of NBIM's own accepted \"10 to 25 percent\" range, which the guideline frames as sufficient, not merely acceptable. The near-contemporaneous Against vote at Analog Devices (2026-03-11) on an identical proposal, after a company adopted a comparable right, is better evidence of current practice than older 2025 \"For\" votes at firms lacking any special-meeting right at all."
+     },
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "2026-03-11, Analog Devices, Inc.: Provide Right to Call a Special Meeting at a 10 Percent Ownership Threshold. Board said Against, NBIM voted Against.",
+      "argument": "Rulebook seat is right that 10% falls in NBIM's stated range, but actual recent behavior matters more: at Analog Devices (2026-03-11), days before this vote, NBIM voted Against an identical 10%-threshold proposal. That is the single closest precedent in timing, proposal type, and likely company posture (existing special-meeting right). Qualcomm's newly adopted 25% right mirrors that fact pattern, making \"with\" the board the better-supported prediction."
+     },
+     {
+      "vote": "with",
+      "confidence": 55,
+      "quote": "we amended our Bylaws to grant a stockholder or group of stockholders having an aggregate ownership position of at least 25% of the Company's outstanding common stock",
+      "argument": "The 25% right, adopted days before the meeting with only a one-year holding condition, falls within NBIM's accepted \"10 to 25 percent\" range\u2014the guideline sets a band, not a floor requiring the lowest figure. The Analog Devices precedent (2026-03-11, Against) shows NBIM accepts a pre-existing reasonable right over the exact 10% ask. Rulebook seat's reading treats the range's upper bound as insufficient, which the recent pattern contradicts."
+     }
+    ],
+    "question": ""
+   },
+   "WMG-2026-03-03-1j": {
+    "case_id": "WMG-2026-03-03-1j",
+    "method": "board",
+    "first": [
+     "against",
+     "against",
+     "against"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "against",
+      "confidence": 78,
+      "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs",
+      "argument": "Lynton holds three board chairs (WMG, Snap, Schr\u00f6dinger) plus seats on Ares, Channel 4, Smithsonian, Cond\u00e9 Nast and RAND\u2014clearly exceeding NBIM's bright-line \"no more than two board chairs\" rule. This is a \"will not support\" guideline, not a mere preference, and the facts are undisputed in the proxy itself. The attendance point (Precedent seat) is a separate, weaker concern; the chair-count breach alone is sufficient and unresolved since 2025."
+     },
+     {
+      "vote": "against",
+      "confidence": 65,
+      "quote": "Board said For, NBIM voted Against. Reason: Board members should devote sufficient time to fulfil their responsibilities effectively.",
+      "argument": "I maintain against. Rulebook's point sharpens rather than undermines my reasoning: the prior-year \"against\" wasn't about Val Blavatnik-style attendance but about time-commitment broadly, and Lynton's three board chairs (WMG, Snap, Schr\u00f6dinger) plus five other board seats remain unchanged this year. Company-specific precedent against this same director, on an unchanged factual basis, is the strongest signal."
+     },
+     {
+      "vote": "against",
+      "confidence": 70,
+      "quote": "Mr. Lynton also currently serves as Chairman of the Board of Snap, Inc., a position he has held since 2016",
+      "argument": "Lynton holds three board chairs (WMG, Snap, Schr\u00f6dinger) plus Ares, Channel 4, Smithsonian, Cond\u00e9 Nast, RAND\u2014exceeding NBIM's \"more than two board chairs\"/five-board threshold. This mirrors NBIM's actual 2025 against-vote on this same director at this same company. No disclosure shows roles reduced since then, so the time-commitment concern persists; the other seats' time-commitment analysis is correct and unrebutted."
+     }
+    ],
+    "question": ""
+   },
+   "BEN-2026-02-03-4": {
+    "case_id": "BEN-2026-02-03-4",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 60,
+      "quote": "We will not support a remuneration policy or report where the vesting or holding period fails to meet local-market best practice.",
+      "argument": "I agree with all three seats: none of NBIM's explicit \"will not support\" triggers (vesting/holding shortfalls, excessive dilution above 20%, pension excess, severance/gross-up concerns) are evidenced here. The plan shows three-year vesting, no gross-ups, no repricing. Precedent seat's point that clean \"what we don't do\" disclosures match Becton/Scotts (supported) rather than Tesla/Hormel (opposed, due to specific lock-in/pension flaws) is persuasive and unrebutted by any contrary fact in the record."
+     },
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "2026-01-26, The Scotts Miracle-Gro Company: Amend Omnibus Stock Plan. Board said For, NBIM voted For.",
+      "argument": "No seat found red-flag facts (lock-in shortfalls, pensionable excess, severance/gross-ups) that drove NBIM's against votes at Tesla, Synaptics, Take-Two, Hormel. Franklin's disclosed safeguards resemble Becton Dickinson/Scotts Miracle-Gro, where NBIM supported amendments. Nothing raised against this changes that comparison, so precedent still favors \"with.\""
+     },
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "The maximum aggregate number of Shares which may be delivered pursuant to Awards, including, without limitation, the number of Shares that may be granted pursuant to Options (including Incentive Stock Options) and SARs, is 190,000,000",
+      "argument": "Both other seats found no disclosed vesting shortfall, excessive dilution, or pay-structure red flag specific to this amendment\u2014consistent with NBIM's clean \"for\" votes at Becton Dickinson and Scotts Miracle-Gro, not the flagged cases (Tesla, Synaptics). The documents don't disclose the actual share-increase size being requested, which is a genuine gap, but absent evidence of excess, NBIM's default is to support the board."
+     }
+    ],
+    "question": ""
+   },
+   "KEYS-2026-03-19-5": {
+    "case_id": "KEYS-2026-03-19-5",
+    "method": "board",
+    "first": [
+     "against",
+     "against",
+     "against"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "against",
+      "confidence": 62,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "The controlling text is an affirmative \"will support\" commitment tied only to threshold size (10-25%), not to peer-market comparisons. The company's \"inconsistent with market practice\" argument reflects board reasoning, not an NBIM guideline condition\u2014NBIM's stated rule contains no market-practice carve-out. Since 10% sits squarely in the stated range, this guideline, being a \"will support\" rule rather than a mere preference, controls over the board's peer-benchmark argument."
+     },
+     {
+      "vote": "against",
+      "confidence": 55,
+      "quote": "2026-03-17, QUALCOMM Incorporated: Provide Right to Call a Special Meeting at a 10 Percent Ownership Threshold. Board said Against, NBIM voted For.",
+      "argument": "Same exact proposal type is a true toss-up precedent (4 For/4 Against in the past year), so no company seat fact changes that. The closest-in-time precedent, Qualcomm just two days before this meeting, saw NBIM oppose its board on this identical ask, tipping the balance alongside the guideline's explicit 10-25% support range."
+     },
+     {
+      "vote": "against",
+      "confidence": 58,
+      "quote": "approximately 80% set the threshold at or above 15%. Accordingly, the Board believes that the 10% threshold requested by the proposal is inconsistent with market practice",
+      "argument": "I maintained market-practice concerns, but the guideline's explicit commitment to support thresholds \"between 10 and 25 percent\" squarely covers this 10% ask, and existing board safeguards don't override that stated range. Two independent seats reached the same reading, and recent precedent (Qualcomm, Cintas, CMS Energy, Molina) shows NBIM has actually voted For comparable 10% proposals despite similar company defenses. I find this persuasive enough to shift my vote."
+     }
+    ],
+    "question": ""
+   },
+   "MTSI-2026-03-05-1.7": {
+    "case_id": "MTSI-2026-03-05-1.7",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 89,
+      "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+      "argument": "No triggering condition is met: independence confirmed, attendance \u226575%, audit/nomination committees properly composed, gender diversity (two women) satisfied, and no conflicts or governance failures disclosed. The other seats' points align with this. Precedent (identical \"For\" vote last year, unchanged facts) reinforces rather than substitutes for the guideline test, which independently clears Rosenband. Default support-the-board principle applies."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "2025-03-06, MACOM Technology Solutions Holdings, Inc.: Elect Director Jihye Whang Rosenband. Board said For, NBIM voted For.",
+      "argument": "All three seats agree, and the direct precedent is dispositive: NBIM voted For this identical director at this identical company one year ago, and the proxy shows no change in independence, attendance, or committee composition since then. No seat identified a new trigger (failed attendance, lost independence, governance breach) that would distinguish this year from last."
+     },
+     {
+      "vote": "with",
+      "confidence": 89,
+      "quote": "Ms. Rosenband has over 20 years of semiconductor and technology industry experience in various advisory, management and engineering roles.",
+      "argument": "All three other seats agree, and the record supports them: Rosenband is deemed independent, meets attendance thresholds, chairs nominating/governance, sits on audit as a financial expert, and NBIM supported her identically last year. No stated guideline trigger (independence, attendance, committee composition, conduct) is met. No new fact changes this."
+     }
+    ],
+    "question": ""
+   },
+   "DE-2026-02-25-5": {
+    "case_id": "DE-2026-02-25-5",
+    "method": "board",
+    "first": [
+     "against",
+     "against",
+     "against"
+    ],
+    "final": [
+     "with",
+     "against",
+     "against"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 55,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "The decisive rule is the special-meeting threshold guideline, which NBIM states positively: it \"will support\" thresholds \"between 10 and 25 percent.\" Deere's 25% sits exactly at that ceiling, not above it\u2014unlike cases where NBIM voted \"For\" written consent perhaps because thresholds exceeded this range. The other seats call 25% \"restrictive,\" but it's within NBIM's own stated acceptable band, so the written-consent \"should\" preference doesn't override an already-compliant special-meeting right."
+     },
+     {
+      "vote": "against",
+      "confidence": 58,
+      "quote": "Currently all Deere shares held for less than one-year have no right to participate in calling for a special shareholder meeting.",
+      "argument": "The other seats' points don't change the key fact: NBIM's \"for\" votes (Visa, Jabil, Delta, CDW) share Deere's pattern of restrictive special-meeting access, while \"against\" votes lack documented restrictions this severe. Deere's 25% threshold plus one-year holding exclusion is the most restrictive combination described, placing it with the dissent cluster rather than the support cluster. The Company seat's burden argument mirrors points raised at Visa/Jabil too, yet NBIM still voted \"for\" there."
+     },
+     {
+      "vote": "against",
+      "confidence": 58,
+      "quote": "Currently all Deere shares held for less than one-year have no right to participate in calling for a special shareholder meeting.",
+      "argument": "I weighed the special-meeting right as an adequate safeguard without accounting for its restrictiveness. Both other seats correctly note Deere's right is unusually narrow\u201425% threshold (the guideline's ceiling) plus a one-year holding exclusion\u2014paralleling Visa/Jabil/Delta/CDW facts where NBIM voted against the board rather than Best Buy/Alphabet where rights were presumably less restrictive. That distinguishing fact changes the analysis."
+     }
+    ],
+    "question": ""
+   },
+   "DIS-2026-03-18-3": {
+    "case_id": "DIS-2026-03-18-3",
+    "method": "board",
+    "first": [
+     "against",
+     "against",
+     "against"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "against",
+      "confidence": 70,
+      "quote": "A substantial proportion of annual remuneration should be provided as shares that are locked in for five to ten years, regardless of resignation or retirement.",
+      "argument": "NBIM's guideline demands a substantial portion of pay in shares locked 5-10 years regardless of departure. Disney's RSUs vest one-third annually over three years and PBUs cliff-vest at three years\u2014short of that threshold. This unchanged structural gap is the exact ground NBIM cited against Disney's pay in 2024 and 2025; the 2026 proxy shows no shift to longer lock-ins, so the guideline's bar remains unmet."
+     },
+     {
+      "vote": "against",
+      "confidence": 68,
+      "quote": "2025-03-20, The Walt Disney Company: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted Against.",
+      "argument": "NBIM opposed this identical Disney say-on-pay resolution in 2024 and 2025 on vesting/pension/transparency grounds. Nothing in the 2026 proxy shows those structural issues (three-year vesting vs. 5-10 year lock-in, pension disclosure) were fixed. The Company seat's point about heavy performance-weighting and 89% prior support doesn't match NBIM's actual pattern, which persisted despite similar high approval rates in prior years."
+     },
+     {
+      "vote": "against",
+      "confidence": 72,
+      "quote": "RSUs generally vest one-third per year over three years.",
+      "argument": "Despite strong pay-for-performance design and 89% prior support, Disney's equity still vests over three years, not locked 5-10 years per NBIM's rule, and pension/benefit transparency concerns from 2024-2025 votes remain unaddressed in this proxy. The identical precedent at this same company for two consecutive years, with no evidence of structural change, outweighs the performance-alignment improvements."
+     }
+    ],
+    "question": ""
+   },
+   "TSN-2026-02-05-4": {
+    "case_id": "TSN-2026-02-05-4",
+    "method": "board",
+    "first": [
+     "against",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "against"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "We will not support a remuneration policy or report where we have significant concerns over the structure of the remuneration.",
+      "argument": "The \"regardless of resignation or retirement\" lock-in language is phrased as a \"should\" preference, not a \"will not support\" trigger. Pro-rata vesting on retirement/termination-without-cause is common US-market practice, not itself a stated red flag. Given 98% prior support, strong at-risk pay (87-90%), clawback, no hedging/pledging, and double-trigger provisions, the stronger \"will not support\" grounds (structure, pension, one-offs) aren't clearly met here."
+     },
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "2026-02-03, Aramark: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted For.",
+      "argument": "Rulebook seat's point about pro-rata retirement vesting is real but describes ordinary continued vesting, not the full/accelerated vesting NBIM's recent \"against\" votes (Cisco, MSFT, PAN, Lumentum) targeted on undisclosed specifics. Tyson's say-on-pay record (98% support) and structural safeguards align closer to the Atmos/Aramark/Dolby pattern than those four dissents, with no disclosed pension or acceleration red flag here."
+     },
+     {
+      "vote": "against",
+      "confidence": 58,
+      "quote": "the terms for new performance stock awards, restricted stock awards, restricted stock units and stock options provide for the vesting of a pro rata portion of unvested awards upon retirement or termination without cause",
+      "argument": "The Rulebook seat's point is persuasive: Tyson explicitly discloses that equity awards vest pro rata upon retirement or termination without cause\u2014directly contradicting NBIM's stated requirement that a substantial share of pay be locked in \"regardless of resignation or retirement.\" This isn't inferred; it's stated plainly in the proxy. Given NBIM's recent pattern of opposing say-on-pay at peers citing this exact vesting-period standard, this concrete disclosed fact outweighs the other structural safeguards."
+     }
+    ],
+    "question": ""
+   },
+   "TSN-2026-02-05-5": {
+    "case_id": "TSN-2026-02-05-5",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "Where a company\u2019s disclosure does not meet our needs as a financial investor, we will consider supporting a well-founded shareholder proposal calling for reasonable disclosure.",
+      "argument": "All three seats converge, and the decisive point is unrebutted: this exact proposal appeared at Tyson last year and NBIM voted Against (with the board), unlike its differing treatment of Meta's version. No seat identified new facts (disclosure gaps, TLP concentration changes) distinguishing 2026 from 2025. The discretionary \"will consider\" disclosure standard remains unmet given Tyson's existing detailed capital-structure disclosures."
+     },
+     {
+      "vote": "with",
+      "confidence": 89,
+      "quote": "2025-02-06, Tyson Foods, Inc.: Disclosure of Voting Results Based on Class of Shares. Board said Against, NBIM voted Against.",
+      "argument": "This is the identical proposal at the identical company as 2025, where NBIM voted Against (with the board). No new facts distinguish this year's filing from last year's. Both other seats independently reach the same conclusion via different reasoning, reinforcing that precedent and rationale align. I see no basis to deviate."
+     },
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "Because shareholders already have access to these disclosures, including information about the Company\u2019s capital structure and characteristics of the Class B common stock, they are able to make informed assessments of the Company\u2019s voting results.",
+      "argument": "Identical proposal at this same company was voted Against (with board) by NBIM in 2025, and existing disclosures already detail Class A/B rights and TLP's 71.48% control. No new fact here distinguishes this year's filing, so the \"will consider\" threshold for mandating disclosure isn't clearly met. The critics' point about unaffiliated-shareholder transparency is reasonable but doesn't override unchanged facts and direct precedent."
+     }
+    ],
+    "question": ""
+   },
+   "SANM-2026-03-09-4": {
+    "case_id": "SANM-2026-03-09-4",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "We will not support a general authority to issue shares with pre-emptive rights if the size of the issuance is considered excessive in relation to currently issued capital.",
+      "argument": "No \"will not support\" trigger applies: the request is a modest 1,200,000-share addition (~10% increase to 12,893,000 total), far below NBIM's dilution thresholds, with full disclosure and direct 2025 precedent approving this identical plan at Sanmina. The other seats' points about mandatory holding periods and say-on-pay confirm no red flag; none identifies a fact I missed."
+     },
+     {
+      "vote": "with",
+      "confidence": 82,
+      "quote": "Sanmina Corporation: Amend Omnibus Stock Plan. Board said For, NBIM voted For.",
+      "argument": "Direct company-specific precedent: NBIM approved this identical Amend Omnibus Stock Plan resolution at Sanmina in 2025, with say-on-pay at 82% and no disclosed new concerns here. The against-votes at other companies (Franklin, Hormel, Tesla, Synaptics) involved different facts not shown present at Sanmina. No seat identified a changed fact distinguishing this year's proposal from last year's approved one."
+     },
+     {
+      "vote": "with",
+      "confidence": 76,
+      "quote": "Mandatory CEO Stock Holding Period \u2014Our stock plan provides that our CEO shall hold all vested shares for a minimum of one year, helping ensure alignment of interests with those of our stockholders.",
+      "argument": "No new fact contradicts the other seats: the share increase is modest (~10% add), fully disclosed, and paired with real safeguards (no repricing, clawback, mandatory CEO holding, capped incentives). NBIM approved this identical plan last year with similar pay structure and 82% say-on-pay support this year. No disclosed dilution concern or governance red flag distinguishes this from last year's approved request."
+     }
+    ],
+    "question": ""
+   },
+   "BEN-2026-02-03-3": {
+    "case_id": "BEN-2026-02-03-3",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 89,
+      "quote": "We will not support a share issuance that does not create long-term value for shareholders or does not treat all shareholders fairly.",
+      "argument": "All three seats converge and no guideline ground for opposition applies: this is a broad-based Section 423 ESPP (5% ownership/$25,000 cap), not executive pay or dilutive issuance. The capital management section's \"we will not support\" tests concern pre-emptive issuance size, not qualified ESPPs. Precedent (4/4 \"for\" votes) confirms this reading. Nothing raised against this view changes the analysis."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "ResMed Inc.: Amend Qualified Employee Stock Purchase Plan. Board said For, NBIM voted For.",
+      "argument": "All three seats converge and I agree: four directly analogous ESPP amendments (MSC Industrial, FactSet, Western Digital, ResMed) received NBIM \"For\" votes with board, and this plan's features (Section 423, $25,000 accrual cap, 5% ownership limit) match that pattern. No dissenting fact or governance red flag distinguishes this case, so precedent strongly supports voting with the board."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "no participant may purchase more than 6,000 shares of common stock on any one purchase date",
+      "argument": "All three seats agree, and the facts support it: standard Section 423 ESPP with built-in $25,000/year accrual and 5% ownership caps, no executive-only benefit or dilution concern. Directly consistent with four recent \"for\" votes on near-identical plans. No fact here suggests a governance, capital-management, or remuneration red flag under NBIM's guidelines."
+     }
+    ],
+    "question": ""
+   },
+   "DLB-2026-02-03-2": {
+    "case_id": "DLB-2026-02-03-2",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 72,
+      "quote": "We will not support a remuneration policy or report where there is clear misalignment between remuneration and long-term value creation.",
+      "argument": "No seat identifies a fact meeting the \"will not support\" threshold (misalignment, excessive pensions, concerning one-offs, or low prior support). Dolby's 2025 say-on-pay got ~99% support, no material program changes, and pay is heavily performance-linked. The guidelines' strong prohibitions require specific triggering facts absent here; the weaker \"should\" preferences don't justify opposing the board."
+     },
+     {
+      "vote": "with",
+      "confidence": 75,
+      "quote": "2025-02-04, Dolby Laboratories, Inc.: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted For.",
+      "argument": "Dolby's own precedent is the closest match: NBIM voted \"For\" last year under the same program, and the proxy confirms \"no material changes\" this year. The recent \"against\" votes elsewhere cite pension/severance/benefit concerns absent here. Company-specific continuity outweighs the general uptick in dissent at other large-cap firms."
+     },
+     {
+      "vote": "with",
+      "confidence": 73,
+      "quote": "The Committee allocated over 90% of the target total direct compensation opportunity of our CEO and over 85% of our other NEOs (on average) to incentive compensation in fiscal 2025",
+      "argument": "No seat identified a disqualifying fact (pension excess, severance concerns, or structural misalignment) matching NBIM's stated \"will not support\" triggers. Pay is heavily incentive-based, PSUs underperformed and vested below target, double-trigger only, no gross-ups, and 99% prior support with no material program changes. This mirrors NBIM's own 2025 \"For\" vote at Dolby specifically."
+     }
+    ],
+    "question": ""
+   },
+   "DIS-2026-03-18-4": {
+    "case_id": "DIS-2026-03-18-4",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 80,
+      "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+      "argument": "The governing rule is NBIM's stated standard: no support for reports where the company lacks \"significant gaps in their management or reporting\" of the risk. Disney's board states its matching-gift criteria are religion-neutral and apply equally, and the proposal's quoted policy text isn't found in current terms. This mirrors Walmart/Yum!/IBM precedents where NBIM sided with the board on identical factual disputes."
+     },
+     {
+      "vote": "with",
+      "confidence": 82,
+      "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+      "argument": "Three nearly identical religious-discrimination-report proposals (Walmart, Yum!, IBM) all drew \"with board\" votes on the same no-significant-gaps standard. Disney's board similarly disputes the factual premise. No seat identified a fact distinguishing Disney's situation, so the consistent precedent pattern controls and I see no reason to diverge."
+     },
+     {
+      "vote": "with",
+      "confidence": 79,
+      "quote": "None of the criteria for eligible organizations are based on religious status of the organization, and the criteria apply equally to all organizations regardless of whether the organization has a religious affiliation.",
+      "argument": "Board rebuts the proposal's factual premise: criteria are religion-neutral, apply equally, and the quoted exclusionary language isn't in current terms. This mirrors Walmart/Yum!/IBM precedent where NBIM found no significant management/reporting gap. No countervailing fact in the proxy suggests a real gap justifying disclosure."
+     }
+    ],
+    "question": ""
+   },
+   "SBUX-2026-03-25-8": {
+    "case_id": "SBUX-2026-03-25-8",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "We will not support a proposal that does not address a material sustainability risk or salient issue for the company.",
+      "argument": "This fits NBIM's pattern this cycle: narrow, politically-contentious reporting requests (religious charities, detransitioning, compensation gaps) at Starbucks and peers were voted against for lacking a demonstrated material sustainability risk specific to the company. \"Politicized corporate partners\" is undefined and no significant management/reporting gap is shown, so the \"we will not support\" bar applies rather than a mere preference."
+     },
+     {
+      "vote": "with",
+      "confidence": 80,
+      "quote": "We will not support a shareholder proposal that does not address a material sustainability risk or salient issue for the sector.",
+      "argument": "Closest precedents (Starbucks discrimination-in-giving report, Disney religious-charities report, Deere faith-group report) all drew NBIM \"against\" votes as lacking a material sustainability/salient issue nexus. This proposal's vague \"politicized corporate partners\" framing fits that same pattern of narrow, politically contentious social reports NBIM consistently declines. No prior instance shows NBIM supporting this type of ask."
+     },
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "it references undefined, subjective terms such as \"politicized corporate partner\" that would make it difficult, if not impossible, to implement the proposal",
+      "argument": "All three prior seats converge on the same well-supported conclusion, and I find no countervailing fact. The proposal's undefined \"politicized corporate partners\" framing lacks a demonstrable material sustainability risk nexus, matching NBIM's consistent pattern against similarly vague social/political reporting requests at Starbucks and peers this cycle. No gap in management/disclosure is shown."
+     }
+    ],
+    "question": ""
+   },
+   "SBUX-2026-03-25-7": {
+    "case_id": "SBUX-2026-03-25-7",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+      "argument": "All three seats converge on solid ground: the governing rule withholds support only where significant gaps in management/reporting exist. Starbucks' annual pay equity process and identical NBIM votes against this same proposal type at Visa, Mastercard, PepsiCo, and J&J leave no basis to deviate. No seat identified a Starbucks-specific gap distinguishing it from precedent, so I see no reason to break from the unanimous read."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+      "argument": "All three seats converge with the clear precedent: identical proposal title at Visa, Mastercard, PepsiCo, J&J all drew \"with\" votes, citing no significant gaps shown. Company confirms an existing annual pay equity review, matching the pattern that defeated this proposal elsewhere. No fact here distinguishes Starbucks from those four prior cases, so the precedent should control."
+     },
+     {
+      "vote": "with",
+      "confidence": 80,
+      "quote": "Starbucks already maintains a robust and transparent pay equity process, which is reviewed annually and designed to ensure equitable",
+      "argument": "All three seats converge, and the precedent is unusually clean: NBIM backed the board on this identical proposal type at Visa, Mastercard, PepsiCo and J&J, each time citing no demonstrated gap in management/reporting. Starbucks asserts an annual, robust pay-equity process with no contrary evidence in the record. Nothing here distinguishes Starbucks from those four precedents, so consistency favors siding with the board."
+     }
+    ],
+    "question": ""
+   },
+   "AMAT-2026-03-12-1j": {
+    "case_id": "AMAT-2026-03-12-1j",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "Each director attended over 75% of all Board and applicable committee meetings held during fiscal 2025.",
+      "argument": "No triggering guideline applies: McGregor is independent, holds only one other public directorship (Equifax), attendance was above 75%, and NBIM itself voted For him at this company one year ago with no new disclosed red flags. The other seats' facts hold up on review; nothing changes my assessment."
+     },
+     {
+      "vote": "with",
+      "confidence": 89,
+      "quote": "2025-03-06, Applied Materials, Inc.: Elect Director Scott A. McGregor. Board said For, NBIM voted For.",
+      "argument": "All three seats converge and I agree: exact precedent exists\u2014NBIM voted For McGregor at this same company in 2025. No new disqualifying fact (independence, attendance, overboarding) is disclosed this cycle. The attendance/time-commitment withholds seen elsewhere this cycle (Warner, Jabil, CMC) rest on specific chair/attendance failures absent here."
+     },
+     {
+      "vote": "with",
+      "confidence": 89,
+      "quote": "Each director attended over 75% of all Board and applicable committee meetings held during fiscal 2025.",
+      "argument": "All three seats agree, and the record supports it: McGregor is independent, serves on Audit and chairs Strategy and Investment, holds one other public directorship, attendance exceeded 75%, and NBIM itself supported his election at this same company one year earlier under identical guidelines with no new adverse facts disclosed."
+     }
+    ],
+    "question": ""
+   },
+   "MMS-2026-03-10-1g": {
+    "case_id": "MMS-2026-03-10-1g",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+      "argument": "No stated \"will not support\" trigger is met: Ruddy is NYSE-independent, met the 75% attendance threshold, and isn't overboarded. The other seats' facts hold up against the proxy text. Long tenure/age alone isn't a guideline ground, and prior identical facts produced a For vote last year, reinforcing consistency rather than changing my assessment."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "2025-03-11, MAXIMUS, Inc.: Elect Director Raymond B. Ruddy. Board said For, NBIM voted For.",
+      "argument": "All three other seats converge on the same facts, and none surfaces anything new: Ruddy was elected under identical independence/attendance circumstances last year and NBIM supported him. No ground for dissent (independence, attendance, overboarding, committee conflicts) is met here. Direct company-specific precedent from 2025 is the strongest available evidence."
+     },
+     {
+      "vote": "with",
+      "confidence": 82,
+      "quote": "The Board of Directors in its business judgment has determined that the following directors are independent as defined by NYSE listing standards: Anne K. Altman, John J. Haley, Jan D. Madsen, Richard A. Montoni, Gayathri Rajan, Raymond B. Ruddy, and Michael J. Warren.",
+      "argument": "No stated NBIM ground is met: Ruddy is NYSE-independent, meets attendance, isn't overboarded, and his committee roles (Audit, N&G) comply with independence rules. Identical facts led NBIM to vote For in 2025. No disclosed failures in oversight, audit, or pay votes. Age/tenure alone isn't a documented NBIM trigger."
+     }
+    ],
+    "question": ""
+   },
+   "JEF-2026-03-26-1b": {
+    "case_id": "JEF-2026-03-26-1b",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 87,
+      "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+      "argument": "No triggered \"we will not support\" ground applies: Beyer has no overboarding (no other public directorships), meets the 75% attendance bar, and isn't improperly serving as an executive on audit/comp committees. Precedent and Company seats confirm the same facts; nothing here changes my read\u2014identical facts to the 2025 For vote with no new adverse disclosure."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "2025-03-27, Jefferies Financial Group Inc.: Elect Director Robert D. Beyer. Board said For, NBIM voted For.",
+      "argument": "Exact precedent: NBIM voted For Beyer at Jefferies in 2025 under identical facts (no other public directorships, independent since 2013, attendance threshold met). No new governance failures, conflicts, or committee-independence issues are disclosed this year that would alter that precedent."
+     },
+     {
+      "vote": "with",
+      "confidence": 87,
+      "quote": "All of our director nominees then serving at the 2025 Annual Meeting of Shareholders attended at least 75% of the meetings",
+      "argument": "Beyer meets all stated thresholds: independent since 2013, no overboarding (no other public directorships), \u226575% attendance per proxy, relevant financial-services/risk expertise, and co-chairs Compensation as an independent (non-executive) director\u2014no rule violation. NBIM approved him under identical facts in 2025. Nothing in this proxy signals new governance failure, conflict, or committee-independence breach tied specifically to him."
+     }
+    ],
+    "question": ""
+   },
+   "ADI-2026-03-11-3": {
+    "case_id": "ADI-2026-03-11-3",
+    "method": "board",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 93,
+      "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+      "argument": "The controlling guideline is the 50%-non-audit-fees threshold, a \"will not support\" rule. FY25 non-audit fees were ~$2.65M of $10.36M (~26%) and FY24 ~$1.72M of $10.56M (~16%), both well under 50%, so the rule's condition for withholding support is not triggered. No countervailing fact (adverse opinion, undisclosed name, unexplained auditor change) appears. All three seats align; nothing new changes the analysis."
+     },
+     {
+      "vote": "with",
+      "confidence": 95,
+      "quote": "2025-03-12, Analog Devices, Inc.: Ratify Ernst & Young LLP as Auditors. Board said For, NBIM voted For.",
+      "argument": "All three seats align with precedent: NBIM voted For EY ratification at ADI last year and For similar auditor ratifications across multiple large US companies this season, with no disclosed independence concerns here. No new fact changes this assessment."
+     },
+     {
+      "vote": "with",
+      "confidence": 93,
+      "quote": "The Audit Committee is empowered to pre-approve all audit services to be provided to ADI and all other services to be provided to ADI by our independent auditor.",
+      "argument": "No seat found grounds for opposition. Non-audit fees stay well under the 50% threshold both years, EY's long tenure and pre-approval process are disclosed, and no adverse opinion or unexplained replacement appears. This aligns with NBIM's consistent \"For\" pattern on routine auditor ratifications, including ADI's own prior vote. Nothing in the record meets any stated guideline for withholding support."
+     }
+    ],
+    "question": ""
+   }
+  },
+  "six": {
+   "CBT-2026-03-12-1.3": {
+    "case_id": "CBT-2026-03-12-1.3",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "each director attended at least 75% of the aggregate of the total Board meetings and the total meetings held by all of the Committees",
+      "argument": "NBIM opposed Vanlancker in 2025 solely for insufficient time/attendance given his heavy Chairman roles (Aliaxis, SIKA). This year's proxy states every director met the 75% attendance threshold in fiscal 2025, resolving that specific concern. No other independence, committee, or conduct issues are flagged for him, so the prior basis for opposition no longer applies."
+     },
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "each director attended at least 75% of the aggregate of the total Board meetings and the total meetings held by all of the Committees on which he or she served",
+      "argument": "Last year NBIM opposed Vanlancker over insufficient time commitment/attendance. This year's proxy states each director attended at least 75% of aggregate Board and Committee meetings in fiscal 2025, resolving that concern. No other red flags (independence, misconduct, overboarding) are disclosed, so the prior basis for opposition appears cured."
+     },
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "each director attended at least 75% of the aggregate of the total Board meetings and the total meetings held by all of the Committees",
+      "argument": "Last year NBIM voted against Vanlancker citing insufficient time commitment/attendance. This year's proxy states each director attended at least 75% of aggregate board and committee meetings in fiscal 2025, meeting NBIM's attendance threshold. With no disclosed recurring attendance or overboarding problem this cycle, the prior concern appears resolved, supporting a vote with the board."
+     },
+     {
+      "vote": "with",
+      "confidence": 62,
+      "quote": "each director attended at least 75% of the aggregate of the total Board meetings and the total meetings held by all of the Committees",
+      "argument": "Last year NBIM opposed Vanlancker solely over insufficient time/attendance. This year's proxy confirms all directors, including him, attended at least 75% of board and committee meetings in fiscal 2025, resolving that specific concern. No other independence, diversity, or conduct issues are disclosed regarding Vanlancker, who is independent and an audit committee financial expert."
+     },
+     {
+      "vote": "with",
+      "confidence": 62,
+      "quote": "each director attended at least 75% of the aggregate of the total Board meetings and the total meetings held by all of the Committees on which he or she served",
+      "argument": "NBIM voted against Vanlancker last year solely due to insufficient time/attendance. The 2026 proxy states each director, including Vanlancker, attended at least 75% of board and committee meetings in fiscal 2025, resolving that specific concern. No other independence, overboarding, or conduct issues are disclosed, so the prior basis for opposition no longer applies."
+     },
+     {
+      "vote": "with",
+      "confidence": 68,
+      "quote": "each director attended at least 75% of the aggregate of the total Board meetings and the total meetings held by all of the Committees on which he or she served",
+      "argument": "NBIM opposed Vanlancker last year solely over meeting attendance. This year's proxy confirms each director, including Vanlancker, attended at least 75% of Board and Committee meetings in fiscal 2025, resolving the prior concern. No other independence, overboarding, or conduct issues are disclosed, so the attendance-based rationale no longer applies."
+     }
+    ],
+    "question": ""
+   },
+   "QCOM-2026-03-17-6": {
+    "case_id": "QCOM-2026-03-17-6",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 75,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "NBIM supports a special-meeting right with threshold between 10-25%. Qualcomm just adopted a 25% threshold (within that accepted range) with a one-year holding requirement. This mirrors Analog Devices, WESCO, Assurant and Align Technology, where NBIM voted with boards against lowering an already-compliant threshold to 10%."
+     },
+     {
+      "vote": "with",
+      "confidence": 68,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "NBIM supports special meeting rights with thresholds between 10-25%. Qualcomm already adopted a 25% threshold in December 2025, within NBIM's acceptable range. Given this recent concession, NBIM's pattern (e.g. Assurant, Align, WESCO) shows voting with boards that already meet the 10-25% threshold rather than pushing lower."
+     },
+     {
+      "vote": "with",
+      "confidence": 68,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "NBIM supports a shareholder right to call special meetings with threshold between 10-25%. Qualcomm's board already adopted a 25% threshold via bylaw amendment, which falls within NBIM's acceptable range. This mirrors recent \"against\" votes (e.g., Analog Devices, Assurant, Align) where an adequate threshold already existed, rather than cases lacking any right."
+     },
+     {
+      "vote": "with",
+      "confidence": 65,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "Qualcomm already adopted a 25% special-meeting right, which falls within NBIM's own stated acceptable range of 10\u201325%. NBIM's recent voting pattern (Analog Devices, WESCO, Assurant, Align) shows support for boards that have implemented a reasonable threshold already, rather than insisting on the lowest possible 10% figure."
+     },
+     {
+      "vote": "with",
+      "confidence": 62,
+      "quote": "we amended our Bylaws to grant a stockholder or group of stockholders having an aggregate ownership position of at least 25% of the Company\u2019s outstanding common stock",
+      "argument": "Qualcomm already adopted a stockholder right to call special meetings at 25%, the upper bound of NBIM's stated acceptable range (10-25%) with a one-year holding period. Since an adequate mechanism already exists within NBIM's guideline range, this mirrors cases (e.g., WESCO, Assurant, Align) where NBIM sided with the board rather than lowering further to 10%."
+     },
+     {
+      "vote": "with",
+      "confidence": 62,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "Qualcomm already grants shareholders a right to call special meetings at 25% ownership, within NBIM's accepted 10-25% range. This mirrors cases like Analog Devices/WESCO/Assurant/Align where NBIM voted Against similar 10% proposals, likely because an adequate threshold already existed, rather than Cintas/CMS/Molina where no such right existed."
+     }
+    ],
+    "question": ""
+   },
+   "WMG-2026-03-03-1j": {
+    "case_id": "WMG-2026-03-03-1j",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "against",
+     "against",
+     "against",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "against",
+     "against",
+     "against",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 62,
+      "quote": "each director attended at least 75% of the aggregate of all meetings of the Board and Committees on which he or she served, with the exception of Val Blavatnik, who attended 50% of such meetings",
+      "argument": "Last year NBIM opposed Lynton solely for attendance concerns. This year's proxy states each director, except Val Blavatnik, attended at least 75% of meetings\u2014Lynton is not flagged as an exception. With no attendance or independence issue disclosed for Lynton this cycle, NBIM's stated grounds for opposition no longer apply."
+     },
+     {
+      "vote": "with",
+      "confidence": 68,
+      "quote": "each director attended at least 75% of the aggregate of all meetings of the Board and Committees on which he or she served, with the exception of Val Blavatnik",
+      "argument": "NBIM voted against Lynton last year solely for attendance/time-commitment concerns. This year's proxy states all directors except Val Blavatnik attended at least 75% of meetings, meaning Lynton met the threshold. With the prior rationale resolved and no other independence or conduct issues raised, NBIM would likely support his re-election."
+     },
+     {
+      "vote": "against",
+      "confidence": 72,
+      "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles",
+      "argument": "Lynton chairs three boards (WMG, Snap, Schr\u00f6dinger) plus multiple other directorships (Ares, Channel 4, Smithsonian, Cond\u00e9 Nast, RAND), exceeding NBIM's stated threshold against directors holding \"more than two board chairs.\" NBIM voted against this same director on identical time-commitment grounds just last year, with no evidence this year that his board load has decreased."
+     },
+     {
+      "vote": "against",
+      "confidence": 62,
+      "quote": "holds more than two board chairs, or otherwise has too many board or management roles to fulfil effectively his or her responsibilities",
+      "argument": "Lynton chairs WMG's board while also serving as Chairman of Snap and Chairman of Schr\u00f6dinger\u2014three board chairmanships\u2014exceeding NBIM's threshold of \"more than two board chairs.\" This overcommitment concern persists even though attendance appears improved this year, and is independently sufficient to withhold support under NBIM's time-commitment guideline."
+     },
+     {
+      "vote": "against",
+      "confidence": 68,
+      "quote": "holds more than two board chairs, or otherwise has too many board or management roles to fulfil effectively his or her responsibilities",
+      "argument": "Lynton chairs three boards simultaneously (WMG, Snap, Schr\u00f6dinger) plus sits on Ares' board, exceeding NBIM's \"more than two board chairs\" overcommitment threshold. NBIM voted against his election on this exact time-commitment basis just last year, and nothing in this proxy indicates his external chairmanships have changed, so the same concern persists despite improved attendance disclosure."
+     },
+     {
+      "vote": "with",
+      "confidence": 62,
+      "quote": "each director attended at least 75% of the aggregate of all meetings of the Board and Committees on which he or she served, with the exception of Val Blavatnik",
+      "argument": "Last year NBIM opposed Lynton solely due to attendance/time-commitment concerns. This year's proxy states all directors attended at least 75% of meetings except Val Blavatnik, indicating Lynton's attendance issue is resolved. With no other independence, committee, or conduct concerns raised for Lynton, NBIM's stated rationale for opposing no longer applies."
+     }
+    ],
+    "question": ""
+   },
+   "BEN-2026-02-03-4": {
+    "case_id": "BEN-2026-02-03-4",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "against",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "against",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "Reprice underwater stock options",
+      "argument": "The disclosed plan shows standard terms (10-year award limit, no repricing, no excise tax gross-ups, clawback policy, stock ownership guidelines) without evidence of excessive dilution, discretionary acceleration, or misaligned pay structure. NBIM has supported similar omnibus plan amendments (Omnicom, Valvoline, BD, Scotts Miracle-Gro) absent such red flags, reserving opposition for plans with specific structural concerns not evidenced here."
+     },
+     {
+      "vote": "with",
+      "confidence": 55,
+      "quote": "the term shall be no more than ten (10) years from the date of grant thereof",
+      "argument": "The proxy excerpts show standard 2002 Stock Plan mechanics (share reserve, ten-year award term, no vesting-period red flags) without disclosed evergreen features, excessive dilution, or short lock-ins that triggered NBIM's \"against\" votes on other omnibus plans (Tesla, Synaptics, Take-Two). Absent such a disclosed defect, NBIM's default is to support the board."
+     },
+     {
+      "vote": "with",
+      "confidence": 60,
+      "quote": "vest in equal installments over three years subject to continued service with the Company",
+      "argument": "No evidence here shows plan flaws like inadequate lock-ins, excessive dilution, or misaligned incentives. Incentive RSUs vest over three years and performance awards use multi-year performance goals, consistent with NBIM's pay-alignment principles. NBIM has split votes on omnibus plan amendments, but absent documented concerns (as cited against Tesla, Synaptics, etc.), the default is supporting the board."
+     },
+     {
+      "vote": "with",
+      "confidence": 62,
+      "quote": "The Board of Directors recommends a vote \u201c FOR \u201d the approval of the amendment and restatement of the 1998 Employee Stock Investment Plan.",
+      "argument": "Despite the \"Omnibus Stock Plan\" label, the proxy detail shows this amendment concerns the 1998 Employee Stock Investment Plan, a broad-based payroll-deduction stock purchase plan for all eligible employees, not an executive incentive plan tied to CEO remuneration structure. NBIM's recent \"against\" votes on omnibus plans targeted executive pay/vesting concerns absent here; NBIM supported similar routine plan amendments (Becton Dickinson, Scotts Miracle-Gro)."
+     },
+     {
+      "vote": "against",
+      "confidence": 58,
+      "quote": "vest in equal installments over three years subject to continued service with the Company",
+      "argument": "Franklin's incentive RSUs and performance awards vest over only three years, not the 5\u201310 year lock-in NBIM expects for a substantial share of remuneration. NBIM has repeatedly voted against omnibus stock plan amendments (Tesla, Synaptics, Take-Two, Hormel) on this exact vesting/lock-in ground, suggesting consistent application here too."
+     },
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "We do not enter into change of control agreements. We have not entered into any agreement with any NEO that provides for additional payments or benefits solely on account of a change in control of the Company.",
+      "argument": "The plan amendment lacks disclosed red flags: no change-in-control agreements, no severance policy, no excise tax gross-ups, clawback policies in place, and RSU awards vest over a standard three-year period. This aligns more with NBIM's \"for\" votes (Becton Dickinson, Scotts Miracle-Gro) than its \"against\" votes, which cited specific lock-in/vesting concerns not evidenced here."
+     }
+    ],
+    "question": ""
+   },
+   "KEYS-2026-03-19-5": {
+    "case_id": "KEYS-2026-03-19-5",
+    "method": "six",
+    "first": [
+     "against",
+     "against",
+     "against",
+     "against",
+     "against",
+     "against"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against",
+     "against",
+     "against",
+     "against"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "against",
+      "confidence": 85,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "NBIM's guidelines explicitly support shareholder right to call special meetings at 10-25% ownership thresholds, and it has consistently voted FOR this exact proposal type against board recommendations at numerous peer companies (Qualcomm, Cintas, CMS Energy, Molina Healthcare). The 10% threshold here falls squarely within NBIM's stated acceptable range."
+     },
+     {
+      "vote": "against",
+      "confidence": 75,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "NBIM's guidelines state it will support shareholder right to call a special meeting at a 10-25% ownership threshold. This proposal's 10% threshold falls squarely within that range. NBIM's voting record confirms this: it voted For on nearly all 10% threshold proposals shown, including the identical proposal at Qualcomm in 2026, despite board objections about operational inefficiency."
+     },
+     {
+      "vote": "against",
+      "confidence": 75,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "NBIM's guidelines explicitly support a shareholder right to call special meetings at thresholds between 10-25%. This proposal sets exactly 10%, matching NBIM's stated policy. NBIM has voted for identical 10% threshold proposals at Qualcomm, Cintas, CMS Energy, and Molina Healthcare against board recommendations, showing consistent precedent for this exact threshold."
+     },
+     {
+      "vote": "against",
+      "confidence": 58,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "NBIM's guidelines explicitly state support for shareholder special-meeting rights at a 10-25% threshold, and recent precedent (Qualcomm 2026, Cintas, CMS, Molina) shows NBIM voting for such 10% proposals against board recommendation, despite some other Against votes."
+     },
+     {
+      "vote": "against",
+      "confidence": 65,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "NBIM's guidelines explicitly support shareholder right to call special meetings at thresholds between 10-25%, and recent precedent (Qualcomm, Cintas, CMS Energy, Molina) shows NBIM voting For 10% threshold proposals against board recommendation. This proposal's 10% threshold falls squarely within NBIM's stated acceptable range, despite board's market-practice arguments favoring 15%+."
+     },
+     {
+      "vote": "against",
+      "confidence": 68,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "NBIM's guideline explicitly supports shareholder rights to call special meetings at a 10-25% threshold, and it has voted for this exact proposal at Qualcomm, Cintas, CMS Energy, and Molina Healthcare. A 10% threshold falls within NBIM's stated acceptable range, outweighing the board's market-practice and disruption arguments."
+     }
+    ],
+    "question": ""
+   },
+   "MTSI-2026-03-05-1.7": {
+    "case_id": "MTSI-2026-03-05-1.7",
+    "method": "six",
+    "first": [
+     "against",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "against",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "against",
+      "confidence": 62,
+      "quote": "we will not support the re-election of the chair of the nomination committee if the board does not include at least two members of each gender",
+      "argument": "Rosenband chairs the nominating and governance committee, but the current board has only one female director (Ocampo retired in 2025), failing NBIM's two-per-gender threshold for nomination chairs, unlike last year when two women served."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "our board of directors has determined that Messrs. Bland, Chung, Ingram, Ribar, Ritchie and Shanmugaraj and Ms. Rosenband qualify as \u201cindependent\u201d",
+      "argument": "Rosenband is deemed independent, chairs the nominating/governance committee, serves on audit committee, meets attendance (\u226575%), and no board/share red flags are disclosed. NBIM voted \"For\" this same nominee last year with no new adverse facts presented."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "During fiscal year 2025, each member of the board of directors attended 75% or more of the aggregate number of meetings",
+      "argument": "Rosenband is deemed independent, chairs the nominating/governance committee, serves on the audit committee with sufficient attendance (\u226575% board/committee meetings), and no governance, performance, or conflict concerns are disclosed. NBIM supported her election at the prior year's meeting with identical facts, consistent with its default of backing boards absent specific red flags."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "During fiscal year 2025, each member of the board of directors attended 75% or more of the aggregate number of meetings of the board and committees on which they served.",
+      "argument": "Rosenband is deemed independent, serves as audit committee financial expert, chairs the nominating/governance committee, and board-wide attendance was 75%+ in FY2025. No independence, attendance, diversity, or conduct red flags appear. NBIM supported her election at this same company last year under identical guidelines."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "each member of the board of directors attended 75% or more of the aggregate number of meetings of the board and committees on which they served",
+      "argument": "Rosenband is deemed independent, serves on audit and chairs nominating/governance committee, met attendance thresholds (all directors \u226575%), and no conflicts or performance concerns are disclosed. NBIM supported her election last year under identical circumstances, consistent with its default of backing the board absent a stated violation."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "Based on information requested from and provided by each director concerning their background, employment and affiliates, our board of directors has determined that Messrs. Bland, Chung, Ingram, Ribar, Ritchie and Shanmugaraj and Ms. Rosenband qualify as \u201cindependent\u201d",
+      "argument": "Rosenband is deemed independent, meets attendance thresholds (75%+ met by all directors), chairs the nominating/governance committee with adequate gender diversity (two women on board), and sits on audit committee which is majority independent. No red flags in disclosures. NBIM voted \"For\" on her re-election last year under identical circumstances."
+     }
+    ],
+    "question": ""
+   },
+   "DE-2026-02-25-5": {
+    "case_id": "DE-2026-02-25-5",
+    "method": "six",
+    "first": [
+     "against",
+     "against",
+     "against",
+     "against",
+     "against",
+     "against"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against",
+     "against",
+     "against",
+     "against"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "against",
+      "confidence": 55,
+      "quote": "Shareholders should in certain circumstances have the opportunity to raise issues of material importance without having to wait for management to schedule a meeting.",
+      "argument": "NBIM's guidelines explicitly state support for shareholder written consent rights (\"Shareholders should in certain circumstances have the opportunity to raise issues of material importance without having to wait for management to schedule a meeting\"). Deere's existing special meeting right is notably restrictive (25% threshold plus one-year holding period), which strengthens the case for an alternative written consent mechanism. NBIM's recent voting record shows it supported this exact proposal type at several large-cap companies (Visa, Jabil, Delta, CDW) in the past year, suggesting a leaning toward supporting rather than opposing such proposals, despite some against votes elsewhere."
+     },
+     {
+      "vote": "against",
+      "confidence": 58,
+      "quote": "We will support the right of shareholders representing 50 percent of outstanding shares to act by written consent, i.e. act without calling a formal meeting of shareholders.",
+      "argument": "NBIM's guidelines explicitly support shareholder written-consent rights, and in the 12 months before this vote NBIM backed similar written-consent proposals (Visa, Jabil, Delta, CDW) over board objections, especially where special-meeting rights are restrictive. Deere's special meeting right requires 25% ownership plus a one-year holding period, a notably restrictive threshold that the proposal's supporting statement specifically criticizes, aligning with NBIM's stated preference for shareholder empowerment mechanisms."
+     },
+     {
+      "vote": "against",
+      "confidence": 58,
+      "quote": "We will support the right of shareholders representing 50 percent of outstanding shares to act by written consent, i.e. act without calling a formal meeting of shareholders.",
+      "argument": "NBIM's guidelines explicitly support shareholders' ability to act by written consent, and its recent voting pattern shows growing support for such proposals (For at Visa, Jabil, Delta, CDW in 2025-26). Deere's restrictive 25%/one-year special meeting threshold strengthens the case for this alternative mechanism, despite board's objections about circumventing established process."
+     },
+     {
+      "vote": "against",
+      "confidence": 68,
+      "quote": "Shareholders should in certain circumstances have the opportunity to raise issues of material importance without having to wait for management to schedule a meeting.",
+      "argument": "NBIM's guidelines explicitly support shareholder rights to act outside scheduled meetings, and NBIM has voted FOR nearly identical written-consent proposals at Visa, Jabil, Delta, and CDW this same cycle despite board opposition. Deere's restrictive special-meeting threshold (25% ownership, 1-year holding) strengthens the case, as NBIM's rationale for written consent applies squarely here."
+     },
+     {
+      "vote": "against",
+      "confidence": 62,
+      "quote": "We will support the right of shareholders representing 50 percent of outstanding shares to act by written consent, i.e. act without calling a formal meeting of shareholders.",
+      "argument": "NBIM's guidelines explicitly support shareholder rights to act by written consent, and its most recent comparable votes (Visa, Jabil, Delta, CDW\u2014all within the last year) sided with shareholders against board recommendations on this exact proposal type, despite board arguments about redundancy with special-meeting rights."
+     },
+     {
+      "vote": "against",
+      "confidence": 68,
+      "quote": "Shareholders should in certain circumstances have the opportunity to raise issues of material importance without having to wait for management to schedule a meeting.",
+      "argument": "NBIM's guidelines explicitly support shareholders' right to act by written consent when meeting called thresholds are restrictive, and its recent voting record shows it backed identical \"Provide Right to Act by Written Consent\" proposals at Visa, Jabil, Delta, and CDW despite board opposition. Deere's 25%-with-one-year-holding threshold for special meetings is notably restrictive, aligning with NBIM's stated principle."
+     }
+    ],
+    "question": ""
+   },
+   "DIS-2026-03-18-3": {
+    "case_id": "DIS-2026-03-18-3",
+    "method": "six",
+    "first": [
+     "against",
+     "against",
+     "against",
+     "against",
+     "against",
+     "against"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against",
+     "against",
+     "against",
+     "against"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "against",
+      "confidence": 68,
+      "quote": "RSUs generally vest one-third per year over three years.",
+      "argument": "NBIM voted Against Disney's say-on-pay in both 2024 and 2025 citing lack of 5-10 year share lockups, pension transparency, and benefit rationale concerns. Nothing in this year's proxy shows these structural issues were remedied\u2014PBUs/options still vest on standard 3-year schedules, not extended lockups. NBIM's pattern of consistently voting Against similar large-cap US say-on-pay resolutions on these same grounds supports continuity."
+     },
+     {
+      "vote": "against",
+      "confidence": 68,
+      "quote": "A substantial proportion of annual remuneration should be provided as shares that are locked in for five to ten years, regardless of resignation or retirement.",
+      "argument": "NBIM voted against Disney's say-on-pay in both 2024 and 2025 citing lock-in periods, transparency, and pension concerns. The 2026 proxy shows no evidence these structural issues were resolved\u2014PBUs still vest on standard schedules, not the 5-10 year lock-ins NBIM requires, and pay remains very high. Absent clear remediation, NBIM's consistent history suggests continued opposition."
+     },
+     {
+      "vote": "against",
+      "confidence": 70,
+      "quote": "A substantial proportion of annual remuneration should be provided as shares that are locked in for five to ten years, regardless of resignation or retirement.",
+      "argument": "NBIM voted against Disney's say-on-pay in both 2024 and 2025 citing insufficient lock-in periods, pension excess, and transparency concerns. Nothing in this proxy shows structural changes to RSU/PBU lock-in duration or pension treatment that would resolve those stated concerns, so the same guideline-based objections likely persist."
+     },
+     {
+      "vote": "against",
+      "confidence": 75,
+      "quote": "RSUs generally vest one-third per year over three years.",
+      "argument": "NBIM voted against Disney's say-on-pay in both 2024 and 2025 citing insufficient lock-in periods, pensionable income, and transparency concerns. The proxy shows RSUs still vest one-third annually over three years (not 5-10 years), and no evidence these recurring structural concerns were addressed, consistent with NBIM's broader pattern against such pay proposals."
+     },
+     {
+      "vote": "against",
+      "confidence": 72,
+      "quote": "RSUs generally vest one-third per year over three years.",
+      "argument": "NBIM voted against Disney's say-on-pay in both 2024 and 2025 citing insufficient lock-in periods (prefers 5-10 years post-vesting), transparency, and pensionable income concerns. This year's program retains the same structure\u2014RSUs/PBUs vesting over three years with no extended holding requirement\u2014with no evidence these structural concerns were addressed, so the same guideline-based objection should apply again."
+     },
+     {
+      "vote": "against",
+      "confidence": 68,
+      "quote": "Unless otherwise noted, RSUs will vest one-third on each of the first three anniversaries of the grant date.",
+      "argument": "NBIM has repeatedly voted Against Disney's say-on-pay (2024, 2025) citing lack of 5-10 year share lock-ins and pension/benefit concerns. This year's disclosure still shows standard 3-year vesting/cliff-vest schedules, not the long lock-ins NBIM's guidelines require, with no evidence the structural concern was remedied."
+     }
+    ],
+    "question": ""
+   },
+   "TSN-2026-02-05-4": {
+    "case_id": "TSN-2026-02-05-4",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 68,
+      "quote": "Over 98% of the votes cast at the 2023 Annual Meeting of Shareholders on the non-binding advisory proposal on the compensation of our NEOs",
+      "argument": "Tyson's program ties ~87% of NEO pay to performance, includes clawback, double-trigger, no hedging/pledging, and strong ownership guidelines. Prior say-on-pay received 98% support, suggesting no unresolved shareholder concern. No disclosed red flags (excessive pensions, misaligned incentives, problematic one-offs) appear in the proxy, unlike cases where NBIM opposed mega-cap tech pay packages."
+     },
+     {
+      "vote": "with",
+      "confidence": 62,
+      "quote": "Over 98% of the votes cast at the 2023 Annual Meeting of Shareholders on the non-binding advisory proposal on the compensation of our NEOs",
+      "argument": "Tyson's pay program shows strong pay-at-risk (87-90%), performance-based equity with rigorous EBITDA/TSR metrics, double-trigger CIC, clawback policy, stock ownership guidelines, and no hedging/pledging\u2014aligning with NBIM's stated practices. Prior say-on-pay received 98% support. No disclosed vesting/holding-period deficiencies or excessive pension/severance concerns like those cited in NBIM's recent \"against\" votes at Microsoft, Cisco, and Palo Alto Networks."
+     },
+     {
+      "vote": "with",
+      "confidence": 68,
+      "quote": "approximately 87% of the target total compensation opportunity for our named executive officers was at risk",
+      "argument": "Tyson's pay program aligns with NBIM's stated preferences: ~87-90% of NEO pay is at-risk, performance-based (EBITDA, relative TSR), with stock ownership guidelines, clawback policy, double-trigger vesting, and no hedging/pledging. No disclosed concerns about pensions, one-off payments, or misalignment with long-term value creation appear in the proxy, unlike cases where NBIM voted against."
+     },
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "approximately 87% of the target total compensation opportunity for our named executive officers was at risk",
+      "argument": "Tyson discloses strong pay-for-performance features (87% at-risk pay, clawback, double-trigger CIC, no hedging/pledging, stock ownership guidelines) with no disclosed concerns about severance, pensions, or misalignment. This mirrors other 2026 \"for\" votes (Atmos, Aramark, Franklin, Dolby) rather than the against-votes at tech peers, where NBIM's stated rationale centered on insufficient share lock-in periods not evidenced as a problem here."
+     },
+     {
+      "vote": "with",
+      "confidence": 75,
+      "quote": "Over 98% of the votes cast at the 2023 Annual Meeting of Shareholders on the non-binding advisory proposal on the compensation of our NEOs",
+      "argument": "Tyson's program ties ~87-90% of NEO pay to performance, includes clawback, double-trigger vesting, no hedging/pledging, and strong ownership guidelines. Prior say-on-pay vote received 98% support with no indication of unaddressed shareholder concerns. No evidence of excessive pensions, one-off payments, or misalignment with long-term value creation that would trigger NBIM's against criteria."
+     },
+     {
+      "vote": "with",
+      "confidence": 68,
+      "quote": "approximately 87% of the target total compensation opportunity for our named executive officers was at risk",
+      "argument": "Tyson's program ties ~87-90% of pay to performance, uses three-year vesting performance stock, strong ownership guidelines, clawback, and no hedging/pledging\u2014consistent with NBIM's pay-for-performance principles. No disclosed concerns about pension excess, severance, or vesting misalignment (unlike Cisco/Microsoft cases), and prior say-on-pay support was 98%. This matches NBIM's typical \"for\" pattern on similar well-structured large-cap pay proposals."
+     }
+    ],
+    "question": ""
+   },
+   "TSN-2026-02-05-5": {
+    "case_id": "TSN-2026-02-05-5",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 72,
+      "quote": "Detailed disclosure with respect to the Company's capital structure and security ownership is provided to shareholders annually in the proxy statement and in other filings made with the SEC.",
+      "argument": "NBIM voted Against this identical Tyson proposal in 2025, aligning with the board, and this year's proposal is unchanged. NBIM's guidelines don't explicitly require class-based vote disclosure, and the company already discloses capital structure and ownership details, supporting consistency with prior precedent at this specific company."
+     },
+     {
+      "vote": "with",
+      "confidence": 75,
+      "quote": "2025-02-06, Tyson Foods, Inc.: Disclosure of Voting Results Based on Class of Shares. Board said Against, NBIM voted Against.",
+      "argument": "This is the identical proposal at the same company as last year, where NBIM voted With the board (Against the proposal). NBIM distinguished this from Meta's case; Tyson already discloses its dual-class structure extensively, and NBIM found that sufficient. Direct precedent at the same company is the strongest evidence here."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "Detailed disclosure with respect to the Company\u2019s capital structure and security ownership is provided to shareholders annually in the proxy statement and in other filings made with the SEC.",
+      "argument": "This is the identical proposal NBIM voted on at Tyson in 2025, where it sided with the board (Against). Tyson already discloses dual-class structure and voting mechanics in its proxy, and NBIM distinguished this from Meta's case, treating class-based vote disclosure as unnecessary absent other concerns."
+     },
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "Detailed disclosure with respect to the Company\u2019s capital structure and security ownership is provided to shareholders annually in the proxy statement and in other filings made with the SEC.",
+      "argument": "This is the identical proposal NBIM already voted on at Tyson's prior meeting (2025-02-06), where it sided with the board (Against). Tyson already discloses capital structure and voting rights by class in its proxy, and NBIM's dual-class concerns are addressed via voting rights guidelines rather than per-class result disclosure. Consistent precedent at this same company supports continuing Against."
+     },
+     {
+      "vote": "with",
+      "confidence": 80,
+      "quote": "2025-02-06, Tyson Foods, Inc.: Disclosure of Voting Results Based on Class of Shares. Board said Against, NBIM voted Against.",
+      "argument": "Identical proposal at Tyson was voted Against (with board) at the 2025 meeting, unlike at Meta where NBIM supported disclosure. NBIM distinguishes cases; at Tyson it has consistently sided with the board, likely due to existing capital structure disclosure already satisfying informational needs."
+     },
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "Disclosure of Voting Results Based on Class of Shares. Board said Against, NBIM voted Against.",
+      "argument": "This exact proposal at Tyson was voted on last year (2025), and NBIM voted Against, siding with the board. NBIM contrasted this with Meta where it supported disclosure\u2014suggesting Tyson's existing capital structure disclosures were deemed sufficient. Direct precedent at the same company outweighs general guideline language favoring disclosure."
+     }
+    ],
+    "question": ""
+   },
+   "SANM-2026-03-09-4": {
+    "case_id": "SANM-2026-03-09-4",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "our stockholders are being asked to approve an additional 1,200,000 shares for issuance under the 2019 Plan",
+      "argument": "Sanmina's plan amendment adds only 1.2M shares (~10% increase) to a 11.69M reserve, well within NBIM's dilution thresholds, and the company shows strong pay-governance practices (clawback, no repricing, no gross-ups, 82% say-on-pay support). NBIM supported this identical plan at this same company last year."
+     },
+     {
+      "vote": "with",
+      "confidence": 70,
+      "quote": "our stockholders are being asked to approve an additional 1,200,000 shares for issuance under the 2019 Plan",
+      "argument": "The amendment adds 1.2M shares to a plan with 12.89M total, a modest, non-excessive increase. No disclosed pay-structure red flags; NBIM voted For on this same Sanmina plan last year and say-on-pay got 82% support, with no stockholder requests for change left unaddressed."
+     },
+     {
+      "vote": "with",
+      "confidence": 70,
+      "quote": "stockholders are being asked to approve an additional 1,200,000 shares for issuance under the 2019 Plan",
+      "argument": "Sanmina seeks only 1.2M additional shares (a modest increase to its 2019 Plan), its say-on-pay received 82% support, and NBIM approved this identical plan last year. No evidence of repricing, excessive dilution, or misaligned pay structures that triggered NBIM's \"against\" votes elsewhere."
+     },
+     {
+      "vote": "with",
+      "confidence": 80,
+      "quote": "our stockholders are being asked to approve an additional 1,200,000 shares for issuance under the 2019 Plan",
+      "argument": "Sanmina's plan adds only 1.2M shares to an existing pool, includes strong safeguards (mandatory CEO holding period, capped incentives, no repricing, no tax gross-ups, say-on-pay support ~82%). NBIM supported this identical proposal last year with no governance concerns raised in guidelines."
+     },
+     {
+      "vote": "with",
+      "confidence": 68,
+      "quote": "stockholders are being asked to approve an additional 1,200,000 shares for issuance under the 2019 Plan",
+      "argument": "This is a routine share-reserve increase (1.2M shares) to an existing plan with strong governance features (no repricing, mandatory CEO holding period, clawback, no gross-ups). NBIM voted For on this identical proposal type at Sanmina last year, and the request isn't flagged as excessive dilution."
+     },
+     {
+      "vote": "with",
+      "confidence": 75,
+      "quote": "No guaranteed bonus payments for CEO. No repricing of options. No tax gross ups.",
+      "argument": "Sanmina's plan is a modest 1.2M share increase, with disclosed strong governance safeguards (no repricing, no tax gross-ups, capped incentives, clawback, CEO holding period). NBIM supported Sanmina's identical 2025 plan amendment. No evidence here mirrors the concerns that led NBIM to oppose plans at Tesla, Hormel, or Synaptics."
+     }
+    ],
+    "question": ""
+   },
+   "BEN-2026-02-03-3": {
+    "case_id": "BEN-2026-02-03-3",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "The Employee Stock Investment Plan offers eligible employees the opportunity to acquire common stock of the Company through periodic payroll deductions",
+      "argument": "This is a standard qualified ESPP amendment with typical features (6-month purchase periods, 5% ownership cap, $25,000 Section 423 limit), not an executive remuneration plan. NBIM's recent pattern consistently supports such employee stock purchase plans (MSC Industrial, FactSet, Western Digital, ResMed), distinguishing them from omnibus/executive stock plans it opposes over pay-structure concerns."
+     },
+     {
+      "vote": "with",
+      "confidence": 88,
+      "quote": "no participant may purchase more than 6,000 shares of common stock on any one purchase date",
+      "argument": "This is a standard Section 423 qualified Employee Stock Purchase Plan amendment allowing broad-based employee stock purchases at a discount, with standard IRS limits ($25,000/year, 5% ownership cap). NBIM has consistently voted \"for\" similar ESPP amendments at comparable companies (MSC Industrial, FactSet, Western Digital, ResMed), with no governance concerns flagged."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "The Employee Stock Investment Plan offers eligible employees the opportunity to acquire common stock of the Company through periodic payroll deductions",
+      "argument": "This is a standard qualified ESPP amendment allowing employees to buy stock at a discount, consistent with NBIM's recent \"for\" votes on identical ESPP proposals at MSC Industrial, FactSet, Western Digital, and ResMed. No governance red flags (independence, dilution, related-party) are present in the disclosed terms."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "The Employee Stock Investment Plan offers eligible employees the opportunity to acquire common stock of the Company through periodic payroll deductions that will be applied towards the purchase of the Company\u2019s common stock at a discount from the then current market price.",
+      "argument": "This is a standard qualified ESPP amendment allowing discounted stock purchases via payroll deduction, consistent with Section 423 limits. NBIM has consistently voted For on similar ESPP proposals at MSC Industrial, FactSet, Western Digital, and ResMed, with no disclosed concerns about dilution or terms here."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "The Employee Stock Investment Plan offers eligible employees the opportunity to acquire common stock of the Company through periodic payroll deductions",
+      "argument": "This is a standard qualified ESPP amendment allowing employees to buy stock at a discount via payroll deductions, with normal Section 423 limits ($25,000/year, 5% ownership cap). NBIM has consistently supported similar ESPP amendments at other companies (MSC Industrial, FactSet, Western Digital, ResMed) with no governance concerns raised. No red flags in disclosure or terms here."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "The Employee Stock Investment Plan offers eligible employees the opportunity to acquire common stock of the Company through periodic payroll deductions",
+      "argument": "This is a standard Section 423 qualified employee stock purchase plan amendment with typical limits (6,000 shares/period, $25,000/year cap). NBIM has consistently voted \"for\" similar qualified ESPP amendments at comparable companies (MSC Industrial, FactSet, Western Digital, ResMed), distinguishing them from omnibus stock plans it opposed. No disclosed governance or structural concerns here."
+     }
+    ],
+    "question": ""
+   },
+   "DLB-2026-02-03-2": {
+    "case_id": "DLB-2026-02-03-2",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 75,
+      "quote": "We do not provide \"golden parachute\" excise tax gross-ups for our executive officers.",
+      "argument": "Dolby's pay program shows double-trigger vesting, no excise tax gross-ups, performance-conditioned PSUs tied to relative TSR, and no material changes from the prior year, when NBIM itself voted For with 99% shareholder support. Unlike Microsoft/Cisco/Palo Alto cases, no pension or one-off payment red flags are disclosed here."
+     },
+     {
+      "vote": "with",
+      "confidence": 75,
+      "quote": "We do not provide \"golden parachute\" excise tax gross-ups for our executive officers.",
+      "argument": "Dolby's pay program shows strong alignment: PSUs tied to relative TSR, double-trigger vesting, no excise tax gross-ups, stock ownership guidelines, and 99% prior shareholder support with no material changes. No evidence of excessive pensions, golden parachutes, or structural misalignment that would trigger NBIM's against criteria, consistent with NBIM's own \"For\" vote last year."
+     },
+     {
+      "vote": "with",
+      "confidence": 75,
+      "quote": "resulting in the vesting of such awards at 70.37% of target",
+      "argument": "Dolby's pay structure shows strong performance alignment: PSUs vested at only 70.37% after negative relative TSR, no golden parachute tax gross-ups, double-trigger vesting, and prior year's say-on-pay received ~99% support with NBIM voting For. No disclosed concerns about pensions, one-off payments, or misalignment appear in the proxy, consistent with NBIM's established support pattern here."
+     },
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "We do not provide \u201cgolden parachute\u201d excise tax gross-ups for our executive officers.",
+      "argument": "Dolby's pay program uses double-trigger vesting, no golden parachute tax gross-ups, PSUs tied to relative TSR, and received ~99% prior shareholder support with no material changes. No evidence of excessive pensions, perquisites, or misalignment that drove NBIM's recent \"against\" votes elsewhere (e.g., Microsoft, Cisco). This matches NBIM's default support for well-structured, aligned compensation programs."
+     },
+     {
+      "vote": "with",
+      "confidence": 72,
+      "quote": "We do not provide \"golden parachute\" excise tax gross-ups for our executive officers.",
+      "argument": "No red flags like excessive pensions, gross-ups, or golden parachutes are disclosed; pay is heavily performance-linked (PSUs tied to relative TSR, double-trigger vesting), and 99% shareholder support last year. NBIM backed Dolby's say-on-pay previously, unlike recent tech peers flagged for pension/benefit concerns."
+     },
+     {
+      "vote": "with",
+      "confidence": 75,
+      "quote": "We do not provide \"golden parachute\" excise tax gross-ups for our executive officers.",
+      "argument": "Dolby's pay program shows strong pay-performance alignment: PSUs tied to relative TSR (vesting cut to 70% after negative TSR), double-trigger vesting, no golden parachute tax gross-ups, and limited perquisites. No material changes occurred, and shareholders gave ~99% support last year. Unlike the mega-cap tech companies NBIM opposed, there's no evidence here of excessive pensions, opaque benefits, or misaligned incentives."
+     }
+    ],
+    "question": ""
+   },
+   "DIS-2026-03-18-4": {
+    "case_id": "DIS-2026-03-18-4",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 82,
+      "quote": "None of the criteria for eligible organizations are based on religious status of the organization, and the criteria apply equally to all organizations",
+      "argument": "NBIM has consistently voted against near-identical \"religious discrimination/exclusion\" reporting proposals (Walmart, Yum!, IBM) absent evidence of significant management gaps. Disney's proxy disputes the factual premise, stating religious charities are not excluded and criteria apply equally regardless of religious affiliation, showing no significant disclosed gap in oversight."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "None of the criteria for eligible organizations are based on religious status of the organization, and the criteria apply equally to all organizations regardless of whether the organization has a religious affiliation.",
+      "argument": "NBIM has consistently voted against near-identical \"religious discrimination\" gift-matching proposals (Walmart, Yum!, IBM) where no significant management gap was shown. Here, the board states the proposal's factual premise is wrong\u2014quoted exclusionary language \"cannot actually be found in the current terms and conditions\"\u2014undermining the case for a report."
+     },
+     {
+      "vote": "with",
+      "confidence": 87,
+      "quote": "None of the criteria for eligible organizations are based on religious status of the organization, and the criteria apply equally to all organizations regardless of whether the organization has a religious affiliation.",
+      "argument": "NBIM has consistently voted against near-identical \"religious discrimination in matching gifts/benefits\" proposals at Yum, Walmart, IBM, Deere, finding no significant gap in management/reporting. Disney's board similarly states its program's criteria are religion-neutral and factually rebuts the proposal's quoted language, indicating no demonstrated gap warranting a report."
+     },
+     {
+      "vote": "with",
+      "confidence": 82,
+      "quote": "None of the criteria for eligible organizations are based on religious status of the organization, and the criteria apply equally to all organizations regardless of whether the organization has a religious affiliation.",
+      "argument": "Consistent with NBIM's repeated votes against near-identical \"religious discrimination in gift-matching\" proposals at Yum!, Walmart and IBM, where it found no significant gaps in company management/reporting. Disney's proxy similarly refutes the factual premise, showing criteria apply equally regardless of religious affiliation, making the report unnecessary."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "None of the criteria for eligible organizations are based on religious status of the organization, and the criteria apply equally to all organizations",
+      "argument": "NBIM has consistently voted against nearly identical \"religious discrimination/exclusion\" reporting proposals at Disney, Walmart, Yum, IBM, and Deere, finding no significant gaps in company management or reporting. Disney's proxy disputes the factual premise, showing criteria are religion-neutral, mirroring prior cases where NBIM sided with the board."
+     },
+     {
+      "vote": "with",
+      "confidence": 82,
+      "quote": "None of the criteria for eligible organizations are based on religious status of the organization, and the criteria apply equally to all organizations",
+      "argument": "NBIM has consistently voted against near-identical \"religious discrimination/gift-matching exclusion\" proposals (Disney 2025, Walmart, Yum!, IBM, Deere) where companies showed no significant gaps in management. Here Disney specifically disputes the factual premise, stating religious charities are not excluded and the quoted policy language doesn't exist in current terms\u2014undermining the proposal's basis and value."
+     }
+    ],
+    "question": ""
+   },
+   "SBUX-2026-03-25-8": {
+    "case_id": "SBUX-2026-03-25-8",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "references undefined, subjective terms such as \u201cpoliticized corporate partner\u201d that would make it difficult, if not impossible, to implement the proposal",
+      "argument": "This proposal relies on an undefined, subjective term (\"politicized corporate partners\") and doesn't clearly target a material sustainability risk unique to Starbucks. NBIM's guidelines reject proposals that don't address a material/salient risk or that are too vague to implement, consistent with NBIM's pattern of opposing similarly framed social-issue reports at Starbucks and peer companies this cycle."
+     },
+     {
+      "vote": "with",
+      "confidence": 75,
+      "quote": "We will not support a shareholder proposal that does not address a material sustainability risk or salient issue for the sector.",
+      "argument": "The proposal relies on an undefined, subjective term (\"politicized corporate partner\") and doesn't demonstrate a significant gap in Starbucks' management of a material sustainability risk, consistent with NBIM's pattern of opposing vague, non-material social-policy reporting requests."
+     },
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "it references undefined, subjective terms such as \u201cpoliticized corporate partner\u201d that would make it difficult, if not impossible, to implement the proposal",
+      "argument": "This proposal uses vague, undefined terms like \"politicized corporate partner,\" making implementation infeasible, and does not identify a significant gap in Starbucks' management of a material sustainability risk\u2014consistent with NBIM's pattern of opposing similarly vague or non-material social proposals (e.g., Deere, Disney gift-matching report)."
+     },
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "it references undefined, subjective terms such as \u201cpoliticized corporate partner\u201d that would make it difficult, if not impossible, to implement the proposal",
+      "argument": "This proposal uses undefined, subjective terminology (\"politicized corporate partners\") and targets a narrow political/culture-war issue rather than a demonstrated material sustainability gap. NBIM's pattern shows it votes against reports when the company lacks a significant management/reporting gap on the relevant issue, consistent with similar recent religious/political charity-related proposals at Starbucks, Disney, and Deere.\n\nPolicy consideration (board's view on vagueness) and NBIM's repeated \"no significant gap\" rationale on comparable social-risk proposals both support siding with the board."
+     },
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "We will not support a shareholder proposal that does not address a material sustainability risk or salient issue for the sector.",
+      "argument": "This proposal targets an undefined, politically-charged concept (\"politicized corporate partner\") rather than a demonstrated material sustainability risk gap. NBIM has consistently voted against similar narrowly-framed, ideologically-driven disclosure requests (e.g., Disney and Deere religious/faith-based proposals) where no significant management or reporting gap was shown."
+     },
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "including because it references undefined, subjective terms such as \u201cpoliticized corporate partner\u201d that would make it difficult, if not impossible, to implement the proposal",
+      "argument": "The proposal relies on an undefined, subjective term (\"politicized corporate partner\") and does not identify a clear, material sustainability risk gap in Starbucks' management or reporting. This mirrors NBIM's consistent pattern of opposing vague, non-material shareholder proposals (e.g., Disney, Deere, QUALCOMM votes), supporting the board's view."
+     }
+    ],
+    "question": ""
+   },
+   "SBUX-2026-03-25-7": {
+    "case_id": "SBUX-2026-03-25-7",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 80,
+      "quote": "Starbucks already maintains a robust and transparent pay equity process, which is reviewed annually and designed to ensure equitable",
+      "argument": "NBIM has consistently voted against this identical \"Report on Gender-Based Compensation and Benefits Inequities\" proposal at Visa, Mastercard, PepsiCo, and J&J, finding no significant gap in company management/reporting. Starbucks states it already maintains a robust, annually-reviewed pay equity process, and the proposal is tied to politically contentious healthcare topics rather than a clear sustainability disclosure gap.\n\nConfidence: 80"
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "Starbucks already maintains a robust and transparent pay equity process, which is reviewed annually and designed to ensure equitable",
+      "argument": "NBIM has consistently voted Against this identical \"Report on Gender-Based Compensation and Benefits Inequities\" proposal at Visa, Mastercard, PepsiCo, and J&J, finding no significant gaps in company management/reporting of the issue. Starbucks discloses an existing robust, annually-reviewed pay equity process, matching the pattern where NBIM sides with the board."
+     },
+     {
+      "vote": "with",
+      "confidence": 80,
+      "quote": "Starbucks already maintains a robust and transparent pay equity process, which is reviewed annually and designed to ensure equitable",
+      "argument": "This closely mirrors prior gender pay equity proposals at Visa, Mastercard, PepsiCo and J&J, all voted against by NBIM. Starbucks states it already maintains a robust, annually reviewed pay equity process, and no significant gap in management/reporting is evidenced in the documents."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "Starbucks already maintains a robust and transparent pay equity process, which is reviewed annually and designed to ensure equitable",
+      "argument": "NBIM has consistently voted against this identical proposal template at Visa, Mastercard, PepsiCo, and J&J, finding no significant gaps in company management/reporting of the relevant sustainability risk. Starbucks states it already maintains a robust, annually-reviewed pay equity process, and the proposal appears overly prescriptive/politically motivated rather than addressing a material gap."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "Starbucks already maintains a robust and transparent pay equity process, which is reviewed annually and designed to ensure equitable",
+      "argument": "NBIM has consistently voted Against this identical \"Report on Gender-Based Compensation and Benefits Inequities\" proposal at Visa, Mastercard, PepsiCo, and J&J, finding no significant gap in company management/reporting of the relevant risk. Starbucks already discloses a pay equity process, and nothing suggests material gaps warranting disclosure beyond board discretion."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "Starbucks already maintains a robust and transparent pay equity process, which is reviewed annually and designed to ensure equitable",
+      "argument": "Consistent with NBIM's identical prior votes against this same proposal at Visa, Mastercard, PepsiCo, and J&J. Starbucks already maintains an annual pay equity review, and the proposal appears politically motivated rather than addressing a demonstrated material gap in sustainability reporting/management."
+     }
+    ],
+    "question": ""
+   },
+   "AMAT-2026-03-12-1j": {
+    "case_id": "AMAT-2026-03-12-1j",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "Each director attended over 75% of all Board and applicable committee meetings held during fiscal 2025.",
+      "argument": "McGregor is independent, attended over 75% of meetings, holds only one other current public directorship (Equifax), and serves appropriately on Audit and Strategy committees. No governance red flags (overboarding, attendance, independence) apply. NBIM voted \"For\" this same director at this same company last year, consistent with continued support."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "Each director attended over 75% of all Board and applicable committee meetings held during fiscal 2025.",
+      "argument": "McGregor is an independent director with relevant semiconductor industry expertise, serves on Audit and Strategy committees, meets attendance standards, and has only one other current public directorship. No governance red flags apply. NBIM voted \"For\" this same director at this same company in 2025, consistent with supporting the board here again."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "Each director attended over 75% of all Board and applicable committee meetings held during fiscal 2025.",
+      "argument": "McGregor is independent, attended >75% of meetings, holds only one other public directorship (Equifax), and serves appropriately on Audit and Strategy committees without conflicts. NBIM voted For this same director in 2025. No evidence of time-commitment, independence, or accountability failures that would trigger withholding support."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "Each director attended over 75% of all Board and applicable committee meetings held during fiscal 2025.",
+      "argument": "McGregor is an independent director with relevant industry expertise, serves on only one other public board (Equifax), has attended over 75% of meetings, and NBIM supported his election at this same company in 2025. No disclosed concerns meet any of NBIM's stated grounds for withholding support."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "Each director attended over 75% of all Board and applicable committee meetings held during fiscal 2025.",
+      "argument": "McGregor is independent, attends meetings, holds only one other current public directorship (Equifax), and brings relevant semiconductor/industry expertise. No governance red flags (time commitment, attendance, conflicts) appear in the proxy, and NBIM voted \"For\" him at this same company in 2025."
+     },
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "Each director attended over 75% of all Board and applicable committee meetings held during fiscal 2025.",
+      "argument": "McGregor is independent, attends meetings adequately (company reports >75% attendance), has relevant industry expertise, and NBIM already voted \"for\" him at this same company last year. No disclosed independence, attendance, overboarding, or accountability concerns apply under NBIM's guidelines."
+     }
+    ],
+    "question": ""
+   },
+   "MMS-2026-03-10-1g": {
+    "case_id": "MMS-2026-03-10-1g",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 88,
+      "quote": "all of our directors attended at least 75% of the aggregate Board and applicable committee meetings",
+      "argument": "Ruddy is deemed independent, serves on Audit and N&G committees meeting independence requirements, met the 75% attendance threshold, and shows no overboarding or misconduct issues. NBIM voted For on this same director last year with identical facts pattern, so consistency supports backing the board again."
+     },
+     {
+      "vote": "with",
+      "confidence": 88,
+      "quote": "The Board of Directors in its business judgment has determined that the following directors are independent as defined by NYSE listing standards",
+      "argument": "Ruddy is deemed independent, attended \u226575% of meetings, sits on only two committees, and NBIM supported his election at this same company last year with no new red flags disclosed (no governance failures, adverse audit opinion, or misconduct)."
+     },
+     {
+      "vote": "with",
+      "confidence": 80,
+      "quote": "the following directors are independent as defined by NYSE listing standards: Anne K. Altman, John J. Haley, Jan D. Madsen, Richard A. Montoni, Gayathri Rajan, Raymond B. Ruddy, and Michael J. Warren",
+      "argument": "Ruddy is deemed independent by the board, meets attendance (\u226575%) and audit-committee independence requirements, and has no disclosed conflicts, overboarding, or misconduct. NBIM voted \"For\" this same director last year with identical facts, and nothing in the guidelines flags age or tenure alone as disqualifying."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "The Board of Directors in its business judgment has determined that the following directors are independent as defined by NYSE listing standards: Anne K. Altman, John J. Haley, Jan D. Madsen, Richard A. Montoni, Gayathri Rajan, Raymond B. Ruddy, and Michael J. Warren.",
+      "argument": "Ruddy is deemed independent by the board, met 75%+ attendance, serves as an audit committee financial expert, and has no disclosed conflicts, overboarding, or governance failures. NBIM supported his election last year on identical facts, with no new red flags raised in this proxy."
+     },
+     {
+      "vote": "with",
+      "confidence": 88,
+      "quote": "all of our directors attended at least 75% of the aggregate Board and applicable committee meetings",
+      "argument": "Ruddy is deemed independent by the board, serves on Audit and N&G committees meeting independence requirements, attended \u226575% of meetings, and no governance, financial, or sustainability red flags are disclosed. NBIM voted \"For\" this same director last year under identical circumstances."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "The Board of Directors in its business judgment has determined that the following directors are independent as defined by NYSE listing standards",
+      "argument": "Ruddy is deemed independent by the board, meets attendance (\u226575%), serves as audit committee financial expert, and NBIM supported his election last year with no new red flags (independence, time commitment, misconduct) disclosed in this proxy."
+     }
+    ],
+    "question": ""
+   },
+   "JEF-2026-03-26-1b": {
+    "case_id": "JEF-2026-03-26-1b",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 88,
+      "quote": "All of our director nominees then serving at the 2025 Annual Meeting of Shareholders attended at least 75% of the meetings of our Board of Directors and Committees on which they served during fiscal 2025.",
+      "argument": "Beyer is an independent director with relevant financial services expertise, serving on Compensation and Risk committees; no attendance, independence, or conduct issues are disclosed. NBIM supported his election at this same company last year and the board's general attendance record meets NBIM's 75% threshold."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "All of our director nominees then serving at the 2025 Annual Meeting of Shareholders attended at least 75% of the meetings of our Board of Directors and Committees on which they served during fiscal 2025.",
+      "argument": "Beyer is an independent director with no disclosed conflicts, meets attendance and board-commitment thresholds, and NBIM supported his election at this same company just last year with no new adverse facts presented."
+     },
+     {
+      "vote": "with",
+      "confidence": 88,
+      "quote": "All of our director nominees then serving at the 2025 Annual Meeting of Shareholders attended at least 75% of the meetings of our Board of Directors and Committees on which they served during fiscal 2025.",
+      "argument": "Beyer is independent, co-chairs Compensation Committee, meets attendance threshold (all directors attended \u226575% of meetings in fiscal 2025), and shows no conflicts, misconduct, or excessive board overload. NBIM supported his election at this same company last year with no new red flags disclosed."
+     },
+     {
+      "vote": "with",
+      "confidence": 88,
+      "quote": "All of our director nominees then serving at the 2025 Annual Meeting of Shareholders attended at least 75% of the meetings",
+      "argument": "Beyer is an independent director with relevant financial services expertise, meets attendance and stock ownership requirements, and no conflicts (serves on Compensation and Risk committees, not Audit as executive). NBIM voted \"For\" this same director last year with no new red flags disclosed."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "All of our director nominees then serving at the 2025 Annual Meeting of Shareholders attended at least 75% of the meetings",
+      "argument": "Beyer is an independent director with no disclosed over-boarding, attended required meetings (board-wide \u226575% attendance disclosed), and co-chairs Compensation without being an executive. NBIM voted For this same election last year with no new concerns raised in the proxy."
+     },
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "All of our director nominees then serving at the 2025 Annual Meeting of Shareholders attended at least 75% of the meetings",
+      "argument": "Beyer is an independent director with no disclosed attendance, independence, or overboarding concerns. He meets 75% attendance (all nominees did per Passage 12), sits on Compensation and Risk committees (not Audit), and NBIM voted \"For\" this identical resolution last year with no new red flags presented."
+     }
+    ],
+    "question": ""
+   },
+   "ADI-2026-03-11-3": {
+    "case_id": "ADI-2026-03-11-3",
+    "method": "six",
+    "first": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with",
+     "with",
+     "with",
+     "with"
+    ],
+    "trusted": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 92,
+      "quote": "Audit Fees | $ | 7,703,000 | $ | 8,844,000",
+      "argument": "Non-audit fees (tax + other) are far below 50% of total fees in both years, auditor tenure/rotation safeguards exist, and no disclosed independence concerns. This matches NBIM's consistent \"For\" pattern on EY ratification votes, including ADI's own 2025 vote."
+     },
+     {
+      "vote": "with",
+      "confidence": 93,
+      "quote": "Total Fees | $ | 10,355,000 | $ | 10,562,000",
+      "argument": "Non-audit fees ($2.65M) are well below 50% of total fees ($10.36M), auditor is named and disclosed, no adverse opinion or replacement concerns noted. NBIM has voted for this exact proposal at ADI previously and consistently supports auditor ratifications meeting these criteria."
+     },
+     {
+      "vote": "with",
+      "confidence": 95,
+      "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+      "argument": "Auditor fees show no independence concerns: non-audit fees (Tax/Audit-Related/Other) are well under the 50% threshold NBIM applies, lead partner rotates every five years, and no disclosure or accounting irregularities are flagged. This aligns with NBIM's consistent \"For\" votes on EY ratifications at ADI and peer companies."
+     },
+     {
+      "vote": "with",
+      "confidence": 95,
+      "quote": "Total Fees | $ | 10,355,000 | $ | 10,562,000",
+      "argument": "Non-audit fees ($2,652,000) are well under 50% of total fees ($10,355,000), auditor is named and disclosed, no adverse opinion or material weakness flagged, and NBIM has consistently supported this same auditor ratification at ADI and peer companies."
+     },
+     {
+      "vote": "with",
+      "confidence": 96,
+      "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+      "argument": "Non-audit fees (tax+other) are well under 50% of total fees, auditor since 1967 with disclosed, pre-approved fees, no adverse opinion or auditor-identified irregularities. This matches NBIM's prior consistent \"For\" votes on EY ratifications, including ADI's own 2025 vote."
+     },
+     {
+      "vote": "with",
+      "confidence": 93,
+      "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+      "argument": "Non-audit fees (tax fees) are a modest fraction of total EY fees, well under the 50% threshold; EY has long tenure, independence maintained, Audit Committee pre-approves services. Consistent with NBIM's prior support of EY at ADI and peer companies."
+     }
+    ],
+    "question": ""
+   }
+  },
+  "one": {
+   "CBT-2026-03-12-1.3": {
+    "case_id": "CBT-2026-03-12-1.3",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "each director attended at least 75% of the aggregate of the total Board meetings and the total meetings held by all of the Committees",
+      "argument": "NBIM opposed Vanlancker in 2025 solely for insufficient time/attendance given his heavy Chairman roles (Aliaxis, SIKA). This year's proxy states every director met the 75% attendance threshold in fiscal 2025, resolving that specific concern. No other independence, committee, or conduct issues are flagged for him, so the prior basis for opposition no longer applies."
+     }
+    ],
+    "question": ""
+   },
+   "QCOM-2026-03-17-6": {
+    "case_id": "QCOM-2026-03-17-6",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 75,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "NBIM supports a special-meeting right with threshold between 10-25%. Qualcomm just adopted a 25% threshold (within that accepted range) with a one-year holding requirement. This mirrors Analog Devices, WESCO, Assurant and Align Technology, where NBIM voted with boards against lowering an already-compliant threshold to 10%."
+     }
+    ],
+    "question": ""
+   },
+   "WMG-2026-03-03-1j": {
+    "case_id": "WMG-2026-03-03-1j",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 62,
+      "quote": "each director attended at least 75% of the aggregate of all meetings of the Board and Committees on which he or she served, with the exception of Val Blavatnik, who attended 50% of such meetings",
+      "argument": "Last year NBIM opposed Lynton solely for attendance concerns. This year's proxy states each director, except Val Blavatnik, attended at least 75% of meetings\u2014Lynton is not flagged as an exception. With no attendance or independence issue disclosed for Lynton this cycle, NBIM's stated grounds for opposition no longer apply."
+     }
+    ],
+    "question": ""
+   },
+   "BEN-2026-02-03-4": {
+    "case_id": "BEN-2026-02-03-4",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 58,
+      "quote": "Reprice underwater stock options",
+      "argument": "The disclosed plan shows standard terms (10-year award limit, no repricing, no excise tax gross-ups, clawback policy, stock ownership guidelines) without evidence of excessive dilution, discretionary acceleration, or misaligned pay structure. NBIM has supported similar omnibus plan amendments (Omnicom, Valvoline, BD, Scotts Miracle-Gro) absent such red flags, reserving opposition for plans with specific structural concerns not evidenced here."
+     }
+    ],
+    "question": ""
+   },
+   "KEYS-2026-03-19-5": {
+    "case_id": "KEYS-2026-03-19-5",
+    "method": "one",
+    "first": [
+     "against"
+    ],
+    "final": [
+     "against"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "against",
+      "confidence": 85,
+      "quote": "We will support the right of shareholders to request a general meeting to be called, with a minimum ownership threshold of between 10 and 25 percent.",
+      "argument": "NBIM's guidelines explicitly support shareholder right to call special meetings at 10-25% ownership thresholds, and it has consistently voted FOR this exact proposal type against board recommendations at numerous peer companies (Qualcomm, Cintas, CMS Energy, Molina Healthcare). The 10% threshold here falls squarely within NBIM's stated acceptable range."
+     }
+    ],
+    "question": ""
+   },
+   "MTSI-2026-03-05-1.7": {
+    "case_id": "MTSI-2026-03-05-1.7",
+    "method": "one",
+    "first": [
+     "against"
+    ],
+    "final": [
+     "against"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "against",
+      "confidence": 62,
+      "quote": "we will not support the re-election of the chair of the nomination committee if the board does not include at least two members of each gender",
+      "argument": "Rosenband chairs the nominating and governance committee, but the current board has only one female director (Ocampo retired in 2025), failing NBIM's two-per-gender threshold for nomination chairs, unlike last year when two women served."
+     }
+    ],
+    "question": ""
+   },
+   "DE-2026-02-25-5": {
+    "case_id": "DE-2026-02-25-5",
+    "method": "one",
+    "first": [
+     "against"
+    ],
+    "final": [
+     "against"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "against",
+      "confidence": 55,
+      "quote": "Shareholders should in certain circumstances have the opportunity to raise issues of material importance without having to wait for management to schedule a meeting.",
+      "argument": "NBIM's guidelines explicitly state support for shareholder written consent rights (\"Shareholders should in certain circumstances have the opportunity to raise issues of material importance without having to wait for management to schedule a meeting\"). Deere's existing special meeting right is notably restrictive (25% threshold plus one-year holding period), which strengthens the case for an alternative written consent mechanism. NBIM's recent voting record shows it supported this exact proposal type at several large-cap companies (Visa, Jabil, Delta, CDW) in the past year, suggesting a leaning toward supporting rather than opposing such proposals, despite some against votes elsewhere."
+     }
+    ],
+    "question": ""
+   },
+   "DIS-2026-03-18-3": {
+    "case_id": "DIS-2026-03-18-3",
+    "method": "one",
+    "first": [
+     "against"
+    ],
+    "final": [
+     "against"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "against",
+      "confidence": 68,
+      "quote": "RSUs generally vest one-third per year over three years.",
+      "argument": "NBIM voted Against Disney's say-on-pay in both 2024 and 2025 citing lack of 5-10 year share lockups, pension transparency, and benefit rationale concerns. Nothing in this year's proxy shows these structural issues were remedied\u2014PBUs/options still vest on standard 3-year schedules, not extended lockups. NBIM's pattern of consistently voting Against similar large-cap US say-on-pay resolutions on these same grounds supports continuity."
+     }
+    ],
+    "question": ""
+   },
+   "TSN-2026-02-05-4": {
+    "case_id": "TSN-2026-02-05-4",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 68,
+      "quote": "Over 98% of the votes cast at the 2023 Annual Meeting of Shareholders on the non-binding advisory proposal on the compensation of our NEOs",
+      "argument": "Tyson's program ties ~87% of NEO pay to performance, includes clawback, double-trigger, no hedging/pledging, and strong ownership guidelines. Prior say-on-pay received 98% support, suggesting no unresolved shareholder concern. No disclosed red flags (excessive pensions, misaligned incentives, problematic one-offs) appear in the proxy, unlike cases where NBIM opposed mega-cap tech pay packages."
+     }
+    ],
+    "question": ""
+   },
+   "TSN-2026-02-05-5": {
+    "case_id": "TSN-2026-02-05-5",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 72,
+      "quote": "Detailed disclosure with respect to the Company's capital structure and security ownership is provided to shareholders annually in the proxy statement and in other filings made with the SEC.",
+      "argument": "NBIM voted Against this identical Tyson proposal in 2025, aligning with the board, and this year's proposal is unchanged. NBIM's guidelines don't explicitly require class-based vote disclosure, and the company already discloses capital structure and ownership details, supporting consistency with prior precedent at this specific company."
+     }
+    ],
+    "question": ""
+   },
+   "SANM-2026-03-09-4": {
+    "case_id": "SANM-2026-03-09-4",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "our stockholders are being asked to approve an additional 1,200,000 shares for issuance under the 2019 Plan",
+      "argument": "Sanmina's plan amendment adds only 1.2M shares (~10% increase) to a 11.69M reserve, well within NBIM's dilution thresholds, and the company shows strong pay-governance practices (clawback, no repricing, no gross-ups, 82% say-on-pay support). NBIM supported this identical plan at this same company last year."
+     }
+    ],
+    "question": ""
+   },
+   "BEN-2026-02-03-3": {
+    "case_id": "BEN-2026-02-03-3",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 85,
+      "quote": "The Employee Stock Investment Plan offers eligible employees the opportunity to acquire common stock of the Company through periodic payroll deductions",
+      "argument": "This is a standard qualified ESPP amendment with typical features (6-month purchase periods, 5% ownership cap, $25,000 Section 423 limit), not an executive remuneration plan. NBIM's recent pattern consistently supports such employee stock purchase plans (MSC Industrial, FactSet, Western Digital, ResMed), distinguishing them from omnibus/executive stock plans it opposes over pay-structure concerns."
+     }
+    ],
+    "question": ""
+   },
+   "DLB-2026-02-03-2": {
+    "case_id": "DLB-2026-02-03-2",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 75,
+      "quote": "We do not provide \"golden parachute\" excise tax gross-ups for our executive officers.",
+      "argument": "Dolby's pay program shows double-trigger vesting, no excise tax gross-ups, performance-conditioned PSUs tied to relative TSR, and no material changes from the prior year, when NBIM itself voted For with 99% shareholder support. Unlike Microsoft/Cisco/Palo Alto cases, no pension or one-off payment red flags are disclosed here."
+     }
+    ],
+    "question": ""
+   },
+   "DIS-2026-03-18-4": {
+    "case_id": "DIS-2026-03-18-4",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 82,
+      "quote": "None of the criteria for eligible organizations are based on religious status of the organization, and the criteria apply equally to all organizations",
+      "argument": "NBIM has consistently voted against near-identical \"religious discrimination/exclusion\" reporting proposals (Walmart, Yum!, IBM) absent evidence of significant management gaps. Disney's proxy disputes the factual premise, stating religious charities are not excluded and criteria apply equally regardless of religious affiliation, showing no significant disclosed gap in oversight."
+     }
+    ],
+    "question": ""
+   },
+   "SBUX-2026-03-25-8": {
+    "case_id": "SBUX-2026-03-25-8",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 78,
+      "quote": "references undefined, subjective terms such as \u201cpoliticized corporate partner\u201d that would make it difficult, if not impossible, to implement the proposal",
+      "argument": "This proposal relies on an undefined, subjective term (\"politicized corporate partners\") and doesn't clearly target a material sustainability risk unique to Starbucks. NBIM's guidelines reject proposals that don't address a material/salient risk or that are too vague to implement, consistent with NBIM's pattern of opposing similarly framed social-issue reports at Starbucks and peer companies this cycle."
+     }
+    ],
+    "question": ""
+   },
+   "SBUX-2026-03-25-7": {
+    "case_id": "SBUX-2026-03-25-7",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 80,
+      "quote": "Starbucks already maintains a robust and transparent pay equity process, which is reviewed annually and designed to ensure equitable",
+      "argument": "NBIM has consistently voted against this identical \"Report on Gender-Based Compensation and Benefits Inequities\" proposal at Visa, Mastercard, PepsiCo, and J&J, finding no significant gap in company management/reporting. Starbucks states it already maintains a robust, annually-reviewed pay equity process, and the proposal is tied to politically contentious healthcare topics rather than a clear sustainability disclosure gap.\n\nConfidence: 80"
+     }
+    ],
+    "question": ""
+   },
+   "AMAT-2026-03-12-1j": {
+    "case_id": "AMAT-2026-03-12-1j",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 90,
+      "quote": "Each director attended over 75% of all Board and applicable committee meetings held during fiscal 2025.",
+      "argument": "McGregor is independent, attended over 75% of meetings, holds only one other current public directorship (Equifax), and serves appropriately on Audit and Strategy committees. No governance red flags (overboarding, attendance, independence) apply. NBIM voted \"For\" this same director at this same company last year, consistent with continued support."
+     }
+    ],
+    "question": ""
+   },
+   "MMS-2026-03-10-1g": {
+    "case_id": "MMS-2026-03-10-1g",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 88,
+      "quote": "all of our directors attended at least 75% of the aggregate Board and applicable committee meetings",
+      "argument": "Ruddy is deemed independent, serves on Audit and N&G committees meeting independence requirements, met the 75% attendance threshold, and shows no overboarding or misconduct issues. NBIM voted For on this same director last year with identical facts pattern, so consistency supports backing the board again."
+     }
+    ],
+    "question": ""
+   },
+   "JEF-2026-03-26-1b": {
+    "case_id": "JEF-2026-03-26-1b",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 88,
+      "quote": "All of our director nominees then serving at the 2025 Annual Meeting of Shareholders attended at least 75% of the meetings of our Board of Directors and Committees on which they served during fiscal 2025.",
+      "argument": "Beyer is an independent director with relevant financial services expertise, serving on Compensation and Risk committees; no attendance, independence, or conduct issues are disclosed. NBIM supported his election at this same company last year and the board's general attendance record meets NBIM's 75% threshold."
+     }
+    ],
+    "question": ""
+   },
+   "ADI-2026-03-11-3": {
+    "case_id": "ADI-2026-03-11-3",
+    "method": "one",
+    "first": [
+     "with"
+    ],
+    "final": [
+     "with"
+    ],
+    "trusted": [
+     true
+    ],
+    "answers": [
+     {
+      "vote": "with",
+      "confidence": 92,
+      "quote": "Audit Fees | $ | 7,703,000 | $ | 8,844,000",
+      "argument": "Non-audit fees (tax + other) are far below 50% of total fees in both years, auditor tenure/rotation safeguards exist, and no disclosed independence concerns. This matches NBIM's consistent \"For\" pattern on EY ratification votes, including ADI's own 2025 vote."
+     }
+    ],
+    "question": ""
+   }
+  }
+ }
+}

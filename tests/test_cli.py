@@ -42,6 +42,14 @@ def test_items_the_board_cannot_judge_are_named_not_hidden(tmp_path, monkeypatch
     assert main(["acme", "--saved"]) == 0 and line in capsys.readouterr().out
 
 
+def test_an_objection_that_was_talked_out_still_reaches_a_person():
+    s = render(MEETING, [PAY], [outcome(["with"] * 3, first=["with", "against", "with"], case_id="ACME-2026-05-06-4")])
+    line = next(x for x in s.splitlines() if "Vote on Pay" in x)
+    assert "FOR" in line and "-> you confirm (Precedent first said AGAINST)" in line
+    assert "The AI votes on 0. You decide 1." in s
+    assert "against the company's board on 4 (sent to you)" in s
+
+
 def test_all_against_asks_for_confirmation():
     s = render(MEETING, [PAY], [outcome(["against"] * 3, case_id="ACME-2026-05-06-4")])
     assert "AGAINST" in s and "-> you confirm" in s

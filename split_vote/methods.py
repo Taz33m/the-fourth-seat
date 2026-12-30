@@ -36,9 +36,14 @@ class Outcome:
         return len(set(self.final)) > 1
 
     @property
+    def talked_out(self) -> bool:
+        """Someone objected at first and then gave in. Agreement reached that way can hide a real doubt."""
+        return set(self.final) == {"with"} and "against" in self.first
+
+    @property
     def decision(self) -> Literal["ai_votes", "person"]:
-        """The AI only votes alone when every seat backs the company's board."""
-        return "ai_votes" if not self.invalid and set(self.final) == {"with"} else "person"
+        """The AI only votes alone when no seat ever objected to the company's board."""
+        return "ai_votes" if not self.invalid and set(self.first + self.final) == {"with"} else "person"
 
 
 def _prompt(name: str) -> str:

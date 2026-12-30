@@ -59,7 +59,6 @@ def test_second_round_can_change_the_result(fake_ask):
     fake_ask.votes = {"board-1-rulebook": "against"}
     o = board(PACKET, "m")
     assert o.first == ["against", "with", "with"] and o.final == ["with"] * 3
-    assert o.decision == "ai_votes"
 
 
 def test_every_method_sees_the_same_packet(fake_ask):
@@ -188,3 +187,9 @@ def test_wrong_model_is_rejected(fake_cli):
     fake_cli.replies = [reply(modelUsage={"other": {}})] * 3
     with pytest.raises(CallFailed):
         ask("s", "u", "m", "t")
+
+
+def test_ai_votes_alone_only_if_no_seat_ever_objected():
+    assert outcome(["with"] * 3).decision == "ai_votes"
+    assert outcome(["with"] * 3, first=["with", "against", "with"]).decision == "person"
+    assert outcome(["against"] * 3).decision == "person"

@@ -32,6 +32,9 @@ def _verdict(o: Outcome, rec: str) -> tuple[str, str]:
         return "SPLIT", "-> you decide"
     if o.final[0] == "against":
         return _spoken("against", rec), "-> you confirm"
+    if o.talked_out:
+        who = " and ".join(seat.capitalize() for seat, v in zip(SEATS, o.first) if v == "against")
+        return _spoken("with", rec), f"-> you confirm ({who} first said {_spoken('against', rec)})"
     return _spoken("with", rec), "unanimous"
 
 

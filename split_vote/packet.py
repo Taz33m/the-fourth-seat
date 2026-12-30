@@ -132,14 +132,17 @@ def find_proxy(rows: list[dict], meeting_date: date) -> dict:
     raise NoProxy(f"no DEF 14A we can be sure of for a meeting on {meeting_date} ({len(near)} candidates)")
 
 
+def filing_text(row: dict) -> str:
+    folder = row["accessionNumber"].replace("-", "")
+    url = f"https://www.sec.gov/Archives/edgar/data/{row['cik']}/{folder}/{row['primaryDocument']}"
+    return html_to_text(get(url, sec_headers(), keep=False))
+
+
 def proxy_text(meeting: Meeting) -> str:
     path = DATA / "proxies" / f"{meeting.ticker}-{meeting.date}.txt"
     if path.exists():
         return path.read_text()
-    row = find_proxy(filings(meeting.ticker, meeting.date), meeting.date)
-    folder = row["accessionNumber"].replace("-", "")
-    url = f"https://www.sec.gov/Archives/edgar/data/{row['cik']}/{folder}/{row['primaryDocument']}"
-    text = html_to_text(get(url, sec_headers(), keep=False))
+    text = filing_text(find_proxy(filings(meeting.ticker, meeting.date), meeting.date))
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text)
     return text
@@ -149,7 +152,7 @@ def _words(text: str) -> list[str]:
     return [w for w in re.findall(r"[a-z0-9%][a-z0-9%\-]*", text.lower()) if w not in STOP]
 
 
-def _chunks(text: str) -> list[str]:
+def chunks_of(text: str) -> list[str]:
     out, now = [], ""
     for para in re.split(r"\n+", text):
         while len(para) > CHUNK:
@@ -208,7 +211,7 @@ def _biography(chunks: list[str], title: str) -> list[int]:
 
 def pick_passages(text: str, title: str, category: str) -> list[str]:
     """Look for the facts the guidelines turn on, then fill up with whatever best matches the title."""
-    chunks = _chunks(text)
+    chunks = chunks_of(text)
     chosen: list[int] = []
     if category == "shareholder":
         chosen += _proposal(chunks, title)

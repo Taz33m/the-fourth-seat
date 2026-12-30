@@ -121,3 +121,104 @@ def test_list_uses_last_winters_calendar_biggest_companies_first():
     companies = [("BIG", "Big", "S&P 500"), ("MID", "Mid", "S&P MidCap 400"), ("SPRING", "S", "S&P 500"), ("SPECIAL", "S", "S&P 500")]
     assert [c["ticker"] for c in last_winter(rows, companies, limit=40)] == ["BIG", "MID"]
     assert [c["ticker"] for c in last_winter(rows, companies, limit=1)] == ["BIG"]
+
+
+def test_a_talked_out_objection_is_logged_as_a_split():
+    assert live._result(outcome(["with"] * 3, first=["against", "with", "with"])) == "split"
+    assert live._result(outcome(["with"] * 3)) == "with"
+
+
+# --- when is the meeting? ---
+
+
+def dated(text, filed="2026-12-09", report="2026-08-30"):
+    return [{"form": "DEF 14A", "filingDate": filed, "reportDate": report, "text": text}]
+
+
+NOTICE = (
+    "Filed December 9, 2026. Record date November 20, 2026. The annual meeting will be held on Thursday, January 14, 2027. "
+    "Vote by January 13, 2027. Come to the meeting on January 14, 2027. Proposals for 2028 are due by August 11, 2027."
+)
+
+
+def test_meeting_day_is_read_from_the_document_when_the_filing_gives_the_year_end(monkeypatch):
+    # Costco files 2026-08-30, its year end, as the report date
+    monkeypatch.setattr(live, "TODAY", lambda: date(2026, 12, 30))
+    monkeypatch.setattr(live, "filing_text", lambda row: row["text"])
+    monkeypatch.setattr(live, "filings", lambda ticker, day: dated(NOTICE))
+    assert live.next_meeting_day("COST") == date(2027, 1, 14)
+    monkeypatch.setattr(live, "filings", lambda ticker, day: dated("", report="2027-01-26"))
+    assert live.next_meeting_day("HRL") == date(2027, 1, 26)  # a real meeting date is trusted as it is
+    monkeypatch.setattr(live, "filings", lambda ticker, day: dated("No date here."))
+    assert live.next_meeting_day("COST") is None
+    monkeypatch.setattr(live, "filings", lambda ticker, day: dated(NOTICE.replace("2027", "2026"), "2025-12-10", "2025-08-31"))
+    assert live.next_meeting_day("COST") is None  # last year's document
+
+
+# --- reading the ballot ---
+
+
+def test_ballot_reads_proposals_printed_late_in_the_document(monkeypatch):
+    seen = {}
+    monkeypatch.setattr(live, "ask_json", lambda system, user, *a, **k: seen.update(system=system, user=user) or {"items": ITEMS})
+    late = "Proposal 7: cumulative voting. RESOLVED: shareholders ask for cumulative voting."
+    ballot("X-2027-01-20", PROXY + "\n\n".join(f"Filler {i}. " + "word " * 180 for i in range(200)) + "\n\n" + late)
+    assert late in seen["system"] and len(seen["system"]) < 130_000
+
+
+def test_ballot_is_offered_the_titles_nbim_uses(monkeypatch):
+    seen = {}
+    monkeypatch.setattr(live, "ask_json", lambda system, user, *a, **k: seen.update(user=user) or {"items": ITEMS})
+    ballot("X-2027-01-20", PROXY, ["Require Independent Board Chair"])
+    assert "- Require Independent Board Chair" in seen["user"]
+
+
+def test_ballot_without_topics_is_refused(monkeypatch):
+    bare = ITEMS + [{"number": "4", "title": "Shareholder Proposal", "by_shareholder": True, "rec": "Against"}]
+    monkeypatch.setattr(live, "ask_json", lambda *a, **k: {"items": bare})
+    with pytest.raises(live.BadBallot, match="topic"):
+        ballot("X-2027-01-20", PROXY)
+
+
+def test_items_without_a_recommendation_are_left_out_of_the_prediction(world, tmp_path, monkeypatch):
+    neutral = ITEMS + [{"number": "4", "title": "Adopt Simple Majority Vote", "by_shareholder": True, "rec": "None"}]
+    monkeypatch.setattr(live, "ask_json", lambda *a, **k: {"items": neutral})
+    predict("X", "Example")
+    entry = json.loads((tmp_path / "X-2027-01-20.json").read_text())["entry"]
+    assert [i["number"] for i in entry["items"]] == ["1a", "2"]
+    assert entry["left_out"] == ["4 Adopt Simple Majority Vote"]
+
+
+def test_reveal_matches_reworded_proposals_by_number_only_if_the_rest_fits(world, tmp_path, monkeypatch):
+    china = {"number": "6", "title": "Report on Risk of China Exposure", "by_shareholder": True, "rec": "Against"}
+    monkeypatch.setattr(live, "ask_json", lambda *a, **k: {"items": ITEMS + [china]})
+    predict("X", "Example")
+    p = tmp_path / "X-2027-01-20.json"
+
+    def nbim(rec):
+        proposal = Resolution("9", "6", "Assess Operations Abroad", True, rec, "For", "", [])
+        world["nbim"] = [(Meeting("9", "Example", "X", DAY, "Annual", "United States"), [proposal])]
+        return reveal(p, "Example")["items"][-1]["nbim"]
+
+    assert nbim("Against") == "against"
+    assert nbim("For") == "not matched"
+
+
+def test_meeting_day_is_not_the_voting_deadline():
+    # Disney 2026: the deadline, the day before, is printed more often than the meeting itself
+    text = "The annual meeting will be held on March 18, 2026. " + "Vote by 11:59 p.m. Eastern Time on March 17, 2026. " * 4
+    assert live.meeting_day(text, date(2026, 1, 22)) == date(2026, 3, 18)
+
+
+def test_directors_match_by_surname_through_nicknames_and_accents():
+    def nbim(*names):
+        return [Resolution("9", str(i), f"Elect Director {n}", False, "For", "For", "", []) for i, n in enumerate(names)]
+
+    def found(name, left):
+        got = live._match({"number": "x", "title": f"Elect Director {name}", "by_shareholder": False, "rec": "For"}, left)
+        return got and got.title.removeprefix("Elect Director ")
+
+    slate = nbim("Richard E. Allison, Jr.", "Andre Andonian", "Michael Smith", "Anna Smith")
+    assert found("Ritch Allison", slate) == "Richard E. Allison, Jr."
+    assert found("Andr\u00e9 Andonian", slate) == "Andre Andonian"
+    assert found("Bob Smith", slate) is None  # two Smiths: do not guess
