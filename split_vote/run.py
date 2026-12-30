@@ -1,5 +1,6 @@
 """The experiment: draw the cases, freeze everything, run every method once, report."""
 
+import hashlib
 import json
 import random
 import subprocess
@@ -13,7 +14,7 @@ from pathlib import Path
 from .fetch import FetchError
 from .methods import Outcome, board, one, six
 from .model import CALLS, MODEL, Answer, CallFailed, UsageLimit, ask
-from .nbim import Meeting, load
+from .nbim import VOTES, load
 from .packet import NoProxy, build, case_id, proxy_text
 from .score import Case, alarm, catch_rate, checklist_alarm, difference, review_share
 
@@ -106,6 +107,17 @@ def check_frozen() -> None:
     done = subprocess.run(["git", "-C", ROOT, "diff", "--quiet", TAG, "--", *FROZEN], capture_output=True, text=True)
     if done.returncode:
         raise NotFrozen(done.stderr.strip() or f"prompts, methods or cases differ from {TAG}")
+    try:
+        expected = json.loads((ROOT / "data/results/sample.json").read_text()).get("votes_sha256")
+    except json.JSONDecodeError:
+        expected = None
+    if expected and expected != votes_sha256():
+        raise NotFrozen("the voting record has changed since the cases were drawn")
+
+
+def votes_sha256() -> str:
+    """The past votes shown to the seats are too big for git, so their fingerprint is frozen instead."""
+    return hashlib.sha256(VOTES.read_bytes()).hexdigest()
 
 
 # --- reading the result ----------------------------------------------------------------------
@@ -193,6 +205,7 @@ def _draw(name: str, window: tuple[date, date], dissents: int, agreements: int) 
     usable = with_proxies(rows)
     cases = sample(usable, *window, dissents=dissents, agreements=agreements)
     note = {"meetings_in_window": len(rows), "with_a_usable_proxy": len(usable), "window": [str(d) for d in window]}
+    note["votes_sha256"] = votes_sha256()
     _write(name, note | {"cases": [asdict(c) for c in cases]})
     print(note, dict(Counter("dissent" if c.dissent else c.category for c in cases)))
     return cases

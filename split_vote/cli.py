@@ -15,6 +15,7 @@ from .nbim import VOTES, Meeting, Resolution, collect, load
 from .packet import NoProxy, build, proxy_text
 
 DEMO = Path(__file__).parent.parent / "data" / "demo"
+EXTRA = VOTES.with_name("votes_extra.jsonl")  # companies added later, so the frozen record never changes
 
 
 def _spoken(vote: str, rec: str) -> str:
@@ -98,26 +99,29 @@ def read_saved(ticker: str) -> tuple[Meeting, list[Resolution], list[Outcome]] |
     return meeting, [Resolution(**r) for r in body["resolutions"]], outcomes
 
 
+def history() -> list:
+    return [row for path in (VOTES, EXTRA) if path.exists() for row in load(path)]
+
+
 def find_meeting(ticker: str) -> tuple[Meeting, list[Resolution]] | None:
     """The company's latest annual meeting in NBIM's record, looked up online if it is not collected yet."""
 
     def latest():
-        rows = load() if VOTES.exists() else []
-        ours = [(m, rs) for m, rs in rows if m.ticker == ticker and "Annual" in m.type and any(r.votable for r in rs)]
+        ours = [(m, rs) for m, rs in history() if m.ticker == ticker and "Annual" in m.type and any(r.votable for r in rs)]
         return max(ours, key=lambda row: row[0].date, default=None)
 
     found = latest()
     if found is None:
-        collect([(ticker, ticker)], since=date(2024, 4, 1))
+        collect([(ticker, ticker)], since=date(2024, 4, 1), path=EXTRA)
         found = latest()
     return found and (found[0], [r for r in found[1] if r.votable])
 
 
 def hold_meeting(meeting: Meeting, resolutions: list[Resolution]) -> list[Outcome]:
-    proxy, history = proxy_text(meeting), load()
+    proxy, past = proxy_text(meeting), history()
 
     def one(r: Resolution) -> Outcome:
-        packet = build(meeting, r, history, proxy)
+        packet = build(meeting, r, past, proxy)
         o = board(packet, MODEL)
         o.question = settle(packet, o, MODEL)
         return o

@@ -97,6 +97,20 @@ def test_full_run_refuses_changed_prompts(repo):
         check_frozen()
 
 
+def test_freeze_covers_the_voting_record_too(repo, monkeypatch):
+    path, git = repo
+    votes_file = path / "votes.jsonl"
+    votes_file.write_text("one\n")
+    monkeypatch.setattr(run, "VOTES", votes_file)
+    (path / "data/results/sample.json").write_text('{"votes_sha256": "%s"}' % run.votes_sha256())
+    git("commit", "-qam", "sample")
+    git("tag", "freeze-v1")
+    check_frozen()
+    votes_file.write_text("one\ntwo\n")
+    with pytest.raises(NotFrozen, match="voting record"):
+        check_frozen()
+
+
 def test_headline_never_oversells():
     assert headline((0.2, 0.05, 0.35)) == "board"
     assert headline((-0.2, -0.35, -0.05)) == "six"

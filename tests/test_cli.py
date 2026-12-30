@@ -60,6 +60,17 @@ def test_no_reveal_before_nbim_votes():
     assert "How NBIM voted" not in s
 
 
+def test_new_companies_are_kept_apart_from_the_frozen_record(tmp_path, monkeypatch):
+    main_file, extra = tmp_path / "votes.jsonl", tmp_path / "extra.jsonl"
+    main_file.write_text("")
+    monkeypatch.setattr(cli, "VOTES", main_file)
+    monkeypatch.setattr(cli, "EXTRA", extra)
+    seen = []
+    monkeypatch.setattr(cli, "collect", lambda companies, since, path: seen.append(path))
+    assert cli.find_meeting("NEW") is None
+    assert seen == [extra] and main_file.read_text() == ""
+
+
 def test_unknown_ticker_is_explained(monkeypatch, capsys):
     monkeypatch.setattr(cli, "find_meeting", lambda ticker: None)
     assert main(["ZZZZ"]) == 1
@@ -83,7 +94,7 @@ def test_saved_run_needs_no_network_and_opens_one_item(tmp_path, monkeypatch, ca
 def test_missing_sec_contact_is_explained(monkeypatch, capsys):
     monkeypatch.delenv("SEC_CONTACT", raising=False)
     monkeypatch.setattr(cli, "find_meeting", lambda ticker: (MEETING, [ROE]))
-    monkeypatch.setattr(cli, "load", lambda: [])
+    monkeypatch.setattr(cli, "history", lambda: [])
     monkeypatch.setattr("split_vote.packet.DATA", cli.DEMO / "nowhere")
     assert main(["ACME"]) == 1
     assert "SEC_CONTACT" in capsys.readouterr().out

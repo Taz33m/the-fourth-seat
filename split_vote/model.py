@@ -110,5 +110,9 @@ def ask(system: str, user: str, model: str, tag: str) -> Answer:
     return Answer(out["vote"], max(0, min(100, out["confidence"])), out["quote"], out["argument"])
 
 
+def ask_json(system: str, user: str, model: str, tag: str, schema: dict) -> dict:
+    return _call(system, user, model, tag, schema)
+
+
 def ask_text(system: str, user: str, model: str, tag: str) -> str:
     return _call(system, user, model, tag, TEXT)["text"].strip()
