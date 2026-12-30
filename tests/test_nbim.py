@@ -38,10 +38,17 @@ def test_meeting_votes_and_reason():
     assert len(rs) == 23
 
 
-@pytest.mark.parametrize("rec,vote", [("None", "None"), ("None", "Against"), ("Against", "Do Not Vote"), ("For", "Refer")])
+@pytest.mark.parametrize("rec,vote", [("None", "None"), ("None", "Against"), ("Against", "Do not vote"), ("For", "Refer")])
 def test_items_without_a_real_vote_on_both_sides_are_not_dissents(rec, vote):
     r = res(rec=rec, vote=vote)
     assert r.votable is False and r.dissent is False
+
+
+def test_nbims_own_spelling_is_understood():
+    # as printed on nbim.no: "One year", "Do not vote"
+    assert res("Advisory Vote on Say on Pay Frequency", "One year", "One year").votable
+    assert res("Advisory Vote on Say on Pay Frequency", "Three years", "One year").dissent
+    assert not res(rec="For", vote="Do not vote").votable
 
 
 @pytest.mark.parametrize("title,category", [

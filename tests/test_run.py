@@ -57,7 +57,7 @@ def test_short_groups_are_topped_up_from_the_others():
 
 def test_contested_special_and_out_of_season_meetings_are_left_out():
     good = (meeting(1), [res("1", "Elect Director A")])
-    contested = (meeting(2), [res("1", "Elect Director A"), res("2", "Elect Director B", vote="Do Not Vote")])
+    contested = (meeting(2), [res("1", "Elect Director A"), res("2", "Elect Director B", vote="Do not vote")])
     special = (meeting(3, kind="Special"), [res("1", "Approve Merger")])
     late = (meeting(4, day=date(2026, 7, 1)), [res("1", "Elect Director A")])
     assert eligible([good, contested, special, late], *SPRING) == [good]

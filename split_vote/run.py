@@ -42,7 +42,7 @@ def eligible(rows: list, start: date, end: date) -> list:
     return [
         (m, items)
         for m, items in rows
-        if start <= m.date <= end and "Annual" in m.type and not any(r.vote == "Do Not Vote" for r in items)
+        if start <= m.date <= end and "Annual" in m.type and not any(r.vote.lower() == "do not vote" for r in items)
     ]
 
 

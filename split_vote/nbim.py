@@ -15,7 +15,8 @@ from .fetch import get
 
 BASE = "https://www.nbim.no/en/responsible-investment/voting/our-voting-records/"
 VOTES = Path(__file__).parent.parent / "data" / "votes.jsonl"
-REAL_VOTES = {"For", "Against", "Withhold", "Abstain", "One Year", "Two Years", "Three Years"}
+REAL_VOTES = {"For", "Against", "Withhold", "Abstain", "One year", "Two years", "Three years"}
+_REAL = {v.lower() for v in REAL_VOTES}  # the site is not consistent about capitals
 PAY = re.compile(
     r"compensation|remuneration|say on pay|golden parachute|(stock|share|equity|incentive|bonus)\b.*\bplan", re.I
 )
@@ -45,11 +46,11 @@ class Resolution:
 
     @property
     def votable(self) -> bool:
-        return self.rec in REAL_VOTES and self.vote in REAL_VOTES
+        return self.rec.lower() in _REAL and self.vote.lower() in _REAL
 
     @property
     def dissent(self) -> bool:
-        return self.votable and self.rec != self.vote
+        return self.votable and self.rec.lower() != self.vote.lower()
 
     @property
     def category(self) -> str:
