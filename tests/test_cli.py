@@ -93,6 +93,7 @@ def test_saved_run_needs_no_network_and_opens_one_item(tmp_path, monkeypatch, ca
 
 def test_missing_sec_contact_is_explained(monkeypatch, capsys):
     monkeypatch.delenv("SEC_CONTACT", raising=False)
+    monkeypatch.setattr("split_vote.fetch.CONTACT_FILE", cli.DEMO / "nowhere")
     monkeypatch.setattr(cli, "find_meeting", lambda ticker: (MEETING, [ROE]))
     monkeypatch.setattr(cli, "history", lambda: [])
     monkeypatch.setattr("split_vote.packet.DATA", cli.DEMO / "nowhere")

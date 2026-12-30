@@ -12,6 +12,7 @@ from urllib.parse import urlsplit
 
 CACHE = Path(__file__).parent.parent / "data" / "cache"
 PAUSE = 0.4
+CONTACT_FILE = Path.home() / ".config" / "split-vote" / "sec_contact"  # never inside the repo
 _slots = defaultdict(lambda: threading.Semaphore(2))
 
 
@@ -26,8 +27,13 @@ class NoContact(Exception):
 def sec_headers() -> dict:
     """The SEC asks automated tools to say who they are, so we do or we stop."""
     contact = os.environ.get("SEC_CONTACT", "").strip()
+    if not contact and CONTACT_FILE.exists():
+        contact = CONTACT_FILE.read_text().strip()
     if not contact:
-        raise NoContact("Set SEC_CONTACT to a name and email address; the SEC requires one for automated downloads.")
+        raise NoContact(
+            "Set SEC_CONTACT to a name and email address, or save it in "
+            f"{CONTACT_FILE}. The SEC requires one for automated downloads."
+        )
     return {"User-Agent": contact}
 
 
@@ -42,8 +48,8 @@ def _download(url: str, headers: dict) -> tuple[int, str]:
         return 0, str(e)
 
 
-def get(url: str, headers: dict | None = None, retries: int = 2, fresh: bool = False) -> str:
-    """Return the page. `fresh` skips the saved copy, for pages that change."""
+def get(url: str, headers: dict | None = None, retries: int = 2, fresh: bool = False, keep: bool = True) -> str:
+    """Return the page. `fresh` skips the saved copy; `keep=False` does not save one."""
     path = CACHE / hashlib.sha256(url.encode()).hexdigest()
     if path.exists() and not fresh:
         return path.read_text()
@@ -52,6 +58,8 @@ def get(url: str, headers: dict | None = None, retries: int = 2, fresh: bool = F
         with _slots[urlsplit(url).netloc]:
             status, text = _download(url, headers)
             time.sleep(PAUSE)
+        if status == 200 and not keep:
+            return text
         if status == 200:
             path.parent.mkdir(parents=True, exist_ok=True)
             tmp = path.with_name(f"{path.name}.{threading.get_ident()}")

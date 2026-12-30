@@ -114,7 +114,7 @@ def proxy_text(meeting: Meeting) -> str:
     row = find_proxy(filings(meeting.ticker, meeting.date), meeting.date)
     folder = row["accessionNumber"].replace("-", "")
     url = f"https://www.sec.gov/Archives/edgar/data/{row['cik']}/{folder}/{row['primaryDocument']}"
-    text = html_to_text(get(url, sec_headers()))
+    text = html_to_text(get(url, sec_headers(), keep=False))
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(text)
     return text
