@@ -1,0 +1,19 @@
+[project]
+name = "split-vote"
+version = "0.1.0"
+description = "An AI board that votes by NBIM's public rules and hands splits to a person"
+requires-python = ">=3.12"
+dependencies = ["beautifulsoup4>=4.12"]
+
+[project.scripts]
+board = "split_vote.cli:main_exit"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
