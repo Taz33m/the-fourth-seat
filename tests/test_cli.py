@@ -31,6 +31,17 @@ def test_ballot_shows_split_and_question():
     assert s.count('"shares vest over three years"') == 3  # only the split item is opened up
 
 
+def test_items_the_board_cannot_judge_are_named_not_hidden(tmp_path, monkeypatch, capsys):
+    # Starbucks 2026, item 4: the company's board gave no recommendation, so there is nothing to agree or disagree with
+    neutral = item("4", "Adopt Simple Majority Vote", rec="None")
+    monkeypatch.setattr(cli, "DEMO", tmp_path)
+    monkeypatch.setattr(cli, "history", lambda: [(MEETING, [ROE, neutral])])
+    monkeypatch.setattr(cli, "hold_meeting", lambda meeting, resolutions: [WITH] * len(resolutions))
+    line = "Left out: 4 Adopt Simple Majority Vote (the company's board gave no recommendation)."
+    assert main(["acme"]) == 0 and line in capsys.readouterr().out
+    assert main(["acme", "--saved"]) == 0 and line in capsys.readouterr().out
+
+
 def test_all_against_asks_for_confirmation():
     s = render(MEETING, [PAY], [outcome(["against"] * 3, case_id="ACME-2026-05-06-4")])
     assert "AGAINST" in s and "-> you confirm" in s
@@ -80,7 +91,7 @@ def test_unknown_ticker_is_explained(monkeypatch, capsys):
 def test_saved_run_needs_no_network_and_opens_one_item(tmp_path, monkeypatch, capsys):
     monkeypatch.setattr(cli, "DEMO", tmp_path)
     monkeypatch.setattr(cli, "find_meeting", lambda ticker: pytest.fail("went to the network"))
-    cli.save(MEETING, [ROE, PAY], [WITH, SPLIT])
+    cli.save(MEETING, [ROE, PAY], [WITH, SPLIT], [])
     assert main(["acme", "--saved"]) == 0
     assert "-> you decide" in capsys.readouterr().out
     assert main(["ACME", "4", "--saved"]) == 0

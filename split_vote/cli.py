@@ -48,7 +48,15 @@ def _reveal(resolutions: list[Resolution], outcomes: list[Outcome]) -> str:
     )
 
 
-def render(meeting: Meeting, resolutions: list[Resolution], outcomes: list[Outcome]) -> str:
+def _left_out(items: list[Resolution]) -> str:
+    """Items with no clear recommendation or no real vote have nothing to agree or disagree with."""
+    why = ["the company's board gave no recommendation" if r.rec == "None" else "NBIM did not vote on it" for r in items]
+    return "Left out: " + "; ".join(f"{r.number} {r.title} ({w})" for r, w in zip(items, why)) + "."
+
+
+def render(
+    meeting: Meeting, resolutions: list[Resolution], outcomes: list[Outcome], left_out: list[Resolution] | None = None
+) -> str:
     lines = [f"{meeting.company}, {meeting.type.lower()} meeting, {meeting.date}", ""]
     for r, o in zip(resolutions, outcomes):
         verdict, note = _verdict(o, r.rec)
@@ -61,6 +69,7 @@ def render(meeting: Meeting, resolutions: list[Resolution], outcomes: list[Outco
                 lines.append(f"        To settle: {o.question}")
     alone = sum(o.decision == "ai_votes" for o in outcomes)
     lines += ["", f"The AI votes on {alone}. You decide {len(outcomes) - alone}."]
+    lines += [_left_out(left_out)] if left_out else []
     reveal = _reveal(resolutions, outcomes)
     return "\n".join(lines + ([reveal] if reveal else [])) + "\n"
 
@@ -78,25 +87,27 @@ def render_item(meeting: Meeting, r: Resolution, o: Outcome) -> str:
     return "\n".join(lines) + "\n"
 
 
-def save(meeting: Meeting, resolutions: list[Resolution], outcomes: list[Outcome]) -> None:
+def save(meeting: Meeting, resolutions: list[Resolution], outcomes: list[Outcome], left_out: list[Resolution]) -> None:
     DEMO.mkdir(parents=True, exist_ok=True)
     body = {
         "model": MODEL,
         "meeting": asdict(meeting) | {"date": meeting.date.isoformat()},
         "resolutions": [asdict(r) for r in resolutions],
         "outcomes": [asdict(o) for o in outcomes],
+        "left_out": [asdict(r) for r in left_out],
     }
     (DEMO / f"{meeting.ticker}.json").write_text(json.dumps(body, indent=1))
 
 
-def read_saved(ticker: str) -> tuple[Meeting, list[Resolution], list[Outcome]] | None:
+def read_saved(ticker: str) -> tuple[Meeting, list[Resolution], list[Outcome], list[Resolution]] | None:
     path = DEMO / f"{ticker}.json"
     if not path.exists():
         return None
     body = json.loads(path.read_text())
     outcomes = [Outcome(**o | {"answers": [Answer(**a) for a in o["answers"]]}) for o in body["outcomes"]]
     meeting = Meeting(**body["meeting"] | {"date": date.fromisoformat(body["meeting"]["date"])})
-    return meeting, [Resolution(**r) for r in body["resolutions"]], outcomes
+    left_out = [Resolution(**r) for r in body.get("left_out", [])]
+    return meeting, [Resolution(**r) for r in body["resolutions"]], outcomes, left_out
 
 
 def history() -> list:
@@ -104,7 +115,7 @@ def history() -> list:
 
 
 def find_meeting(ticker: str) -> tuple[Meeting, list[Resolution]] | None:
-    """The company's latest annual meeting in NBIM's record, looked up online if it is not collected yet."""
+    """The whole ballot of the company's latest annual meeting in NBIM's record, looked up online if it is not collected yet."""
 
     def latest():
         ours = [(m, rs) for m, rs in history() if m.ticker == ticker and "Annual" in m.type and any(r.votable for r in rs)]
@@ -114,7 +125,7 @@ def find_meeting(ticker: str) -> tuple[Meeting, list[Resolution]] | None:
     if found is None:
         collect([(ticker, ticker)], since=date(2024, 4, 1), path=EXTRA)
         found = latest()
-    return found and (found[0], [r for r in found[1] if r.votable])
+    return found
 
 
 def hold_meeting(meeting: Meeting, resolutions: list[Resolution]) -> list[Outcome]:
@@ -143,20 +154,22 @@ def main(argv: list[str]) -> int:
         print(f"No saved run for {ticker}. Run `board {ticker}` first.")
         return 1
     if saved:
-        meeting, resolutions, outcomes = saved
+        meeting, resolutions, outcomes, left_out = saved
     else:
         try:
             found = find_meeting(ticker)
             if found is None:
                 print(f"No US meeting found for {ticker}. Check the ticker, or try a larger US company.")
                 return 1
-            meeting, resolutions = found
+            meeting, ballot = found
+            resolutions = [r for r in ballot if r.votable]
+            left_out = [r for r in ballot if not r.votable]
             print(f"Asking three seats about {len(resolutions)} items...", file=sys.stderr)
             outcomes = hold_meeting(meeting, resolutions)
         except (NoContact, NoProxy, FetchError, UsageLimit) as e:
             print(f"Stopped: {e}")
             return 1
-        save(meeting, resolutions, outcomes)
+        save(meeting, resolutions, outcomes, left_out)
 
     if args.item:
         for r, o in zip(resolutions, outcomes):
@@ -165,7 +178,7 @@ def main(argv: list[str]) -> int:
                 return 0
         print(f"{ticker} has no item {args.item}. Items: {', '.join(r.number for r in resolutions)}")
         return 1
-    print(render(meeting, resolutions, outcomes))
+    print(render(meeting, resolutions, outcomes, left_out))
     return 0
 
 

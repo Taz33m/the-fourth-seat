@@ -1,0 +1,833 @@
+{
+ "model": "claude-sonnet-5",
+ "meeting": {
+  "id": "2036164",
+  "company": "The Walt Disney Company",
+  "ticker": "DIS",
+  "date": "2026-03-18",
+  "type": "Annual",
+  "country": "United States"
+ },
+ "resolutions": [
+  {
+   "meeting_id": "2036164",
+   "number": "1a",
+   "title": "Elect Director Mary T. Barra",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "1b",
+   "title": "Elect Director Amy L. Chang",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "1c",
+   "title": "Elect Director D. Jeremy Darroch",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "1d",
+   "title": "Elect Director Carolyn N. Everson",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "1e",
+   "title": "Elect Director Michael B.G. Froman",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "1f",
+   "title": "Elect Director James P. Gorman",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "1g",
+   "title": "Elect Director Robert A. Iger",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "1h",
+   "title": "Elect Director Maria Elena Lagomasino",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "1i",
+   "title": "Elect Director Calvin R. McDonald",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "1j",
+   "title": "Elect Director Derica W. Rice",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "1k",
+   "title": "Elect Director Jeffrey E. Williams",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "2",
+   "title": "Ratify PricewaterhouseCoopers LLP as Auditors",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "3",
+   "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "Against",
+   "reason": "The board is responsible for attracting the right CEO and setting appropriate remuneration. A substantial proportion of annual remuneration should be provided as shares that are locked in for five to ten years, regardless of resignation or retirement. The board should provide transparency on total remuneration to avoid unacceptable outcomes. The board should ensure that all benefits have a clear business rationale. Pensionable income should constitute a minor part of total remuneration.",
+   "guidelines": [
+    "CEO remuneration"
+   ]
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "4",
+   "title": "Report on Risks of Excluding Religious Charities from Employee Gift Matching Program",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal that does not address a material sustainability risk or salient issue for the sector.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "6",
+   "title": "Provide for Cumulative Voting",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036164",
+   "number": "7",
+   "title": "Review and Report on Disability Inclusion and Accessibility Practices",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk. We assess companies against our public expectations on environmental and social issues. We may consider direction of travel and pace of change as part of our assessments.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "case_id": "DIS-2026-03-18-1a",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "All three other seats found no breach, and I concur: no guideline threshold is triggered. Barra meets the attendance floor, serves on only two public boards (within limits), and committee independence rules are satisfied per the board's independence determination. No seat identified a countervailing fact; default support applies."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-03-20, The Walt Disney Company: Elect Director Mary T. Barra. Board said For, NBIM voted For.",
+     "argument": "Direct precedent confirms this: NBIM voted For Barra at Disney in both 2024 and 2025, with no attendance, independence, or committee-role issues then or now. No seat found a changed fact (she remains independent, Compensation chair, two boards) to warrant dissent. Consistency with NBIM's own repeated prior decisions on this exact director supports continuing to back the board."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "all of the Directors serving in fiscal 2025 or nominated for election at the Annual Meeting are independent of the Company and its management",
+     "argument": "No evidence triggers any NBIM guideline: Barra is affirmed independent, meets attendance thresholds, and serves on only two public boards (GM, Disney), well within limits. Prior identical votes (2024, 2025) support consistency. The other seats' analyses align with mine and I find no overlooked fact or rule warranting a change."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-1b",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No stated \"will not support\" trigger applies: Chang is deemed independent, attendance met the 75% threshold (all then-serving directors attended 75%+), gender diversity on the board is adequate, and she sits only on Governance and Nominating Committee, not audit/remuneration. Consistent with NBIM's 2024/2025 For votes on Chang. No counter-fact surfaced by other seats changes this analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 91,
+     "quote": "2025-03-20, The Walt Disney Company: Elect Director Amy L. Chang. Board said For, NBIM voted For.",
+     "argument": "No seat raised a fact I missed. NBIM voted For Chang's Disney election in 2024 and 2025; her profile (independent, Governance/Nom committee, no attendance or independence issues) is unchanged. Direct same-company, same-nominee precedent is the strongest available signal, consistent across all three seats' analyses."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "Ms. Chang has developed expertise across the technology sector from her time as an Executive Vice President at Cisco Systems, Inc.",
+     "argument": "All three other seats agree, and I find no contrary fact: Chang is deemed independent, on Governance/Nominating only (no audit/remuneration conflict), within board-limit commitments (Salesforce, P&G), and prior-year votes support. No new adverse disclosure appears. I concur with consensus."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-1c",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "We will not support the election of an executive director who is a member of the audit committee.",
+     "argument": "No \"we will not support\" trigger applies: Darroch is independent, the Audit Committee he sits on remains majority-independent (Rice, Darroch, McDonald), attendance was \u226575% for all then-serving directors, and he brings relevant media/finance expertise. No disclosed overboarding, conflict, or governance failure. Nothing in the other seats' points identifies a missed rule violation, so I maintain support."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "2025-03-20, The Walt Disney Company: Elect Director D. Jeremy Darroch. Board said For, NBIM voted For.",
+     "argument": "Direct two-year precedent at this same company: NBIM voted For Darroch in both 2024 and 2025. Nothing in this proxy raises new independence, attendance, overboard, or audit-committee-conflict concerns, so no guideline trigger overrides that consistent precedent."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "All of the members of the Committee are independent within the meaning of SEC regulations, the listing standards of the New York Stock Exchange and the Company\u2019s Corporate Governance Guidelines.",
+     "argument": "All three seats agree, and the record supports it: Darroch is independent, Audit Committee membership is appropriate given his CFO background and the committee remains majority-independent, attendance met the 75% threshold, and NBIM already supported him in 2024 and 2025 with no new adverse facts disclosed. No stated ground for opposition applies here."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-1d",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "Our starting point when deciding how to vote is to support the board.",
+     "argument": "No \"will not support\" trigger applies: attendance met 75% threshold, board majority-independent with adequate gender diversity, no overboarding or conduct flags disclosed. The other seats' points don't change this\u2014precedent and company facts reinforce rather than contradict the rulebook outcome. Default to supporting the board."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "2025-03-20, The Walt Disney Company: Elect Director Carolyn N. Everson. Board said For, NBIM voted For.",
+     "argument": "Direct repeated precedent: NBIM voted For Everson in both 2024 and 2025 under this same board, with no intervening red flags. No seat identified any new fact (attendance failure, independence loss, conduct issue) distinguishing this year's election, so the established pattern of support should continue."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Ms. Everson offers strong insight to the Board and leadership team on navigating evolving media landscapes and advertising environments",
+     "argument": "All three other factors align: no independence, attendance, or overboarding flags for Everson; she brings relevant media/advertising expertise; and NBIM backed her identical election twice before under the same board composition. No new fact in this proxy triggers any stated guideline exception, so the default of supporting the board applies."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-1e",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No \"we will not support\" trigger applies to Froman: he's independent (Passage 8), attendance \u226575% is confirmed company-wide, and chairs an all-independent Governance committee on a board meeting gender-diversity thresholds. The other seats' points reinforce rather than contradict this; none surfaced a fact matching a stated withhold-ground. Consistent with prior two years' \"For\" votes."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2024-04-03, The Walt Disney Company: Elect Management Nominee Director Michael B.G. Froman. Board said For, NBIM voted For.",
+     "argument": "All three seats align with the direct precedent: NBIM voted For Froman at Disney in both 2025 and 2024, with no new adverse facts (attendance, independence, misconduct) disclosed for him this cycle. Nothing in the record distinguishes this election from prior years' identical facts."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "All of the members of the Committee are independent within the meaning of the listing standards of the New York Stock Exchange and the Company's Corporate Governance Guidelines.",
+     "argument": "All three other seats concur, and the record supports them: Froman is independent, chairs a fully independent Governance committee, meets attendance standards, and NBIM has twice voted For him on identical facts. No disclosed conduct, independence, or oversight failure attaches to him specifically. No criteria for withholding support are triggered here."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-1f",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No triggered \"will not support\" guideline applies: Gorman is independent Chairman (CEO role held separately by Iger), attendance was \u226575% per disclosure, and no conflicts, overboarding, or accountability failures are disclosed for him. The other seats' points (precedent, attendance, succession role) don't change this\u2014they confirm the same conclusion. No counter-fact undermines support."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "2025-03-20, The Walt Disney Company: Elect Director James P. Gorman. Board said For, NBIM voted For.",
+     "argument": "Direct company precedent: NBIM voted For Gorman in both 2024 and 2025 at Disney. No new facts here\u2014attendance met, he remains independent Chairman (Iger is CEO), no disclosed conflicts or accountability failures. The other seats' analyses confirm no changed circumstances warrant departing from this established pattern."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "The current Chairman of the Board is James Gorman, who was appointed effective January 2025. Mr. Gorman is an independent Director.",
+     "argument": "Gorman is independent Chairman, led Succession Planning Committee, attendance threshold met by all directors, no disclosed conflicts or governance failures. The other seats' points are confirmed by the proxy and prior precedent; no new adverse fact emerges here to override starting presumption of supporting the board."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-1g",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "At a large- or mid-cap company in developed markets, we will not support the election of any non-executive, non-independent director if the board does not have at least 50 percent independent members.",
+     "argument": "All three independent seats converge: chair/CEO roles are split (Gorman chairs), Iger is the sole non-independent nominee on an 11-member board (well over the 50% independence threshold), and no stated \"will not support\" trigger (attendance, misconduct, committee conflict) is met. Direct 2024/2025 precedent confirms. No facts in evidence contradict this; I find no basis to dissent."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2024-04-03, The Walt Disney Company: Elect Management Nominee Director Robert A. Iger. Board said For, NBIM voted For.",
+     "argument": "Precedent is decisive: NBIM voted For Iger at Disney's 2025 and 2024 meetings under essentially identical facts (non-independent CEO, chair/CEO roles already separated under Gorman). No disclosed new red flag\u2014attendance failure, misconduct, pay backlash\u2014distinguishes this year's nomination. Absent such a change, consistency favors repeating last year's outcome rather than reversing on an unchanged arrangement."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "with the exception of Mr. Iger, who is not considered independent because of his employment as a senior executive of the Company",
+     "argument": "No other seat found anything I missed. Chair/CEO roles are separated (Gorman chairs, Iger doesn't), independence threshold is met (10/11 independent), no attendance/misconduct/pay issues disclosed, and NBIM supported Iger in 2024 and 2025 under identical dual-role facts. All three seats converge on the same evidence; nothing new tips this toward opposition."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-1h",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No stated \"we will not support\" trigger applies: disclosed facts show independence, adequate attendance (all then-serving directors met 75% threshold), no CEO/chair or committee-conflict issue, and identical prior-year facts drew a \"for\" vote. The other seats' points reinforce rather than contradict this; nothing new surfaces a governance failure or overboarding concern specific to Lagomasino."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2025-03-20, The Walt Disney Company: Elect Director Maria Elena Lagomasino. Board said For, NBIM voted For.",
+     "argument": "All three other seats converge on \"with,\" and the precedent is exact and unrebutted: NBIM voted For on this same director at this same company in both 2025 and 2024. No disclosed attendance, independence, or committee-conflict issue distinguishes this year's facts, so the direct repeat precedent controls."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "valuable as the Company navigates recent turnover in Board leadership and prepares for the anticipated CEO transition",
+     "argument": "All three seats converge, and I see no countervailing fact. Lagomasino is independent, meets attendance/committee rules, and NBIM supported her identically in 2024 and 2025 with no new adverse disclosures (attendance, misconduct, governance failures) this cycle. Her continuity value amid CEO succession reinforces rather than overrides the clean compliance picture under NBIM's stated criteria."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-1i",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "At a company in developed markets, we will not support the election of a director who sits on more than five boards, holds more than two board chairs",
+     "argument": "No \"will not support\" trigger applies: no attendance shortfall, no overboarding (lululemon CEO/board role ends Jan 2026), no independence or audit-committee conflict, no misconduct. Precedent and company case reinforce this, but the controlling fact is simply that none of NBIM's stated thresholds are met. I agree with the other seats; nothing new changes the analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "2024-04-03, The Walt Disney Company: Elect Management Nominee Director Calvin R. McDonald. Board said For, NBIM voted For.",
+     "argument": "All three seats align; no new disqualifying fact is disclosed. McDonald's lululemon CEO exit removes a time-commitment concern rather than creating one. Precedent of two consecutive \"For\" votes at Disney for this same director, with no intervening attendance/independence issue, is strong and unrebutted by the other seats' findings."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Mr. McDonald has stepped down from his position as Chief Executive Officer and as a member of the board of directors of lululemon athletica inc., effective January 31, 2026.",
+     "argument": "Agree with both seats; no guideline threshold is triggered. McDonald is independent, serves on Audit Committee (not as executive), has no disclosed attendance or misconduct issues, and his lululemon CEO departure only reduces time-commitment concerns. Consistent with NBIM's 2024/2025 support for this same director."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-1j",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Our starting point when deciding how to vote is to support the board.",
+     "argument": "No \"will not support\" trigger applies: Rice is independent, chairs Audit Committee which oversaw clean financials, no attendance/overboarding issues disclosed. The other seats' evidence (2025/2024 precedent, clean audit) confirms this; nothing in the record flags new concerns. Default guideline governs."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-03-20, The Walt Disney Company: Elect Director Derica W. Rice. Board said For, NBIM voted For.",
+     "argument": "Precedent is unanimous and direct: NBIM voted For Rice at Disney in both 2025 and 2024, with no attendance, audit-opinion, or misconduct flags raised in this year's materials. No other seat found a fact changing that picture\u2014Rice remains Audit Chair over clean financials. I agree with all three seats; no genuine disagreement here."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Mr. Rice provides expertise in financial oversight and accounting through his financial executive experience, as well as risk oversight",
+     "argument": "All three seats align with the record: Rice is independent, chairs Audit Committee with clean financials, meets attendance standards, and was supported by NBIM in both 2024 and 2025. No seat identified overboarding, misconduct, or governance failures. The unanimous evidence across independence, accountability, and precedent criteria leaves no stated NBIM trigger to oppose."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-1k",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "Our starting point when deciding how to vote is to support the board.",
+     "argument": "No stated \"will not support\" ground applies: Williams is affirmatively independent (Passage 12), fully disclosed, not overboarded, no attendance failures shown. The other seats' points don't change this. Default is to back the board absent a triggered rule."
+    },
+    {
+     "vote": "with",
+     "confidence": 76,
+     "quote": "The Toro Company: Elect Director Dianne C. Craig. Board said For, NBIM voted For.",
+     "argument": "All three other seats converge on \"with\" and no cited precedent shows NBIM withholding on a first-time, independent nominee absent attendance, overboarding, or conduct concerns. The only \"against\" precedents here (Cabot-Vanlancker, Jabil, Warner Music) rest on time-commitment issues inapplicable to Williams, a new nominee with no prior board record to assess."
+    },
+    {
+     "vote": "with",
+     "confidence": 78,
+     "quote": "the Board undertook its annual review of Director independence in December 2025 and affirmatively determined that all of the Directors serving in fiscal 2025 or nominated for election at the Annual Meeting are independent",
+     "argument": "No stated NBIM ground for withholding applies: Williams is a newly nominated, board-affirmed independent director (Passage 12) with disclosed, relevant Apple experience, no attendance/overboarding/conduct red flags. Absent such a trigger, NBIM's default is to support board nominees, consistent with all three seats' independent review finding nothing disqualifying."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-2",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 91,
+     "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+     "argument": "All three seats converge on the same controlling rule, and the disclosed fee ratio (audit $27.0M/$30.4M vs. audit-related $5.2M/$1.6M, no tax/other non-audit fees disclosed as exceeding thresholds) doesn't trigger the 50% non-audit fee bar. No adverse opinion, no undisclosed name, no unexplained auditor change. No fact or rule was raised that I missed."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "2024-04-03, The Walt Disney Company: Ratify PricewaterhouseCoopers LLP as Auditors. Board said For, NBIM voted For.",
+     "argument": "All three seats align, and precedent confirms it: NBIM voted For PwC at Disney in 2024 and 2025 under the same fact pattern (long tenure, no adverse opinion, audit fees far exceeding audit-related fees). Nothing here differs from those years or from other recent 2026 auditor ratifications NBIM supported. No new concern changes the analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "Audit fees | 27.0 | 30.4\nAudit-related fees | 5.2 | 1.6",
+     "argument": "All disclosed facts align with NBIM's stated thresholds: audit fees ($27.0M/$30.4M) far exceed audit-related fees ($5.2M/$1.6M), no adverse opinion, no undisclosed auditor name, no unexplained replacement. No seat identified a disqualifying fact, and this matches NBIM's consistent two-year voting history at Disney. No credible basis for opposition exists in the record."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-3",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "against"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 70,
+     "quote": "A substantial proportion of annual remuneration should be provided as shares that are locked in for five to ten years, regardless of resignation or retirement.",
+     "argument": "NBIM's guideline demands a substantial portion of pay in shares locked 5-10 years regardless of departure. Disney's RSUs vest one-third annually over three years and PBUs cliff-vest at three years\u2014short of that threshold. This unchanged structural gap is the exact ground NBIM cited against Disney's pay in 2024 and 2025; the 2026 proxy shows no shift to longer lock-ins, so the guideline's bar remains unmet."
+    },
+    {
+     "vote": "against",
+     "confidence": 68,
+     "quote": "2025-03-20, The Walt Disney Company: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted Against.",
+     "argument": "NBIM opposed this identical Disney say-on-pay resolution in 2024 and 2025 on vesting/pension/transparency grounds. Nothing in the 2026 proxy shows those structural issues (three-year vesting vs. 5-10 year lock-in, pension disclosure) were fixed. The Company seat's point about heavy performance-weighting and 89% prior support doesn't match NBIM's actual pattern, which persisted despite similar high approval rates in prior years."
+    },
+    {
+     "vote": "against",
+     "confidence": 72,
+     "quote": "RSUs generally vest one-third per year over three years.",
+     "argument": "Despite strong pay-for-performance design and 89% prior support, Disney's equity still vests over three years, not locked 5-10 years per NBIM's rule, and pension/benefit transparency concerns from 2024-2025 votes remain unaddressed in this proxy. The identical precedent at this same company for two consecutive years, with no evidence of structural change, outweighs the performance-alignment improvements."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-4",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "The governing rule is NBIM's stated standard: no support for reports where the company lacks \"significant gaps in their management or reporting\" of the risk. Disney's board states its matching-gift criteria are religion-neutral and apply equally, and the proposal's quoted policy text isn't found in current terms. This mirrors Walmart/Yum!/IBM precedents where NBIM sided with the board on identical factual disputes."
+    },
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "Three nearly identical religious-discrimination-report proposals (Walmart, Yum!, IBM) all drew \"with board\" votes on the same no-significant-gaps standard. Disney's board similarly disputes the factual premise. No seat identified a fact distinguishing Disney's situation, so the consistent precedent pattern controls and I see no reason to diverge."
+    },
+    {
+     "vote": "with",
+     "confidence": 79,
+     "quote": "None of the criteria for eligible organizations are based on religious status of the organization, and the criteria apply equally to all organizations regardless of whether the organization has a religious affiliation.",
+     "argument": "Board rebuts the proposal's factual premise: criteria are religion-neutral, apply equally, and the quoted exclusionary language isn't in current terms. This mirrors Walmart/Yum!/IBM precedent where NBIM found no significant management/reporting gap. No countervailing fact in the proxy suggests a real gap justifying disclosure."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-6",
+   "method": "board",
+   "first": [
+    "with",
+    "against",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 60,
+     "quote": "We will support a proposal to eliminate cumulative voting only if the company allows for shareholder input on election of directors.",
+     "argument": "The decisive guideline only commits NBIM on cumulative voting elimination (\"only if shareholder input allowed\"), not introduction. Unlike special-meeting/written-consent rights, which have explicit \"We will support\" triggers NBIM has applied consistently, no such stated rule covers adopting cumulative voting where absent. Precedent seat's analogy is weak since those guidelines are textually explicit while this one is silent on introduction, so default-to-board applies."
+    },
+    {
+     "vote": "with",
+     "confidence": 58,
+     "quote": "Provide Right to Call a Special Meeting at a 10 Percent Ownership Threshold. Board said Against, NBIM voted Against.",
+     "argument": "No precedent record addresses cumulative voting specifically. The cited \"mixed\" pattern (3 for/3 against board on special meeting/written consent/disclosure proposals) is not a consistent trend and concerns different mechanisms than cumulative voting, which NBIM's own guidelines only discuss as something to preserve where it exists, not to introduce. Absent a closer analog, the 94% default-to-board baseline should control."
+    },
+    {
+     "vote": "with",
+     "confidence": 62,
+     "quote": "all directors are elected annually for a one-year term which enhances accountability",
+     "argument": "The Precedent seat's analogy to special-meeting/written-consent votes is weak: those have explicit NBIM guidelines (\"we will support the right... with a minimum ownership threshold\"), while cumulative voting introduction has none\u2014NBIM's stated rule only addresses eliminating existing cumulative voting. Disney's annual elections, majority voting, proxy access and special-meeting rights already satisfy NBIM's accountability criteria, leaving no stated trigger to override the board here."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "DIS-2026-03-18-7",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 76,
+     "quote": "We will not support a proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "The decisive guideline is NBIM's firm \"will not support\" rule, not a mere preference: it requires evidenced significant gaps in management/reporting of a sustainability risk. Disney discloses an Accessibility Topic Brief, park-specific DAS guidance, and named officers (Chief Opportunity & Inclusion, Chief Safety) overseeing this risk. The proposal cites controversy and litigation risk, but no seat found evidence of a disclosure or oversight gap\u2014consistent with NBIM's Visa/Cisco/Intuit pattern."
+    },
+    {
+     "vote": "with",
+     "confidence": 72,
+     "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "Closest precedents (Visa, Cisco, Intuit) show NBIM siding with boards on \"report on inclusion/ROI\" proposals when existing disclosure/governance is already in place, as here with Disney's Accessibility Topic Brief and officer oversight structure. No precedent shows NBIM supporting such a proposal absent a demonstrated reporting gap, so I agree with all three seats."
+    },
+    {
+     "vote": "with",
+     "confidence": 74,
+     "quote": "The Company provides detailed information regarding accessibility and disability inclusion practices on its websites, including the publication of an Accessibility Topic Brief.",
+     "argument": "All three seats converge, and the record supports it: Disney already publishes detailed, specific accessibility disclosures (Accessibility Topic Brief, DAS program pages) plus named executives (Chief Opportunity & Inclusion Officer, Chief Safety Officer) overseeing this risk. This mirrors Visa/Cisco/Intuit precedents where NBIM found no significant reporting/management gap. No evidence here rebuts that pattern, so I see no basis to diverge."
+    }
+   ],
+   "question": ""
+  }
+ ],
+ "left_out": [
+  {
+   "meeting_id": "2036164",
+   "number": "5",
+   "title": "Report on Expected and Potential Return on Investment from Climate Commitments *Withdrawn Resolution*",
+   "by_shareholder": false,
+   "rec": "None",
+   "vote": "None",
+   "reason": "",
+   "guidelines": []
+  }
+ ]
+}

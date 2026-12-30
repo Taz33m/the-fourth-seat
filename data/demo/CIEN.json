@@ -1,0 +1,266 @@
+{
+ "model": "claude-sonnet-5",
+ "meeting": {
+  "id": "2041029",
+  "company": "Ciena Corporation",
+  "ticker": "CIEN",
+  "date": "2026-03-26",
+  "type": "Annual",
+  "country": "United States"
+ },
+ "resolutions": [
+  {
+   "meeting_id": "2041029",
+   "number": "1a",
+   "title": "Elect Director Joanne B. Olsen",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2041029",
+   "number": "1b",
+   "title": "Elect Director Mary G. Puma",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2041029",
+   "number": "1c",
+   "title": "Elect Director Gary B. Smith",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2041029",
+   "number": "2",
+   "title": "Ratify PricewaterhouseCoopers LLP as Auditors",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2041029",
+   "number": "3",
+   "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  }
+ ],
+ "outcomes": [
+  {
+   "case_id": "CIEN-2026-03-26-1a",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles",
+     "argument": "No stated guideline is triggered: Olsen is independent, sits on 2 other public boards (under the 3-board overboarding cap), meets the 75% attendance bar, and board/committee independence and gender-diversity thresholds are satisfied. The strongest counter-ground I checked (overboarding, attendance) doesn't apply here, unlike Cabot/Warner/Jabil dissents which cited specific attendance/time-commitment failures absent for Olsen."
+    },
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "Each of our directors attended at least 75% of the total number of meetings of the Board of Directors and the committees on which they served during fiscal 2025.",
+     "argument": "All three other seats agree, and the record supports them: attendance \u226575% for every director, Olsen is independent, sits on only 2 other boards, and the board meets gender/independence thresholds. No precedent dissent ground (attendance failures as in Cabot/Jabil/Warner Music, or diversity gaps as in MACOM) applies here. Nothing raised against this view changes the analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "Each of our directors attended at least 75% of the total number of meetings of the Board of Directors and the committees on which they served during fiscal 2025.",
+     "argument": "Olsen is an independent director with relevant cloud/tech industry expertise, serves on only two other public boards (within limits), and meets the 75% attendance bar applicable to all directors. The board satisfies independence and gender-diversity thresholds. No disclosed misconduct, pay, or governance failures are tied to her. No stated NBIM ground for withholding applies."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "CIEN-2026-03-26-1b",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "Our starting point when deciding how to vote is to support the board.",
+     "argument": "No applicable \"will not support\" trigger is disclosed for Puma: she's independent, within overboarding limits (3 boards), met 75% attendance, and no committee-independence or governance-failure facts exist. All three seats converge on this; no counter-fact surfaced. Default deference to the board applies."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "2026-03-19, Keysight Technologies, Inc.: Elect Director Satish C. Dhanasekaran. Board said For, NBIM voted For.",
+     "argument": "All three seats agree Puma meets attendance, overboarding, and independence criteria\u2014no disclosed trigger for dissent. Precedent of routine \"for\" votes (TD SYNNEX, Starbucks, Arrowhead, Keysight) for compliant nominees supports this; no fact resembles Cabot/Jabil/MACOM-type failures (attendance/diversity). Nothing raised against me changes this."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "Each of Mr. Claflin, Ms. Fitt, Mr. Kumar, and Ms. Puma is an \"audit committee financial expert\" as defined in Item 407(d)(5) of Regulation S-K",
+     "argument": "No disclosed ground for opposition applies to Puma: she's independent, an audit committee financial expert, within overboarding limits (3 boards), and attendance met the 75% bar. The other seats' review confirms no conflict, attendance, or committee-independence issue exists. Default to supporting the board's nominee."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "CIEN-2026-03-26-1c",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "We will not support the election of an executive director who is a member of the remuneration committee.",
+     "argument": "All three seats converge on the same facts: Smith is CEO but not Chair (Fitt is independent Chair since 2025), sits on no audit/remuneration committee, meets the 75% attendance bar, and isn't overboarded (one other board). None of NBIM's enumerated \"will not support\" triggers for executive directors apply. No contrary fact raised changes this."
+    },
+    {
+     "vote": "with",
+     "confidence": 78,
+     "quote": "Board: 11 | 8 | 8 | 5",
+     "argument": "No cited precedent dissent (Cabot, Warner Music, Jabil) involved an executive director in a role like Smith's; all centered on attendance/overboarding of non-executive chairs. Smith has separated chair/CEO roles, no disclosed attendance or committee-conflict issues, mirroring the \"for\" precedents (TD SYNNEX, Starbucks, Keysight). No fact here triggers a withhold ground."
+    },
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "Each of our directors attended at least 75% of the total number of meetings of the Board of Directors and the committees on which they served during fiscal 2025.",
+     "argument": "Smith is CEO, not Chair (Fitt is independent Chair); he sits on no audit/comp committees; attendance and overboarding limits are met. No disclosed governance, financial, or sustainability failure triggers any NBIM \"will not support\" ground for his election."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "CIEN-2026-03-26-2",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 93,
+     "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+     "argument": "All three seats converge on the same correct test: the 50% non-audit-fee threshold, which is clearly not met (15.4% and 11.3% in FY2024/2025). No seat raised a disclosure gap, unexplained auditor switch, or adverse opinion that would trigger a different guideline. I see no overlooked fact or rule, so there is no genuine basis to dissent from this unanimous, well-supported view."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "2025-03-27, Ciena Corporation: Ratify PricewaterhouseCoopers LLP as Auditors. Board said For, NBIM voted For.",
+     "argument": "No seat surfaced a fact that distinguishes this year from last year's identical Ciena PwC ratification, which NBIM supported. Non-audit fees remain well under 50%, no disclosure gaps or unexplained auditor change appear, and this matches NBIM's near-universal pattern of backing PwC ratifications across large US companies this cycle."
+    },
+    {
+     "vote": "with",
+     "confidence": 91,
+     "quote": "Audit Fees | $ | 4,484,000 | $ | 4,705,026",
+     "argument": "All seats converge: non-audit fees (tax+other) are ~11-15% of total, far under the 50% two-year threshold, auditor name is disclosed, no unexplained replacement or adverse opinion appears. No seat identified a countervailing fact I missed. Consistent with NBIM's own prior For vote at Ciena and across the sector this cycle."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "CIEN-2026-03-26-3",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "We will not support a remuneration policy or report where there is clear misalignment between remuneration and long-term value creation.",
+     "argument": "No \"will not support\" trigger applies: pay (170-200% of target) tracked strong, disclosed performance metrics (TSR, EPS, revenue), prior say-on-pay got 94% support, and severance/pension terms are standard double-trigger with no flagged excessivness. The other seats' points reinforce rather than contradict this; nothing suggests misalignment with long-term value creation or undisclosed terms."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "2025-03-27, Ciena Corporation: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted For.",
+     "argument": "Ciena's own 2025 precedent is the closest match: identical say-on-pay structure received NBIM's \"For\" vote and ~94% shareholder support. This year's pay outcomes (170-200% of target) remain tied to strong, disclosed performance metrics, with no new red flags (pension, severance, or low prior support) distinguishing 2026 from 2025. All three seats converge; no dissenting fact emerged."
+    },
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "Ciena's TSR outperformed the TSR of the S&P North American Technology-Multimedia Networking Index by 119.21%",
+     "argument": "Pay outcomes are clearly performance-linked (170% cash, 187% PSU, 200% MSU driven by TSR outperformance), prior say-on-pay got 94% support, and no documented NBIM trigger (excessive pension, golden parachute, misalignment, low prior support) applies. The CFO sign-on was disclosed and market-based. No seat identified a disqualifying fact, so I retain my original assessment."
+    }
+   ],
+   "question": ""
+  }
+ ],
+ "left_out": []
+}

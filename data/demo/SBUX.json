@@ -1,0 +1,939 @@
+{
+ "model": "claude-sonnet-5",
+ "meeting": {
+  "id": "2036792",
+  "company": "Starbucks Corporation",
+  "ticker": "SBUX",
+  "date": "2026-03-25",
+  "type": "Annual",
+  "country": "United States"
+ },
+ "resolutions": [
+  {
+   "meeting_id": "2036792",
+   "number": "1a",
+   "title": "Elect Director Richard E. Allison, Jr.",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "1b",
+   "title": "Elect Director Andrew Campion",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "1c",
+   "title": "Elect Director Beth Ford",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "1d",
+   "title": "Elect Director Jorgen Vig Knudstorp",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "1e",
+   "title": "Elect Director Marissa Mayer",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "1f",
+   "title": "Elect Director Neal Mohan",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "1g",
+   "title": "Elect Director Dambisa Moyo",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "1h",
+   "title": "Elect Director Brian Niccol",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "1i",
+   "title": "Elect Director Daniel Javier Servitje Montull",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "1j",
+   "title": "Elect Director Michael Sievert",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "1k",
+   "title": "Elect Director Wei Zhang",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "2",
+   "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "Against",
+   "reason": "The board is responsible for attracting the right CEO and setting appropriate remuneration. A substantial proportion of annual remuneration should be provided as shares that are locked in for five to ten years, regardless of resignation or retirement. The board should provide transparency on total remuneration to avoid unacceptable outcomes. The board should ensure that all benefits have a clear business rationale. Pensionable income should constitute a minor part of total remuneration.",
+   "guidelines": [
+    "CEO remuneration"
+   ]
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "3",
+   "title": "Ratify Deloitte & Touche LLP as Auditors",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "5",
+   "title": "Adopt Mandatory Policy Separating the Roles of CEO and Board Chair",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "For",
+   "reason": "The board should exercise objective judgement on corporate affairs and be able to make decisions independently of management. The board must establish clear mechanisms to ensure effective oversight. We believe shareholders are best served when the chairperson and CEO roles are held by different individuals.",
+   "guidelines": [
+    "Separation of chairperson and CEO"
+   ]
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "6",
+   "title": "Report on Risk Due to Apparent Exclusion of Detransitioning in Healthcare Coverage",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal that does not address a material sustainability risk or salient issue for the sector.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "7",
+   "title": "Report on Gender-Based Compensation and Benefits Inequities",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk. We assess companies against our public expectations on environmental and social issues. We may consider direction of travel and pace of change as part of our assessments.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "8",
+   "title": "Report on Risks of Using Diagnostic Tools Created by Politicized Corporate Partners",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal that does not address a material sustainability risk or salient issue for the sector.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  },
+  {
+   "meeting_id": "2036792",
+   "number": "9",
+   "title": "Report on Risks of Excluding Religious Charities from Employee Gift Matching Program",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal that does not address a material sustainability risk or salient issue for the sector.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "case_id": "SBUX-2026-03-25-1a",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No \"we will not support\" trigger applies: Allison is independent, meets the 75% attendance bar, serves on only two other boards (within the five-board/two-chair cap), and non-executive directors may sit on audit/comp committees. Precedent and Company seats confirm no new red flags. Nothing in the record contradicts this, so I maintain my vote."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-03-12, Starbucks Corporation: Elect Director Richard E. Allison, Jr.. Board said For, NBIM voted For.",
+     "argument": "Direct, identical precedent: NBIM voted For on this same director at Starbucks last year, and no new disclosed facts (attendance, independence, committee conflicts) distinguish this year's election. All three other seats agree no trigger applies. No counter-fact in the record warrants dissent."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "Each of Mr. Campion and Mr. Allison has been determined by the board to be an \u201caudit committee financial expert\u201d under SEC rules.",
+     "argument": "All three seats agree, and the record supports it: Allison is independent, an SEC-designated audit committee financial expert, met the 75% attendance threshold disclosed for all incumbents, and has only one other current public board seat (Kenvue). No disclosed conflict, attendance failure, or governance breach triggers any NBIM exclusion criterion. Last year's identical \"For\" vote reinforces consistency. Nothing here changes my view."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-1b",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs",
+     "argument": "All three seats converge on the same decisive guideline: the overboarding/time-commitment rule, which Campion clearly satisfies (two other boards, well under the five-board threshold). No seat identifies attendance, independence, audit-committee-conflict, or other triggered \"will not support\" grounds. Precedent reinforces this. I find no overlooked fact warranting disagreement, so I retain my original vote."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "2025-03-12, Starbucks Corporation: Elect Director Andrew Campion. Board said For, NBIM voted For.",
+     "argument": "All three seats converge, and the direct precedent is dispositive: NBIM voted For on this same director at Starbucks last year under an identical board recommendation. No new overboarding, attendance, or conduct issue is disclosed this cycle (two other boards, Audit Committee chair, financial expert), so the prior outcome should repeat."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Each of Mr. Campion and Mr. Allison has been determined by the board to be an \"audit committee financial expert\" under SEC rules.",
+     "argument": "All seats concur: Campion is independent, chairs Audit (financial expert), sits on only two other boards (well under the five-board cap), with no disclosed attendance or conduct issues, and NBIM supported him last year on this same seat. No guideline ground for withholding is met."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-1c",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "we will not support the re-election of the chair of the nomination committee if the board does not include at least two members of each gender",
+     "argument": "No guideline ground is triggered: Ford is independent, chairs Nominating/Governance (board has 4 women, meeting the two-per-gender threshold), and no attendance/conduct issue is disclosed. The other seats' evidence (2025 precedent, diversity count) aligns with mine; I find no overlooked fact suggesting a \"will not support\" trigger applies here, so I maintain alignment with the board recommendation."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "Starbucks Corporation: Elect Director Beth Ford. Board said For, NBIM voted For.",
+     "argument": "Direct precedent confirms this: NBIM voted For Beth Ford at Starbucks last year, and no new facts (attendance, independence, diversity, misconduct) are presented that would change that outcome this year. The other seats' points about her committee roles and gender diversity are consistent with, not contrary to, continuing support."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Four of 11 of our director nominees are female and five of our director nominees are part of an underrepresented community.",
+     "argument": "All three seats align: Ford is independent, chairs Nominating/Governance (meeting the 2-of-each-gender threshold with 4 female directors) and Impact Committee, with no disclosed attendance or conduct issues, and NBIM backed her identically in 2025. No new fact in this proxy triggers any guideline ground for withholding support."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-1d",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No seat surfaced a disqualifying fact: Knudstorp is confirmed independent, now lead independent director, attendance met 75% threshold, no overboarding/committee-conflict disclosed. Precedent and Company seats reinforce rather than challenge this. The only \"we will not support\" grounds (attendance, independence, conflicts) are all unmet here, so the default of supporting the board stands."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2025-03-12, Starbucks Corporation: Elect Director Jorgen Vig Knudstorp. Board said For, NBIM voted For.",
+     "argument": "Exact same-company, same-director precedent from one year earlier shows NBIM voting For on Knudstorp while simultaneously voting Against Niccol for the CEO/chair combination\u2014confirming NBIM treats the lead independent director role as a separate, acceptable mitigant rather than grounds to withhold from Knudstorp himself. No new adverse fact changes that this year."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Mr. Knudstorp, an independent, non -employee board member, has served as the lead independent director of the board since March 2025.",
+     "argument": "All three seats agree and I see nothing to contradict them: Knudstorp is independent, serves as lead independent director (a key check on the combined chair/CEO structure), met attendance thresholds, and was supported by NBIM on identical facts in 2025. No disclosed conflicts, overboarding, or misconduct meet any stated withholding ground."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-1e",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No cited guideline ground applies to Mayer: attendance met 75% threshold, independence confirmed, no conflicts/misconduct disclosed. The other seats' points (prior Niccol dissent targeted chair/CEO combo only) don't implicate Mayer. All three seats converge; I see no overlooked fact or rule shifting this to \"against.\""
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "2025-03-12, Starbucks Corporation: Elect Director Brian Niccol. Board said For, NBIM voted Against.",
+     "argument": "No stated NBIM ground targets Mayer; prior Starbucks dissent was specific to Niccol's combined chair/CEO role, not other nominees. Attendance met threshold, independence confirmed, no conflicts disclosed. All three seats converge on \"with\"; nothing in the record flags Mayer individually."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "The board determined both Ms. Mayer and Dr. Moyo would bring deep experience in the areas that matter to the future of Starbucks, including technology, transformation, and global affairs",
+     "argument": "No guideline ground is met for Mayer: she's independent, met the 75% attendance bar applicable to all incumbents, sits only on Nominating/Governance (no conflict with audit/comp), and no misconduct or governance failure is disclosed against her. Prior NBIM dissent at Starbucks targeted Niccol's chair/CEO combination specifically, not board-wide independent directors. All three seats converge independently on the facts, reinforcing this reading."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-1f",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline is breached: Mohan is independent, sits only on his own disclosed boards, no committee conflict (he's not on Audit despite being on Comp, which is fine for non-executives), and FY2025 attendance met 75%. Prior-year \"For\" vote plus absence of any new disclosed accountability, independence, or time-commitment issue confirms the starting presumption to support the board holds."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "2025-03-12, Starbucks Corporation: Elect Director Neal Mohan. Board said For, NBIM voted For.",
+     "argument": "All three seats agree, and I find no counter-evidence. NBIM voted For Mohan at Starbucks last year, and this year's proxy discloses no new independence, attendance, overboarding, or conduct issues specific to him. The Rulebook and Company seats' attendance/independence checks corroborate rather than contradict precedent, so no basis to deviate."
+    },
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "During fiscal year 2025, each incumbent director attended at least 75% of all meetings of the board and board committees on which they served",
+     "argument": "No disclosed independence, attendance, overboarding, or conduct issue attaches to Mohan; he's independent, attended \u226575% of meetings, serves appropriately on Compensation Committee, and NBIM supported him last year with no new adverse facts. The other seats' points stand unrebutted by anything in the proxy, so I concur."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-1g",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No stated \"will not support\" ground applies to Moyo: she's independent, board-wide attendance met 75%+ threshold, no overboarding or committee-conflict flags. The Niccol chair/CEO dissent is a distinct, individually-targeted concern not transferable to other nominees. All three seats independently reach this; I find no overlooked fact or rule to disagree with."
+    },
+    {
+     "vote": "with",
+     "confidence": 76,
+     "quote": "2025-03-12, Starbucks Corporation: Elect Director Brian Niccol. Board said For, NBIM voted Against.",
+     "argument": "No precedent vote targets Moyo; the only Starbucks dissent (Niccol, 2025) concerned the combined chair/CEO role, inapplicable here. No disclosed attendance, overboarding, or audit-committee independence issue triggers a stated NBIM ground. Lacking contrary evidence, default support applies."
+    },
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "INDEPENDENT | PROFESSIONAL BACKGROUND DAMBISA MOYO has served as co-principal of Versaca Investments, a family office focused on growth investing globally",
+     "argument": "All seats agree: no stated NBIM ground applies specifically to Moyo. She is independent, serves on Audit and Nominating/Governance committees with no disclosed conflicts, attendance failures, or overboarding. The 2025 against-Niccol vote targeted the combined chair/CEO structure, not individual nominee qualifications. Nothing in the proxy raises doubt about Moyo's conduct, time commitment, or independence that would trigger a withhold."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-1h",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "against"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 78,
+     "quote": "We may not support the election of a chairperson who is also the CEO of the company.",
+     "argument": "The lead-independent-director appointment (Company seat's point) is the kind of general mitigation NBIM's guideline already contemplates but does not treat as sufficient\u2014it explicitly says it \"may not support\" combined chair/CEO even with such safeguards, absent a founder-exception. Niccol is not a founder; the structure is unchanged from 2025 when NBIM voted Against on this exact ground. No new fact overturns that."
+    },
+    {
+     "vote": "against",
+     "confidence": 78,
+     "quote": "2025-03-12, Starbucks Corporation: Elect Director Brian Niccol. Board said For, NBIM voted Against.",
+     "argument": "The company seat's mitigation point doesn't overcome precedent: NBIM's guideline carves an exception only for founder-CEOs with safeguards, not general lead-independent-director appointments. NBIM voted Against this identical director at this identical company last year for the same combined chair/CEO structure, which remains unchanged. A new lead independent director title doesn't alter the underlying role combination that triggered last year's dissent."
+    },
+    {
+     "vote": "against",
+     "confidence": 75,
+     "quote": "We may not support the election of a chairperson who is also the CEO of the company.",
+     "argument": "The lead independent director mitigation I cited existed in some form before and still did not satisfy NBIM last year on this identical director/company pairing. The structural conflict\u2014combined chair/CEO\u2014is unchanged, and NBIM's guideline and precedent both point the same direction. A newly effective lead-director title is a procedural tweak, not evidence the conflict NBIM flagged is resolved."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-1i",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Our starting point when deciding how to vote is to support the board.",
+     "argument": "No stated guideline is triggered: Servitje is independent, no attendance/overboarding/conflict issue is disclosed, and NBIM's own precedent-based \"For\" vote on this same director last year confirms no concern existed. All three seats converge on the same reading; I find no overlooked rule or fact to change this."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "2025-03-12, Starbucks Corporation: Elect Director Daniel Javier Servitje Montull. Board said For, NBIM voted For.",
+     "argument": "No seat identified new facts since last year's identical vote. NBIM supported this same director at this same company in 2025 with no disclosed change in attendance, independence, or committee conflicts this cycle, so the direct precedent controls over any generic guideline application."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "INDEPENDENT | PROFESSIONAL BACKGROUND DANIEL JAVIER SERVITJE MONTULL has served as the Executive Chair of the Board for Grupo Bimbo SAB de CV",
+     "argument": "All three seats agree, and no fact contradicts: Servitje is independent, serves on Audit/Nominating without conflict, meets attendance (75% threshold met board-wide), and was re-elected For in 2025 with no new concerns disclosed. No overboarding, diversity, or committee-independence trigger applies. I see no basis to diverge."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-1j",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No cited guideline bars this election: Sievert is deemed independent despite T-Mobile payments (immaterial, no direct involvement), attendance met the 75% threshold company-wide, and he sits on only one other board. Precedent and Company seats confirm no new adverse facts since NBIM's 2025 \"For\" vote on identical circumstances. No disagreement found."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2025-03-12, Starbucks Corporation: Elect Director Michael Sievert. Board said For, NBIM voted For.",
+     "argument": "Direct precedent exists: NBIM voted For on this exact director at this exact company last year under identical independence facts (T-Mobile payments, vice chairman role). No new adverse facts (attendance, misconduct, conflicts) appear in this year's materials. Rulebook and Company seats confirm no new triggers. This continuity strongly supports voting with the board again."
+    },
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "The board determined that these transactions would not interfere with Mr. Sievert\u2019s exercise of independent judgment in carrying out his responsibilities as a director.",
+     "argument": "All seats concur: Sievert is deemed independent, meets attendance/board-limit thresholds, serves only on Compensation (not Audit), and NBIM supported his election last year on identical facts. No new adverse disclosure (attendance lapse, misconduct, governance failure) appears in this proxy to trigger any stated guideline against re-election."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-1k",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No stated \"we will not support\" ground is met: Zhang is independent, not on Compensation Committee, no disclosed attendance or overboarding failure, and board-wide 75%+ attendance compliance is affirmed. The other seats' points (precedent, lack of triggered criteria) hold up against the record; nothing here overturns the default of supporting the board."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2025-03-12, Starbucks Corporation: Elect Director Wei Zhang. Board said For, NBIM voted For.",
+     "argument": "Direct precedent: NBIM voted For Wei Zhang at Starbucks in 2025, and nothing in the 2026 proxy adds new concerns (attendance, independence, overboarding) specific to her. The other seats' counterpoints don't surface any new trigger\u2014only Niccol's combined chair/CEO role drew opposition, not Zhang's election."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Ms. Zhang is a highly accomplished senior executive with broad global experience, particularly in the China market.",
+     "argument": "All three other analyses converge on the same facts: Zhang is independent, serves on Audit and Nominating/Governance (not Compensation), board-wide attendance met the 75% threshold, and NBIM already voted For her in 2025 with no new adverse disclosure this cycle. No guideline trigger (independence, attendance, overboarding, committee conflict) applies specifically to her. Nothing raised against this view changes the analysis."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-2",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "against"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 76,
+     "quote": "A substantial proportion of annual remuneration should be provided as shares that are locked in for five to ten years, regardless of resignation or retirement.",
+     "argument": "All three seats agree, and no one found evidence Starbucks changed its vesting structure since 2025. NBIM voted Against this identical resolution last year citing the 5-10 year lock-in shortfall, and has applied this consistently against peers through 2026. PRSUs (3-yr) and RSUs (4-yr) still fall short. I see no distinguishing fact to overturn that pattern."
+    },
+    {
+     "vote": "against",
+     "confidence": 73,
+     "quote": "2025-03-12, Starbucks Corporation: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted Against.",
+     "argument": "All three other seats converge on the same decisive fact: NBIM voted Against this identical Starbucks resolution in 2025 for vesting/lock-in, transparency, and pension concerns, and has applied that reasoning consistently through 2026 (Disney, Fair Isaac, Tyson, Cisco). Nothing in this proxy indicates the lock-in structure changed. No new fact undercuts this; I see no reason to deviate."
+    },
+    {
+     "vote": "against",
+     "confidence": 72,
+     "quote": "Time-based RSUs vest annually over four years in equal installments of 25%, commencing on the first anniversary of the grant date",
+     "argument": "The strongest board-side case is the robust safeguards (double-trigger, clawback, no gross-ups) cited by the Company seat itself, but these don't address the specific vesting-period mismatch. NBIM voted Against this identical Starbucks resolution in 2025 for PRSU/RSU terms shorter than its 5-10 year lock-in standard, and the proxy shows no change to that 3-4 year structure this year."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-3",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 95,
+     "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+     "argument": "All three seats agree, and the facts confirm it: non-audit fees ($354k/$582k) are far below the 50% threshold in both FY2025 and FY2024, no auditor replacement or disclosure gaps exist, and the Audit Committee affirmed Deloitte's independence. No stated \"will not support\" ground is triggered, so the starting presumption of supporting the board governs."
+    },
+    {
+     "vote": "with",
+     "confidence": 96,
+     "quote": "2025-03-12, Starbucks Corporation: Ratify Deloitte & Touche LLP as Auditors. Board said For, NBIM voted For.",
+     "argument": "Direct precedent confirms this: NBIM approved this identical Starbucks/Deloitte ratification in 2025, plus four comparable 2026 auditor ratifications, with no rule triggered. All three other seats independently reach the same conclusion from different angles, and no disclosed fact here (fees, independence, no adverse opinion) diverges from last year's pattern. No basis to deviate."
+    },
+    {
+     "vote": "with",
+     "confidence": 93,
+     "quote": "The Audit Committee has considered whether the provision of non-audit services is compatible with maintaining the independence of Deloitte and has concluded that it is.",
+     "argument": "No other seat found a fact I missed. Non-audit fees ($354k/$10,119k FY25; $582k/$9,680k FY24) are far below the 50% threshold in both years, auditor independence was confirmed, financials reviewed with no adverse opinion, and this mirrors NBIM's identical 2025 For vote on this same company. All three seats converge on the same facts and conclusion."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-5",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "against"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 88,
+     "quote": "We will support a proposal to separate the roles of chairperson and CEO.",
+     "argument": "The guideline \"We will support a proposal to separate the roles of chairperson and CEO\" is a direct commitment NBIM has acted on repeatedly, including an identical Starbucks proposal last year. No founder exception applies to Niccol. The board's lead-independent-director safeguard doesn't override this stated rule\u2014NBIM already considered similar safeguards last year and still voted For. Nothing distinguishes this year's facts."
+    },
+    {
+     "vote": "against",
+     "confidence": 85,
+     "quote": "Require Independent Board Chair. Board said Against, NBIM voted For.",
+     "argument": "The Company seat's lead-independent-director safeguard argument doesn't distinguish this case: Starbucks had the same lead-independent-director structure last year when NBIM voted For the identical proposal. NBIM has shown no willingness to treat \"overlapping duties\" language as a substitute for actual separation. The consistent pattern across Starbucks (2025), Sysco, General Mills, and Amazon (2025) outweighs the board's restated rationale."
+    },
+    {
+     "vote": "against",
+     "confidence": 85,
+     "quote": "Duties of this role, as outlined in our Corporate Governance Principles and Practices, are broad, substantive, and overlap considerably with duties of an independent chair",
+     "argument": "The board's lead-independent-director safeguard is real, but NBIM's guideline exception applies only to founder-CEOs for a limited period, which doesn't cover Niccol. NBIM voted \"For\" this identical Starbucks proposal in 2025 and \"For\" on near-identical proposals at Amazon, Sysco, and General Mills in 2025. No new fact here distinguishes this case enough to break that pattern."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-6",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 72,
+     "quote": "We will not support a proposal that does not address a material sustainability risk or salient issue for the company.",
+     "argument": "This proposal targets a narrow, speculative benefits-design gap without evidence Starbucks has a significant gap in managing sustainability risk; it covers an already comprehensive, continuously-reviewed benefits program. The company seat's complexity point reinforces rather than undermines this. No ground in NBIM's guidelines (\"not address a material sustainability risk\") is met, so I stay with the board."
+    },
+    {
+     "vote": "with",
+     "confidence": 65,
+     "quote": "Report on Discrimination in Charitable Contributions. Board said Against, NBIM voted Against. Reason: We will not support a shareholder proposal that does not address a material sustainability risk or salient issue for the sector.",
+     "argument": "All three seats converge, and I agree. The closest Starbucks precedent (charitable-contributions report) shows NBIM siding with the board absent evidence of a significant management/reporting gap on the targeted issue. This proposal similarly lacks demonstrated gaps in Starbucks' benefits oversight, and no past vote shows NBIM backing ideologically-framed single-issue benefits reports against this board. No new fact changes this."
+    },
+    {
+     "vote": "with",
+     "confidence": 62,
+     "quote": "Such assessment requires a deep understanding of not only employee compensation and benefits, including the state -specific rules and regulations that govern them",
+     "argument": "No evidence Starbucks has a significant gap in managing this niche benefits-design issue; the company's benefits program is comprehensively reviewed by internal/external advisors. A critic would note the risk framing (lawsuits, brand damage), but NBIM's standard requires demonstrated management/reporting gaps, not speculative litigation risk, consistent with its treatment of similar proponent-driven proposals."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-7",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "All three seats converge on solid ground: the governing rule withholds support only where significant gaps in management/reporting exist. Starbucks' annual pay equity process and identical NBIM votes against this same proposal type at Visa, Mastercard, PepsiCo, and J&J leave no basis to deviate. No seat identified a Starbucks-specific gap distinguishing it from precedent, so I see no reason to break from the unanimous read."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "All three seats converge with the clear precedent: identical proposal title at Visa, Mastercard, PepsiCo, J&J all drew \"with\" votes, citing no significant gaps shown. Company confirms an existing annual pay equity review, matching the pattern that defeated this proposal elsewhere. No fact here distinguishes Starbucks from those four prior cases, so the precedent should control."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "Starbucks already maintains a robust and transparent pay equity process, which is reviewed annually and designed to ensure equitable",
+     "argument": "All three seats converge, and the precedent is unusually clean: NBIM backed the board on this identical proposal type at Visa, Mastercard, PepsiCo and J&J, each time citing no demonstrated gap in management/reporting. Starbucks asserts an annual, robust pay-equity process with no contrary evidence in the record. Nothing here distinguishes Starbucks from those four precedents, so consistency favors siding with the board."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-8",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 78,
+     "quote": "We will not support a proposal that does not address a material sustainability risk or salient issue for the company.",
+     "argument": "This fits NBIM's pattern this cycle: narrow, politically-contentious reporting requests (religious charities, detransitioning, compensation gaps) at Starbucks and peers were voted against for lacking a demonstrated material sustainability risk specific to the company. \"Politicized corporate partners\" is undefined and no significant management/reporting gap is shown, so the \"we will not support\" bar applies rather than a mere preference."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "We will not support a shareholder proposal that does not address a material sustainability risk or salient issue for the sector.",
+     "argument": "Closest precedents (Starbucks discrimination-in-giving report, Disney religious-charities report, Deere faith-group report) all drew NBIM \"against\" votes as lacking a material sustainability/salient issue nexus. This proposal's vague \"politicized corporate partners\" framing fits that same pattern of narrow, politically contentious social reports NBIM consistently declines. No prior instance shows NBIM supporting this type of ask."
+    },
+    {
+     "vote": "with",
+     "confidence": 78,
+     "quote": "it references undefined, subjective terms such as \"politicized corporate partner\" that would make it difficult, if not impossible, to implement the proposal",
+     "argument": "All three prior seats converge on the same well-supported conclusion, and I find no countervailing fact. The proposal's undefined \"politicized corporate partners\" framing lacks a demonstrable material sustainability risk nexus, matching NBIM's consistent pattern against similarly vague social/political reporting requests at Starbucks and peers this cycle. No gap in management/disclosure is shown."
+    }
+   ],
+   "question": ""
+  },
+  {
+   "case_id": "SBUX-2026-03-25-9",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support a proposal that does not address a material sustainability risk or salient issue for the company.",
+     "argument": "All three seats converge, and I see no overlooked fact or rule. The decisive guideline is the \"material sustainability risk or salient issue\" test, not merely attendance or any novel facility gap. Starbucks already matches many religious charities per its own disclosure, and NBIM applied this exact test identically at Disney, Walmart, Yum!, and Deere on near-identical proposals. Nothing distinguishes Starbucks."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2026-03-18, The Walt Disney Company: Report on Risks of Excluding Religious Charities from Employee Gift Matching Program. Board said Against, NBIM voted Against.",
+     "argument": "Disney 2026 is the closest precedent\u2014same proposal type, same \"religious charity exclusion from gift matching\" issue, decided months before this meeting, with NBIM backing the board. Combined with Walmart/Yum/Deere pattern, no seat identified a Starbucks-specific fact distinguishing it. I agree with the consensus."
+    },
+    {
+     "vote": "with",
+     "confidence": 86,
+     "quote": "Starbucks partners routinely donate to\u2014and Starbucks proudly matches\u2014gifts to religious charities, schools, universities, dioceses, and places of worship whose charitable activities provide a public benefit.",
+     "argument": "All three seats converge on the same controlling fact: Starbucks already matches many religious charities, excluding only narrow categories (politicized, discriminatory, or exclusive-benefit organizations). This is near-identical to Disney (2026) and Walmart/Yum!/Deere cases where NBIM sided with boards, finding no significant disclosure gap. No fact here distinguishes Starbucks favorably or unfavorably from that pattern."
+    }
+   ],
+   "question": ""
+  }
+ ],
+ "left_out": [
+  {
+   "meeting_id": "2036792",
+   "number": "4",
+   "title": "Adopt Simple Majority Vote",
+   "by_shareholder": true,
+   "rec": "None",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  }
+ ]
+}
