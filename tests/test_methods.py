@@ -1,5 +1,6 @@
 import json
 import subprocess
+import time
 from types import SimpleNamespace
 
 import pytest
@@ -75,6 +76,22 @@ def test_six_asks_the_identical_question_and_one_reuses_the_first(fake_ask):
     assert o.final == ["against"] + ["with"] * 5 and o.decision == "person"
     single = one(o)
     assert single.final == ["against"] and single.method == "one" and len(fake_ask.calls) == 6
+
+
+def test_saving_mode_finishes_the_first_call_before_the_rest(monkeypatch):
+    running, overlapped = set(), []
+
+    def slow(system, user, model, tag):
+        running.add(tag)
+        time.sleep(0.02)
+        overlapped.append((tag, "solo-1" in running and tag != "solo-1"))
+        if tag == "solo-1":
+            running.discard(tag)
+        return Answer("with", 80, GOOD, "a")
+
+    monkeypatch.setattr(methods, "ask", slow)
+    six(PACKET, "m", saving=True)
+    assert overlapped[0][0] == "solo-1" and not any(late for _, late in overlapped)
 
 
 def test_failed_seat_goes_to_a_person(fake_ask):

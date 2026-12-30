@@ -55,9 +55,12 @@ def _seat(packet: Packet, user: str, model: str, tag: str) -> tuple[Answer, bool
         return Answer("with", 50, "", f"This seat gave no usable answer ({e})."), False
 
 
-def _round(packet: Packet, users: dict[str, str], model: str) -> list[tuple[Answer, bool]]:
-    with ThreadPoolExecutor(len(users)) as pool:
-        return list(pool.map(lambda item: _seat(packet, item[1], model, item[0]), users.items()))
+def _round(packet: Packet, users: dict[str, str], model: str, saving: bool = False) -> list[tuple[Answer, bool]]:
+    """Ask everything at once. `saving` finishes one call first, so the rest can reuse its cached packet."""
+    items = list(users.items())
+    lead = [_seat(packet, items[0][1], model, items[0][0])] if saving else []
+    with ThreadPoolExecutor(len(items)) as pool:
+        return lead + list(pool.map(lambda item: _seat(packet, item[1], model, item[0]), items[len(lead) :]))
 
 
 def _views(answers: list[Answer]) -> str:
@@ -80,10 +83,10 @@ def board(packet: Packet, model: str) -> Outcome:
     )  # fmt: skip
 
 
-def six(packet: Packet, model: str) -> Outcome:
+def six(packet: Packet, model: str, saving: bool = False) -> Outcome:
     """The same single AI asked six separate times: the board's budget without the board."""
     user = f"{_prompt('rules')}\n\n{_prompt('solo')}"
-    got = _round(packet, {f"solo-{i}": user for i in range(1, 7)}, model)
+    got = _round(packet, {f"solo-{i}": user for i in range(1, 7)}, model, saving)
     votes = [a.vote for a, _ in got]
     return Outcome(packet.case_id, "six", votes, votes, [ok for _, ok in got], [a for a, _ in got])
 
