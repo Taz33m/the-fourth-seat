@@ -1,0 +1,4314 @@
+{
+ "meetings_in_window": 639,
+ "with_a_usable_proxy": 635,
+ "window": [
+  "2026-04-01",
+  "2026-06-30"
+ ],
+ "votes_sha256": "6245d92f63d8982d7f897cab13b63b02f5fd336afd2e3f86a9356d97b442e0d0",
+ "proxies_sha256": {
+  "AAL-2026-06-10": "ece899ddb61aee8eebdb14f4abefba9614e66dbda6d791a4bf5fbee6543f47b7",
+  "ABBV-2026-05-08": "72208dc4ff9b9e11c3ee87d6fd539f099d268450db84d3a9e427854c3580aa2a",
+  "ABNB-2026-06-05": "6629f7b28284957e712c08d626f337475a0d04284afcfa2259a5f009a7ad07b9",
+  "ADBE-2026-04-15": "b9044617d7299a0071baff78196a54a2cb802b502deab244f095127076237946",
+  "ADC-2026-05-14": "05cac505287687e3fcd730347c3c4b6cc3f8803e49f6d92a9a7eb7ec0fcebb9c",
+  "ADM-2026-05-07": "70a84930da104a0e8c840bcfc9887b89d7542c5f35a707e0796a50e4bb54fda5",
+  "ADSK-2026-06-17": "44496e4606283e4f99491556f7a3ab1256bb28acace161aced3019975331d196",
+  "AFG-2026-05-20": "344e5c1cef48da7bd5da5a27a3191449de3e2979928120a706b519a16a178623",
+  "AFL-2026-05-04": "0264383e94a355d0d8eb387b7bd9851b67dcdd778d187a7051e4af9c3c4a404e",
+  "AGNC-2026-04-16": "6200b27e1026cfb04474460fd1a9eb25dd2d2de6c1123838cbd2825b9c1bc435",
+  "AHR-2026-06-24": "6d272c1dc0ecc4b1cb794886a09ae8e592c8e4cd8faeb78801264cfffae62d72",
+  "AKAM-2026-05-13": "de4380b5706691cb77f320b868757be6411652a5835cda48cc2727e59b9196bf",
+  "ALGN-2026-05-20": "ac2936fb4fa2e992c731fe1762b537767aee25b42609d3d4a382a86e7fccee2f",
+  "ALK-2026-05-12": "98a7edd536f1311dfe22a0f6f86941de5f076536eb5947153bfacd2c13dea168",
+  "ALL-2026-05-22": "8ba52555bbfe715486461b3bff40343ccacb57ac046b921b797397365e55efb1",
+  "ALLY-2026-05-06": "79912a34c5c01d5bc84b92784b67b3fd4d74fb3691d1bd8bcf0ee2e1ebb780d4",
+  "AMD-2026-05-13": "cfd8d7dca7e05f3424f2e43b052c28a71fedf720d8b04e104f405cb60330bc38",
+  "AME-2026-05-07": "a577fe4b9149b79e18d1910582686a044e3f3880b62217ebc86afa552d92bdff",
+  "AMZN-2026-05-20": "d40bc7d1583a05a9d4b92980f7d7ae06e0d1263bcf4485094925b49eb01c2a0b",
+  "AN-2026-04-28": "626f8b4dfa41734899f21a336ba42e9d2a388cc9cfc55a2cdadcbf28247e0a63",
+  "APO-2026-06-08": "928755afcb181052dd1aa6c7be060a3e5832b15157e15505722ad0e41c265904",
+  "ARW-2026-05-12": "1d2ef8f2168dc71fb0b0ed6f36c835bc9993d74aaf57b13d887f8837c5de2929",
+  "AVNT-2026-05-14": "f9749556b77e162cb4ea8cdaf1a0e3bba01ec7ed7eb966053fa95f885d50daeb",
+  "AVTR-2026-05-07": "c03b81a0233d05a7fab2c1f2bb1556e3f0cc5d82133c6f80403d490a6f34716d",
+  "AVY-2026-04-30": "df0c9b204ddf68187d31c2cb0eff61a28363dbb7f14c4c24f1999ff1672c3a5e",
+  "AWK-2026-05-13": "701b66ac27b3d6fff7154450cd76ca8a19739327a4848ad3533993ef9661489b",
+  "AXP-2026-05-05": "f52e4d6d936fbf4324e81e0e3dc73a1ad088eb47f8129f0bb36b9edab8e9efa2",
+  "BAC-2026-05-04": "bc398844c8a41e50b29afa1daf4ba3e08008b7276acacb23d83ffae022e147c6",
+  "BALL-2026-04-29": "a88b233d7be084856f262af53ea373d70f2ea513bf3739e9f80b12e26756913e",
+  "BAX-2026-05-05": "4536886d80b6098af22e248209b032a5e6ca6684da7fabe7cb6d5479af6ed6cc",
+  "BBY-2026-06-12": "30d3e6e07243701e5ad45318001c9f21f9d023b51db62392f1a55ab5e3f1d86f",
+  "BCO-2026-04-28": "2f5533d5abcd9786ddae34a8ec842c235f7239fab1195369cf257c9dd1ac33ff",
+  "BDC-2026-05-21": "e788490c00f318b4716e8cb3dd75dcb4a1c78137b55d0c2a853692bf4a28ad85",
+  "BIO-2026-04-21": "d1df72e14c31272a714edf55d42e25f9aa6914d0ece466aef33dcf183bff78fa",
+  "BJ-2026-06-18": "8b0fa49e8c28c43df6724f793f1104e756c05dad1638d7f9697524592f530233",
+  "BKNG-2026-06-02": "2e7562d0828fc562e238f0faf754aa49a2e70d0ccc84093a67b2a8b417dff6b2",
+  "BMY-2026-05-05": "da622103ec7de91983f77efce3cfb1859545d176989966880891623c21ae5c83",
+  "BRK.B-2026-05-02": "907ba832d2ac56c897064c4acc79f4f98bf903c9f9f973982d513a8b2b8a4130",
+  "BRX-2026-04-22": "8bf6366327c23d59e51c552c9a6ab284bc7d6d14191dc4e1480e29786e5f505d",
+  "BSX-2026-04-30": "999a70ff10956a67eb2d2d5e2ed762eac042b08cc47626a9a41f687f5e942ca0",
+  "BSY-2026-05-21": "23ef82e3176a416e720f74e0ac19f85e74602c666cc74fad8c1cd232786fe2c8",
+  "BURL-2026-05-19": "5256d6a1c2f89e8512173611c8e15bc6c4720db39a59983656c1bfe36921bf12",
+  "CARR-2026-04-15": "f9a207b677003688f1f0046a3e54605ff33adc45df08e171b075aa36213d5b56",
+  "CART-2026-05-22": "133c7475d4405971e5e257ac7198056051c23b3047510ff1122c3450747f0ddf",
+  "CBOE-2026-05-14": "e761479f2cd3931d7ab7f6fab171b8f214a298e195d16374450aefade064ba23",
+  "CBRE-2026-05-21": "cf90a1d664f7f8e744f88589ed6e7d17405b54f3d4a14d4b2a25fafbfe1ef81b",
+  "CDE-2026-05-12": "5fa905e59a788456a6c582a53d99da38d4ccc8a2f8333f502bf926f552ed9465",
+  "CDW-2026-05-21": "a4bb7005af8066c6e300198edeb6bb2687bb0b4d1c8801289bf5b199a53c66d7",
+  "CFG-2026-04-23": "e5a6c8b3b863e40042139bf521a55451cfbd0a26ca880e7768b634da62a26f80",
+  "CFR-2026-04-29": "69f651d16ce3cbab62b8686140855e9b9998edfb53809f0426de81ab6e4b70af",
+  "CG-2026-06-03": "2cab96e17d20b04fb59a4704a916ec1d804a0483ed97c393cb52912daa94647e",
+  "CHD-2026-05-01": "f17701b083d7bd017592ba0fbfd696fdd01eeced5a5f7823d079200baa25ffa4",
+  "CHDN-2026-04-21": "f5991b086fb6cfe9d4faed63535ad44a09f5a7e0842419eee8f97448cf0e280d",
+  "CHTR-2026-04-21": "5135b70f49e5476d884cfda582348111f7647cf007922acabf5eda39026c7eb7",
+  "CHYM-2026-06-02": "8fd9cf0a78653195e1fefc02e461431766fe3b6b87a89610f79cfa35d22e680c",
+  "CI-2026-04-22": "2217f4618742c0e26ef8dce7ec552bf203ad1236d2dc557bee7937b80a4ceae8",
+  "CINF-2026-05-02": "753e7991bd0e1f4e033b15d6546c4c28cd846a2019071373245773f219de21b8",
+  "CL-2026-05-08": "ef6cd0a25d5576a186420df546e1b595de90c9c8d25243b0e6e6cd64a44badb6",
+  "CMCSA-2026-06-10": "bcda063478b68ff27a66816a9dccbdd7f9c4614cbdef19621165f5cd75fdb568",
+  "CMG-2026-06-11": "8143479e0c47f74366e39ad826c1b18465e4e7aa4d359533466f63ab0b0bb42d",
+  "CMI-2026-05-12": "b313a7a31f5f4d093755ea25df3cced89543976c654a01b38f8941f0cd78365a",
+  "CMS-2026-05-08": "2c02da2ebd0b80d2d977136d8798b9e5c6d9764804a2499ae201e214db098b6c",
+  "CNC-2026-05-12": "9eeffa760acf865f490d63469b1c69e560530ae1b847ca92635986868f72f8a3",
+  "CNP-2026-04-16": "f438975a571486cdd22a6eb8698e405d22e894d55b9e120205654ab7b2e15c6d",
+  "COF-2026-05-08": "603b64670c910ba72b3ddceb080d02a35abf3e0379b2a36ef68092bae2a577dd",
+  "COLM-2026-06-10": "929d10e996fb6a4b5ef486a160df32ad6cc6fe867fefd465920dc2316548d6e4",
+  "CORT-2026-05-21": "376baa259f3d1564a16e154c66ffbd968e6e6851870c465e01950ea8909a2778",
+  "CPAY-2026-05-07": "656fd02cb8db94c410f14aaf857fafc86c8e35597dd3a7da42ffa1c39d6f5a67",
+  "CRM-2026-05-28": "c3a14ce6e0ad73fb4db5eb86576598dfd14954508cccacdfad11c989171994e2",
+  "CROX-2026-06-09": "fe3fff41e621875e2ba4a3d14ad49915b63127782f0029c143fb11df343e2401",
+  "CRWD-2026-06-17": "de51a534a1a7254f63e689d36a509e96a415b71c3c530f95563354b42a1e64e0",
+  "CSX-2026-05-12": "5ac9b152f32d659cf63845f79e36d093664d15bf40292533a521deebe33abdc8",
+  "CTSH-2026-06-02": "61dd95362926c665da859a9988dd85a7692b3c79478fa9d1bac84fb73904d63e",
+  "CTVA-2026-04-28": "042c9c6efceccd354054bd3f5920a347795b217c2e1ac6b366d3981190ab1331",
+  "CUBE-2026-05-19": "39ae43d0ed5412b1b88e64f48c8d18f25c28db703381c45e4b2deda4f0f78348",
+  "CUZ-2026-04-28": "c75f5319ac8aef0b4168e991d27d9174e4a6956bd92e46ecd523bc39859115be",
+  "CVNA-2026-05-05": "243d5a9899e237eb1bd2fd8d2f8479b00fcf3fe168267197e5c84a8ed8e5c6cb",
+  "CVS-2026-05-14": "befc761794ce32a54eb199b03688e3b1b9dd2e627457e3bb257e93eb1766c7b8",
+  "CVX-2026-05-27": "a2216f95e8b41bc1e97ef98d9e137233337b7e2c952146e1531a8a9101c64bf0",
+  "CYTK-2026-05-27": "7ddd21896dc968ab5b8380a8d8f36b3ccbbae9f5eda003e82819b38e12092c22",
+  "D-2026-05-05": "125cb2a14a3c8913b303f91e5582a586302caf34a4ada5ec310d97f0f71e124d",
+  "DAL-2026-06-18": "ac61974149482ff21ab8f8c9575a79d865e9a4fffb6fa8fab32488e61b0d2582",
+  "DAR-2026-05-07": "6eca5bcd8f15e99e4bff7929adb0a18f6404f7c78e855156183b26a5672a582e",
+  "DBX-2026-05-21": "dc26e6bd21f19220fd2dbd3cce8bdb03c55c015eda30ea497d1d48e62b24b6c7",
+  "DD-2026-05-21": "7edb63f93dbfc7287c513268cca0c1cccc52e795f00dbf892e36999399805a89",
+  "DELL-2026-06-25": "518ee3cfcc799f395f0ea5df7cd9e975a3c8ce80e425b86443c2b74c59a91ffe",
+  "DG-2026-05-28": "4c02077da303168413b7a9b143d099b73ba7a89a646a1bbddb4318226ce8007b",
+  "DGX-2026-05-20": "477a12a669b2c24d933483280372f3c8ac847e98ef197c80b3a1f33ba68505e5",
+  "DHR-2026-05-05": "f0243b1112b338c58b9f5dcc78380703104600341136b8cb733d31a360f81904",
+  "DINO-2026-05-13": "4c2e50fad200ff14a16b7f498605b5b3f0b98f813e895dd13d230ebf1de9339f",
+  "DKS-2026-06-10": "6072328bd36f1215eea0aacb6d87605b520c5dde0424070377d3bdcb92f2b07d",
+  "DLTR-2026-06-16": "6cde9027efe0d4ca5528661f6415f3c83c920d78bc476335a0afab79f94308a5",
+  "DOC-2026-04-30": "4b549a88a1945fd1b14ce0ee51abe308d27ef2e61bac48941415d5605881e328",
+  "DOCU-2026-06-01": "3632774be57672ef877f44b16d71f8565ca81b1bdea4fb0a56da71bb079e8866",
+  "DOW-2026-04-09": "59cf6be7757836249c2810a6d7396ccbbdcca5f943198407e1e3c2f1f4e4bd39",
+  "DPZ-2026-04-21": "4d31bee8afe393273537cb0159931b5291e458dd947d69904414848b0f745a04",
+  "DTM-2026-05-05": "1a1397306e384e81881bfc6c534a48a1867b4f33cb1b183e4b18b4394d4c320e",
+  "DXCM-2026-05-27": "1c8d9fcd800f7c467250e0c0539ed7af11de90ca0737cbd2c61f221976d90a2d",
+  "DY-2026-05-28": "106200dc2be86759dfeba3e5bca3f4f3d6b60e45e6c5f283fa6eaa09c7ba1ff0",
+  "EBAY-2026-06-17": "cb939937a7ef1613c6e9b13bd3db9ebef99fe2a55d98a6ffc2cac03af8b66d80",
+  "ECL-2026-05-07": "44f4edb6dd800a719f47b328cd7db252294edae43cef62236d8bee855a9599e5",
+  "ED-2026-05-18": "645a8746f2f124860e4f06ffca1f03331b368d0415f6d0bb9078e29b25340f07",
+  "EFX-2026-05-07": "2cb090bfb8469891e9abea2bc8d439b51d77f3cbeb0e66bb6b249c2b43f30137",
+  "EIX-2026-04-23": "1081aecb7560a91ed5e661720bc79e51b77bda81b6766f6f7d89451f578c1092",
+  "ELV-2026-05-13": "ef2d6bb6b5b467e5e1e27dfafed38cabead48744986dbff37f1f6761beec991c",
+  "EPR-2026-05-05": "c95b26b38b65949d63211ce785adc43ed4f5a823c66e8acd818e1aa73f9f856b",
+  "EQIX-2026-05-13": "0ee2c28d099a801233a76be7142dd54571f6d1abf5bd8b8fac82bf094ed10631",
+  "ES-2026-05-06": "329e9191630a8ad0dde63751ee24c7362105bbee0797f2ef3e544a2790c2f173",
+  "EXEL-2026-05-26": "00fd953e83592b54baa4ed2c6257b4c33725ae276b798229aef7cf0fb240aa97",
+  "EXLS-2026-06-16": "efc3045df28187767d303a3d1877a9419f628a1a2eff9183d2ad81e17046976b",
+  "EXR-2026-05-14": "ba6f9e1ef275586138d8dbbd0a86e0ba51ba93e7768126d423050bdb6ec05bc1",
+  "F-2026-05-14": "73432c23600bf8412f9b21fd4c15712e2faa44fd0e7e6f51c0ce32c1e653b951",
+  "FERG-2026-04-30": "c38b35d9a4608f23b169b6c4987d28bd1cc956babcbe1ee11a76e85f696547d2",
+  "FFIN-2026-04-28": "b57bdc3b636e9784f1e72dfd2bb91a581952f569707e9b30b77e55f89563dd35",
+  "FIS-2026-06-10": "72dd22bb8187b66fdf6cb4b007182849c79987ac2483ce208a0acd6a7e3b6bfa",
+  "FISV-2026-05-21": "6bf438fc9ea43cc8a66b8d30b7d1c867696f87fc59d9a679fe568121f482d92f",
+  "FIX-2026-05-18": "50b81e36ae0b509565140298ee5d89187919ea911cc522ffa2ea51c87e32fec3",
+  "FLG-2026-06-09": "2e12298595e3c6df4016878b1adee85a40fec2e5fd19f903def6883c798f6511",
+  "FLS-2026-05-14": "0f7d85b6554947b9a0fe9d0712ab16e08cb4ce7607867996b60876e7c4281bef",
+  "FRT-2026-05-06": "ff3010b7d21d66cae8ea2b260c1f3a999e1125c5a7909b61e468442793475fc1",
+  "FSLR-2026-05-13": "362d35a89c02762d4f0205530414934157d99285834f27c984415b757bcb6d02",
+  "GATX-2026-04-24": "33b14e4bd05240e175360808c8f38c2b27432c7c963fd559620e26db0524a3f1",
+  "GE-2026-05-05": "43a7bf77da374418f9ec63b5db613ce720822df63aa6b01851a2c40500c84ace",
+  "GILD-2026-04-30": "77a7614ab0157f6523cb4d1c7d208b023bbc88ca1a9f13be72f3584e33de0bdb",
+  "GKOS-2026-05-28": "24e1721cfd2c56b795ba397aef61514e21e9eb99ef014922c3b42c86e2b3267b",
+  "GL-2026-04-30": "07a6372f30e7fd21ef17d919c7de53f65c213b0dedb2e0b3d4b69c7fd8a12dce",
+  "GLW-2026-04-30": "37a7f610a8f202a6a08b5baf9ff66e32b2f3baeae4f02d74386d3135e028a2e5",
+  "GM-2026-06-02": "4971ef0add102cbe3637242a26b0bf0a3ad7e632b7d10f1daadf81eddcda8e19",
+  "GMED-2026-06-03": "bb068de3edb9c630761ba7a0498883fae701618ee1e2c493400bf01dfbc5af82",
+  "GOOGL-2026-06-05": "7bd9c160e345f63662f3c49251f4a422ad448d9de1cc0fabe9fbddf18abbd6c8",
+  "GPN-2026-04-30": "60c039991b8471e37f98bb46c9daaa3d37c86c27fabb13eecce4f0ef904e73ae",
+  "GXO-2026-05-20": "dd291232d285c015b5246c22b7f0a55fde2360843eef61dadb0396df85abe5c3",
+  "HBAN-2026-04-22": "e081224bae03d7c2383400b6f49f1080eb8fabda65ff48e2e8da618927dd305f",
+  "HCA-2026-04-23": "b784dc04cd0d31144bbfb97c8c371fd411f1704ef0021bdd659176819dcda836",
+  "HD-2026-05-21": "3756c5b1fa623d4e42832d6326c6fa604e0ff426b314b7f24c10591c5b8efad6",
+  "HGV-2026-05-06": "bf00d6d1612976482c371f8996e3363f3d71b2aeacb2917f9267e1da5e2c3356",
+  "HIG-2026-05-20": "2961f3bb3fe1e9e3f84756ad570d5426bd0badf126b565d78823842d237a25a4",
+  "HPE-2026-04-01": "e7b4401bdc9b452d8be2738c580bdd62af9db8672cc96e4a211dc11c7886db45",
+  "HPQ-2026-04-16": "230db1bfcc81211843a71d44acdb3d2073cecc1c1fb0f00b7f1d8a4ff9b99fba",
+  "HSIC-2026-05-21": "aae64658aef961c2c172dd0793a0a95cbdaad81790befe089aeabb1bee56475e",
+  "HSY-2026-05-05": "6ca9386bea02b05e4f3197bb556cdac3ccfdecee8ce0adf42e4d02e870741e92",
+  "HUBS-2026-06-15": "7b97545cc6c622b26e83c2bbed2f288f4a7ef040651a1906c4c3d07ba71d84bf",
+  "HUM-2026-04-16": "b3e3a4e027a6b5d980a7c1199871b77adbdf7b2f6d552483739191150f381f10",
+  "HWM-2026-05-19": "89d405dbd0d73e6ca0566fcf0ae5289ced8f3a31042b8af2ed5658f5b5cbb95f",
+  "IBKR-2026-04-23": "3087b64eabefeca76202b44e168e190d515b33f838dc2411efb568ab1da231f0",
+  "IBM-2026-04-28": "5391151def234c29eb7d433b932183b6551635dd7cda0991a9b143420e0922e5",
+  "IBOC-2026-05-18": "bc6d29bdc12eb5b2e640b65ebafd45aa4b7f27f416a36dbabd8b78826c581352",
+  "ICE-2026-05-15": "b71dd60fbc24a0fe8348cc457bae7e3bb9a80362cd6fe02ff30633e14b91172e",
+  "IDCC-2026-06-10": "4e0ffb870441074980f9f98060006eedd59230f87806bd38e5431876cc6ba45a",
+  "INTC-2026-05-13": "2969bd69c934efc28057edc2f80436a92a9390e08a7965e210bd374a1eb69dc3",
+  "IPGP-2026-05-12": "7000e306699672574e478c470876210c42426597fca3c5888f6e434014f64a46",
+  "IQV-2026-04-23": "7fdcdb9ad009ab3b20bd8332ae22ec45b34b2649c71d3461d6da26cb36f85509",
+  "ITW-2026-05-08": "8d2a2dc362f40606bf7c6442e392a0dc54390df1581bbba6a9b143b837cfc01d",
+  "JNJ-2026-04-23": "182231b94db804c1fe220d9a46eb366b3f1c9585c3e525907bbf06b6e9def303",
+  "JPM-2026-05-19": "110db6ee20717e97ee535441c49d209f9f699c673da4833588e2042a222c71ec",
+  "KEY-2026-05-14": "a4e206665803ae0d4fd5e30ad2a8316add63508debc911f5e49c27874e498ec2",
+  "KNF-2026-05-20": "de1ab43dbf7b9ee3aef329a0aa05a02aadc9384dea069ed73d8d12159d0cdd5d",
+  "KNX-2026-05-12": "f61fa4dc00b31e4d38c357cab51f045c7233d62f670fe391c7378ac73d9a1019",
+  "KO-2026-04-29": "169fc5b1ad206cd06226035861556b1ee30f95d7628d66a9a05e316b270a18c6",
+  "KR-2026-06-25": "0f7eed78074a0b791a1ffbba212604d33070b1851f1496d2a15642d17dac50e8",
+  "LAD-2026-04-30": "28f0ae8c487e9c27d60d3c1ba3fd2784dc1252a4ff1494bea9de3e8b37a5f3da",
+  "LAMR-2026-05-14": "0d6fcd6d23872db04daf94d7e71e6eebea18f35ee987435f45a5217368262246",
+  "LDOS-2026-05-01": "84e3bd9ed4f8195de27a5fb110ddcdfc654394c7052234846129438866ba103a",
+  "LEA-2026-05-14": "8bd397ac15465d7e78849891a3a665c34e55d468d21a0360a6171d7946d99800",
+  "LECO-2026-04-17": "6d72f9aac3614897d3fda33c293c3c36421d5c7a02778ebc982cdd59663b5e4e",
+  "LEN-2026-04-08": "6d9fc8b9f83c8a084f1f6bfd604d98c4d217944d63661cc6b0259961c896dde8",
+  "LLY-2026-05-04": "641abed8e4a9c458529255233efde375f821409c9fb67d78252f20fb4988ead5",
+  "LOPE-2026-06-10": "966fc45f9730aeb0aff0fb65bf25689ec990cce562cfad43677dd75c5681a7bb",
+  "LOW-2026-05-29": "b5dfcccba316b7a8918be4786a2890ff32a0746e79d70321f54ee856a0db138a",
+  "LTH-2026-04-22": "c80b1690da2c2f2477718a0d0152b43b26cb81aa59949afd835f562bf346fd38",
+  "M-2026-05-15": "4a2506e6cf8f3887c8538c0befc3560e6f34944c46e3035015186e4100b8652e",
+  "MA-2026-06-16": "ffe7cecc1e0ab7eb115a63bc7630a71187a4bf0dc5ca573d6da7c9bd4beea75d",
+  "MAR-2026-05-08": "e15a682c6aff866d144ececbb3215380ed339df3baa67fc2458483d5c09655b0",
+  "MAS-2026-05-08": "896dba688a2ffe550de69e5f1add570e4bdd14b0f813df60fb81a7b5423e1836",
+  "MCD-2026-05-20": "25e60eb485a45b6ce6f5c60200652a69e2602929c9736aa32ad79e34af58460e",
+  "MCO-2026-04-14": "8a3ff5ae29c862046d20a4ed46d02f34648f9ac08e76ac94ec7e4e9e5cf26d9a",
+  "MDLZ-2026-05-20": "33e60dbd1f6fbb1d9fb4c2176af1498bc82140d1eecb072941ec014b4737c2f5",
+  "META-2026-05-27": "9ea238dee8372751760d7fd3353295a7c784beed7e7097109f5e22beeff8cfba",
+  "MIDD-2026-05-19": "0e21917e76e2b8ff5c870a8461608f99e9b398662e1b06115ad3519f1af463ad",
+  "MKSI-2026-05-11": "ed9cf7ca33f74d5c3a723e5439a8ae7e2984ba3f1e7abb327daea46ab2c31c4e",
+  "MLI-2026-05-07": "1c2ea9df17efbb3c3ed27c2dea64e4546a248ebea73d2088281dace3c9a4b50e",
+  "MLM-2026-05-14": "072597b9df65930b8a6b299e49b0500421b209a06ad055edfbde3f63592e3072",
+  "MOH-2026-05-06": "a40cc6a9db8ae74dd3c7de94883d33de4b1d69dfbb81cab1907f397be6e9051b",
+  "MRK-2026-05-26": "b5db5185e2a7e8ed85663ab6fa4b7b11133849fb5e954f7eca6c45be8bec43d5",
+  "MRVL-2026-06-25": "801af3760a7e07db6154c179f7c9450f56fb8c245083bc74fa0a810aac0db3aa",
+  "MS-2026-05-14": "a5cffdcfadd0f8c530033a1b9cebdc1f36d025460b21ec5cfd1c9e54e3a4204d",
+  "MTD-2026-05-07": "e1621bbbf6a01c9ba0742c27a19b83c60410855c81527aa0c736a91ea99cc638",
+  "MUSA-2026-05-07": "19b6dd22f09e128eb1b6e32ab664d3b882fe595dbcbdf411725c1a113b49138a",
+  "NBIX-2026-05-27": "7576ca11c6a16f7ef98a536fb2fbe2d2615a9d227df0ff1ff63d459883252b3d",
+  "NEE-2026-05-21": "10e4a30ce3e9329a90df1cc709c71a92985393717c8da941a2c72528f904cae3",
+  "NFLX-2026-06-04": "4b790505adc0b9feb05a7d38771ce0ae67684777226973a00b1d9c8342b49ed9",
+  "NLY-2026-06-10": "46ad882dde3eaaae2c7b4f2483a28efbbea6c579bbe533bd0601920facd5cc7b",
+  "NOV-2026-05-20": "bdde6f3db0de663243150592a2978a7f8df9af9c602bb5ba0c011cc002723561",
+  "NOW-2026-05-21": "f7f8e284d7646c865fbe9f1854a11b153b1e8153bb3937f6fa14081d7fc69b7a",
+  "NSC-2026-05-07": "b82fb5a92e1add9bfcc0e95afdb4954d16ba32de617baa2579a38aea252fcd90",
+  "NUE-2026-05-14": "c0bccbd49274084e018bed8f03c6b6707e4f323e345b831dbd2976de5e0d9816",
+  "NVDA-2026-06-24": "c314fdb4068c760fec291e2f5d1736b973d75def288d302a8314da67b08e2614",
+  "NVR-2026-05-07": "39939f2854cd1b8401395dc5e60fdd3822936ea546a5b52212080635d374fa5d",
+  "NVST-2026-05-19": "e05e41dfaa6b9732bed5e04192384b026dea1ff47962dfe25b860e8ce403607b",
+  "OKTA-2026-06-18": "7fe2ddc039539fa0171a61ba58d72c6b3ba56636fc82c321e9bb12bd92a5c4ea",
+  "OMC-2026-05-05": "358de115759eb24b28a203dbf36cb49bc432ab75e5d459af314ad6f5c82270bb",
+  "ONB-2026-05-13": "37f0d3ccc828627b1b2f7a29151edd5107712ca46ac377babbe485490df4122b",
+  "ORLY-2026-05-14": "d2c5b284c8ea5142d8cb20b96b951a1a9820ff979c0b37c0e4ca9ae6161a0b71",
+  "OSK-2026-05-05": "d7eb015359beb5c87ce3a3a347794ef783268547540492d730c7eaa4c56105d7",
+  "OTIS-2026-05-27": "0af5c98f09efd2f2fe93f265df9f5b05884ccb87205fd385a51b8e5f57f17c2f",
+  "PEP-2026-05-06": "037dd1ce83eb75bc1679588b45283c2b62ebdc57a28caca7fd58eae944d67bd4",
+  "PFE-2026-04-23": "e96c2a6feb9d694ea0a6802ea9bd8d997d8e1ad3dc9563715bc9129cdf8ebc27",
+  "PFG-2026-05-19": "ff6a32b58aa8afcae08621b8a9631115b3cd296f69fecb4fd200c4d337bfabf7",
+  "PKG-2026-05-12": "c33a5695bbb19c1b0caeeca5a380dbd53601eda0c0d404581127e960e9dd46fb",
+  "PLTR-2026-06-03": "00b85f468777695c9f37bd560003b7e3a62365269d7cbf94cf47f52753a8a2a7",
+  "PNC-2026-04-22": "7c13492124fdf7b1758c50301ad2c40ac1b52ac73c739aca078404604ae3c8fe",
+  "PNFP-2026-05-21": "6c918865df0dba0a357cadd1ce1eed2d78244832d597a24f28e8ee115db51122",
+  "PNW-2026-05-14": "79103b1c4f8ab3f616336598937ca2de2a1f9ec34b7c57243c431c71f05a4f00",
+  "PODD-2026-05-20": "9f217ff67da9175b54376fc3ac4d36f7cf506e2ab21286325bb784131ed4b47e",
+  "PPC-2026-04-29": "146fb7276a64be4d07b586d442f21cb235966e963e3063349ada389bc22cedd2",
+  "PPG-2026-04-16": "da8c5fea9f8020201f102df24ea401c4b517e075e82a5943157838194398ac18",
+  "PPL-2026-05-13": "9f80c0e3a94a2734cb84e2330d2cc3d3bcec06fa10e7440f6de8dbfd32fb50b9",
+  "PRU-2026-05-12": "97c801958e456d5a073f1a83148c861eeae18150438a2e130ec91a9fa0b066bc",
+  "PSA-2026-05-06": "aa65d31e2caabc5acf12064d92c585a4e7c0af1a17aeede54ee7efe5a075c877",
+  "PSX-2026-05-13": "edafa8813304ad2d9648a4ba5b203d8c190e1a1d3c04dc65392baa28b1937e07",
+  "PWR-2026-05-21": "279b811d4c1f4611b038f4e388cbd9af8b2d8a03e6032146c1b5a8d070d290dd",
+  "PYPL-2026-05-19": "c963baba4db3ecbd1a30002a46c03a8da8ff812c45f266eec360fbe4f401db83",
+  "RDDT-2026-06-08": "99db22747373eec2440526556e84af1d71d072d2c0c8c2f1bb9e96e426e37531",
+  "RF-2026-05-06": "83fcbc2b80b9d06d05dcfcc54599287e3f7d474d859e4e0a3eb9c92e4e0236c4",
+  "RGA-2026-05-20": "9982ba36cc6970274bea4525402929032218002b57243362c0f5e0c4c630f814",
+  "RGEN-2026-05-14": "c52c81cfdeb7eed98bbd30c47cbb51f67d2e08371fb2ce920b8a00a846eadfc7",
+  "RH-2026-06-18": "c3632919417b82ac5d9b5a21abfad4998ba7c55d74495b2c36d6351d97f3809f",
+  "RKT-2026-06-10": "e2b930c230b87429987476e18ef183a8101c70f7af0f0c2729956f7434bf7961",
+  "RMBS-2026-04-23": "7e1004efe78d90d2c84af9d769761ebf185dbf605d2c34caac80277a739bfc52",
+  "ROL-2026-04-28": "d8dc83bf2d3b64cb6eea4f43bf0e43f98c78db873c074437e937623703246254",
+  "ROP-2026-05-19": "df99bb7ad066b8595aa3bc88405c4ea8b9711b3771fd38a429dd870267fc8a37",
+  "ROST-2026-05-20": "19d8c04479fca25b2fc02e211fe40b40d5c84d14d3cbe09266624fe296a470e6",
+  "RS-2026-05-20": "bd58c9550885939f105ad4bd8ba1eeda9d876c429106b0219171a91730615dbb",
+  "RSG-2026-05-07": "385a93c18207af303ad1a13465caa9d3e6ed74cf471a002b3b99b71bab266eb7",
+  "RVTY-2026-04-28": "2938fe9da567fd28319fe210dab739a9a78ecce5d79475514bc0776f43f5744e",
+  "SAIA-2026-04-29": "c5d352a9fbc6b567c9cd635fa99cc7bfc5379f06799c579064b4ee2ec6f9f9a1",
+  "SARO-2026-06-25": "009e4aaf57021ba5e971ea4692cfbf5a8e86c235dd64bbe80d5c82a6a5cbe1ee",
+  "SCI-2026-05-06": "e60c0045ffe5d761406f73b51c88e5f514e894b83e8bbcbfb5bd82574d874ff8",
+  "SF-2026-06-09": "a00ff42c755b3afc56db68c795781323083d5cb556da98717e7692b4ae7faf6a",
+  "SGI-2026-05-13": "cf8af06407e7f3e3e906294855bbc899083b21716e20c39454c82b35d4c0f59f",
+  "SHW-2026-04-22": "f1025df3f0397b8d76cd3aee82e946075600b4633c8aa48bf5cf99b66c1cd985",
+  "SIGI-2026-04-29": "1af66aaa56214db81af660fa76713e611f17b9a81e783f3d537860409f606b09",
+  "SIRI-2026-05-28": "9cf62702cc0b943e1cdc16d73065a98fd804c2c781ca14c9d48564b28d0de42a",
+  "SLAB-2026-04-23": "3e002881ad668148718a212f15d943fc73fdcf8c1e9406e99571489026953fb4",
+  "SMCI-2026-04-15": "07865e6bfcdfd4fb039572e0f8fb324b52e47222000aeab6be31dff1777a188d",
+  "SNPS-2026-04-16": "b242f95d1a190a9a1ac0e1f166ea941214c177e5bc199e2d60d9ba0f25ebcfae",
+  "SO-2026-05-13": "84b4be9c95fa8c27638269cca2de7231fb71ff33933b8107e980e4a1f39d215a",
+  "SOLS-2026-05-22": "0dcdec5342a9087d400c5458f604c5df3bacd8d8c5f5d9410ac440f936836b2d",
+  "SON-2026-04-15": "c91d9ce608daa025102c3095f9bab842696810e3f6864fe8b3521f79aef09852",
+  "SPG-2026-05-13": "b6ba87b1c992f5172986cd71319e683155cd81f5b78aba5efca86671074381f5",
+  "SPGI-2026-05-20": "c0595af06c5453e9c2eb6aa0ed05b53b43dea44b48f8456adfa3c134ea14457e",
+  "SPXC-2026-05-12": "5e3211e4d8bd06072f1481fcc0612d8e257d3cfc3b79274bdd6b8c2320cea9ff",
+  "SRE-2026-05-12": "9dc862d67683e992b0eeaeb034351ecf3c20ca697ccbd8a119cc4e3d76d43782",
+  "STLD-2026-05-06": "b06cb927762bd43c6cc29af4d3faaddd3b40bab95134807776484d12c0456679",
+  "STT-2026-05-20": "5f027f6a8b8fef0b33f8b680c326228f7988c15638941f420002d5b2cb67c9a6",
+  "T-2026-05-14": "4d276770b8430169cd74059d03b577b38083bb178c36902ecbde914d93e4e0d8",
+  "TEX-2026-06-25": "371f347691b37dffdfa7b764daae172e752b915c10c4a5412dad8c518fd90b85",
+  "TFC-2026-04-28": "b99144e2282ee1ad251e8799978af5797ae50412bfd0aca029eaaad0e784680f",
+  "TGT-2026-06-10": "d8e933fa611053422af9a93f7b0c8659003bb23fac88f924b0ffb2ed3cdaad71",
+  "THC-2026-05-27": "79667a638141285d03ec8576adebe7905539814db32a20255fb8b974bc63f902",
+  "TKO-2026-06-10": "312de28ab61877b7cf8d5a7b933a3129a9c6fd95341121daba4864f7bfcdd268",
+  "TKR-2026-05-08": "6071edf4ee25facbdfe5d0d418337c4f1e37cf1cbe1da8f1a98dca4889e702cb",
+  "TMO-2026-05-20": "4f7dbce5e626c8c15d46fd40db8bfd826d9565e46d79adff3f9041a761b8099b",
+  "TOST-2026-06-12": "c4c34073a46abc35b56cc662b42980025ba6e6597bc98446184771e0856add32",
+  "TRMB-2026-05-26": "4c1e7511ae260e43b006e87086cabc482b0351d891bed882b9b0fba62a87e5db",
+  "TROW-2026-05-07": "46ddd7c950c92e0f4a28b9cb889ffda3ec2318e5866128e0752645293c0f3b15",
+  "TRU-2026-05-12": "c2fbe15a5f31ccec50447d628791de3df91b6ff4c1d13a97dd9737fea51d95b6",
+  "TRV-2026-05-20": "56624642f25cefc55e011d53cf1c3d53ba812cec0d8d992a99e6530321017675",
+  "TWLO-2026-06-16": "271dd7c4fe13d2c8985a2ac594694ce0c1ebc0b90ddeabf9846e9af2676ce1d2",
+  "TXN-2026-04-16": "ab7343a51bde5cc9c102b4dc4301d68c90af1c6255509a30fdba37f546a656ba",
+  "TYL-2026-05-05": "6ce8614354b34e221ae76f4881349878856d7949c5921843072918443271538a",
+  "UBSI-2026-05-13": "18839db9262b11637f74443731f5ae076cd91f42d841932fff3daadcebfa1586",
+  "ULS-2026-05-20": "dd23d3a04f6f4c7e7a934ef0b15d97c77e13fd14d1e394e3c89af174c3586dbd",
+  "ULTA-2026-06-09": "299449cf977603fb2e83d86ce71367a9986de48ce5db54784ea0579e74276f82",
+  "UPS-2026-05-07": "8a2d29628072844d49e5ec323a4d44e457e525cbaee4223d0619fe87f100eb39",
+  "USFD-2026-05-14": "a3b4141bc679a0e4b5be46d9bd424429d1c8781c0ebbeb85ce24bccea9117d15",
+  "UTHR-2026-06-26": "a2159de0242a404564ecd3234d4171653cfdfc05118f8496ba223de4636359e0",
+  "VLTO-2026-05-13": "97fd5df304eec10639a8c4b94c39f668f65602fdaab6c078f7a23b789b31a395",
+  "VLY-2026-05-18": "c2b00b9f5386cbb195c7f1f39574406d2256a9a4df606978d97b1b2c49a71b71",
+  "VOYA-2026-05-21": "795debf9a7ad2f97fb920cd5f631592967bd092b3afed6534f87099253639bf1",
+  "VRSN-2026-05-21": "a721f5cdead930aa17cf7ce67b313c7bdd48f94a7ffec6a86a3625378245de8e",
+  "VST-2026-04-29": "380effe1f83711db626b83ab0aa50e51294885da2c04baa8a72146c6c4a4e558",
+  "VZ-2026-05-21": "4ff832d9cfcec20a56a40e94ce079d910b6944adfd2d04f0ce5822d0b8f7af57",
+  "WAB-2026-05-12": "1cd123674242d93d0817259ccde3622ee1f4ff0350faea953db9a184c0be6da8",
+  "WAT-2026-05-21": "872350c3d0f38b524ef6dfaaa3bdc381ff6362e522b60043eaefca87145dc5d0",
+  "WDAY-2026-06-16": "f835eed657d0d00ec98167efc54949b82acd08a62401a915d42d9651c287b465",
+  "WFC-2026-04-28": "7b1468677c510749ffd048842bb04c8a35070df847db8b9ad33c0fa7e709928b",
+  "WH-2026-05-14": "db8250cfaec19411b962420b6f2ed98ef9e72f074775a2c2c5fc5993cbff3d45",
+  "WMT-2026-06-04": "5f67be27c51b9890a755df98c90193adbc412126e47dd087539a51c4251ee3b0",
+  "WST-2026-05-04": "ecc7f823ff8488f87c4c21c8615ed6de1d7760e82d1b49971f72da19b0e3467a",
+  "WTFC-2026-05-28": "f1e5082ec9b19b73f952a869c6a6246eb8d59a718a658c4b31a8b24e8a10f2eb",
+  "WTRG-2026-04-29": "df9b1954af690572c45452995502368438b02e19ddab3eafe2ab76d1cb9ab0d6",
+  "WTS-2026-05-19": "2698cdf80274ced08cbe7c1c7c7d126cc9baf1483ac9cfa02ade50d6b78012c0",
+  "WY-2026-05-15": "20f1b5032c007a2ff362ad7bf3288a4d67d8a89b667716d2ba1b4d5268b20215",
+  "WYNN-2026-05-06": "1dc14c230b25330994e81f46070200ee5086762ca8f33785ab762b3dfc07f012",
+  "XPO-2026-05-19": "668067424383764073ada58bc2e521816cb389f70c85971cc4e1b2577ee7b792",
+  "XYL-2026-05-14": "6d9fcc73fc54f2fff280a362cedbd8c96affd43da5db369c68778770bd39f6f0",
+  "XYZ-2026-06-16": "a9c7ed5d74e36d0e84d4d1b1abeb842965916ef7ecc81551d74677b22bb37ded",
+  "YUM-2026-05-14": "72cb4ffbc0d6ad10c041cd83aba909f2e91c4d904b0049c42f6579c5b666e6cf",
+  "ZION-2026-05-01": "950e85ecf5e9fd1fd796b37760cae9a2b07043c4f9ca76b0a0588444e69d589c",
+  "ZTS-2026-05-20": "e19acc1f6fdd07056f7826c4eadf354eab39641c47f3d1243ac9d0b2828b4156"
+ },
+ "cases": [
+  {
+   "case_id": "CG-2026-06-03-3",
+   "meeting_id": "2074184",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "PPG-2026-04-16-5",
+   "meeting_id": "2049173",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "BKNG-2026-06-02-5",
+   "meeting_id": "2072445",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ADBE-2026-04-15-1j",
+   "meeting_id": "2046780",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "INTC-2026-05-13-8",
+   "meeting_id": "2057140",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "NEE-2026-05-21-4",
+   "meeting_id": "2062907",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CRWD-2026-06-17-4",
+   "meeting_id": "2082048",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "MS-2026-05-14-4",
+   "meeting_id": "2063886",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CROX-2026-06-09-4",
+   "meeting_id": "2074233",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "LEN-2026-04-08-4",
+   "meeting_id": "2045832",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CRM-2026-05-28-5",
+   "meeting_id": "2070108",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "HD-2026-05-21-9",
+   "meeting_id": "2065057",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "HPQ-2026-04-16-4",
+   "meeting_id": "2045311",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BKNG-2026-06-02-2",
+   "meeting_id": "2072445",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "KO-2026-04-29-8",
+   "meeting_id": "2054584",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "IBKR-2026-04-23-1c",
+   "meeting_id": "2052302",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "BAC-2026-05-04-4",
+   "meeting_id": "2057043",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "GOOGL-2026-06-05-11",
+   "meeting_id": "2075272",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "VZ-2026-05-21-2",
+   "meeting_id": "2064702",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "NVR-2026-05-07-5",
+   "meeting_id": "2055144",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "SRE-2026-05-12-4",
+   "meeting_id": "2059709",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "EXEL-2026-05-26-4",
+   "meeting_id": "2069478",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "COLM-2026-06-10-4",
+   "meeting_id": "2075250",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "KNX-2026-05-12-4",
+   "meeting_id": "2063702",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "LEN-2026-04-08-2",
+   "meeting_id": "2045832",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ECL-2026-05-07-1d",
+   "meeting_id": "2056640",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "MRVL-2026-06-25-4",
+   "meeting_id": "2084739",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "PLTR-2026-06-03-6",
+   "meeting_id": "2074574",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "META-2026-05-27-5",
+   "meeting_id": "2070103",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CORT-2026-05-21-4",
+   "meeting_id": "2070910",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "PYPL-2026-05-19-2",
+   "meeting_id": "2065243",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "MCD-2026-05-20-5",
+   "meeting_id": "2065244",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "IBOC-2026-05-18-1.6",
+   "meeting_id": "2071560",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CL-2026-05-08-5",
+   "meeting_id": "2058282",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CVNA-2026-05-05-6",
+   "meeting_id": "2056753",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "AVY-2026-04-30-4",
+   "meeting_id": "2052755",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "IQV-2026-04-23-2",
+   "meeting_id": "2046808",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "RKT-2026-06-10-1.2",
+   "meeting_id": "2079747",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "GOOGL-2026-06-05-3",
+   "meeting_id": "2075272",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "TKO-2026-06-10-1.5",
+   "meeting_id": "2074211",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CART-2026-05-22-3",
+   "meeting_id": "2066533",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "HD-2026-05-21-10",
+   "meeting_id": "2065057",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "NOW-2026-05-21-1f",
+   "meeting_id": "2064762",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "META-2026-05-27-7",
+   "meeting_id": "2070103",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "BRK.B-2026-05-02-4",
+   "meeting_id": "2053772",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CPAY-2026-05-07-4",
+   "meeting_id": "2067685",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "HCA-2026-04-23-5",
+   "meeting_id": "2053767",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "BJ-2026-06-18-6",
+   "meeting_id": "2082418",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "WYNN-2026-05-06-1a",
+   "meeting_id": "2058561",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "SO-2026-05-13-8",
+   "meeting_id": "2064276",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "NOW-2026-05-21-6",
+   "meeting_id": "2064762",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "VZ-2026-05-21-6",
+   "meeting_id": "2064702",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "SLAB-2026-04-23-4",
+   "meeting_id": "2052256",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "F-2026-05-14-4",
+   "meeting_id": "2059668",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "DTM-2026-05-05-4",
+   "meeting_id": "2058839",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "AKAM-2026-05-13-8",
+   "meeting_id": "2061961",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CHTR-2026-04-21-2",
+   "meeting_id": "2052993",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "IBKR-2026-04-23-4",
+   "meeting_id": "2052302",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "HUBS-2026-06-15-5",
+   "meeting_id": "2076372",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "TYL-2026-05-05-1.6",
+   "meeting_id": "2057065",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "META-2026-05-27-1.5",
+   "meeting_id": "2070103",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "GMED-2026-06-03-2",
+   "meeting_id": "2075297",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "JNJ-2026-04-23-4",
+   "meeting_id": "2051924",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "AN-2026-04-28-5",
+   "meeting_id": "2055185",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "GXO-2026-05-20-1.1",
+   "meeting_id": "2072725",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ADBE-2026-04-15-1k",
+   "meeting_id": "2046780",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "HSIC-2026-05-21-4",
+   "meeting_id": "2065583",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "IBOC-2026-05-18-1.5",
+   "meeting_id": "2071560",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "AVTR-2026-05-07-1i",
+   "meeting_id": "2059699",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "IBM-2026-04-28-1f",
+   "meeting_id": "2051335",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "AXP-2026-05-05-3",
+   "meeting_id": "2058281",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CPAY-2026-05-07-1f",
+   "meeting_id": "2067685",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ES-2026-05-06-4",
+   "meeting_id": "2060083",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ADBE-2026-04-15-1a",
+   "meeting_id": "2046780",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "RDDT-2026-06-08-1.5",
+   "meeting_id": "2074162",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "SCI-2026-05-06-1j",
+   "meeting_id": "2059395",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ABBV-2026-05-08-5",
+   "meeting_id": "2057145",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "SAIA-2026-04-29-1.8",
+   "meeting_id": "2054382",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CPAY-2026-05-07-1d",
+   "meeting_id": "2067685",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "IBOC-2026-05-18-1.8",
+   "meeting_id": "2071560",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CTSH-2026-06-02-2",
+   "meeting_id": "2070543",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "GOOGL-2026-06-05-13",
+   "meeting_id": "2075272",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CNP-2026-04-16-1a",
+   "meeting_id": "2048445",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "GM-2026-06-02-6",
+   "meeting_id": "2071798",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "TXN-2026-04-16-1d",
+   "meeting_id": "2048387",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "NLY-2026-06-10-4",
+   "meeting_id": "2080766",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "FLG-2026-06-09-1e",
+   "meeting_id": "2080674",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "F-2026-05-14-5",
+   "meeting_id": "2059668",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CBOE-2026-05-14-4",
+   "meeting_id": "2063307",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "PEP-2026-05-06-5",
+   "meeting_id": "2060168",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "NFLX-2026-06-04-3",
+   "meeting_id": "2070113",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CVNA-2026-05-05-3",
+   "meeting_id": "2056753",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "PEP-2026-05-06-3",
+   "meeting_id": "2060168",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BSY-2026-05-21-1.6",
+   "meeting_id": "2067612",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "FIX-2026-05-18-1.7",
+   "meeting_id": "2066000",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CMS-2026-05-08-6",
+   "meeting_id": "2058980",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CHTR-2026-04-21-5",
+   "meeting_id": "2052993",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "SMCI-2026-04-15-4",
+   "meeting_id": "2047887",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "WST-2026-05-04-4",
+   "meeting_id": "2052831",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "PEP-2026-05-06-4",
+   "meeting_id": "2060168",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "LEN-2026-04-08-5",
+   "meeting_id": "2045832",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "MLI-2026-05-07-1.2",
+   "meeting_id": "2058970",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CMCSA-2026-06-10-4",
+   "meeting_id": "2075385",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ICE-2026-05-15-5",
+   "meeting_id": "2061974",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "JPM-2026-05-19-5",
+   "meeting_id": "2064562",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "SMCI-2026-04-15-1c",
+   "meeting_id": "2047887",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "HIG-2026-05-20-4",
+   "meeting_id": "2066391",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "WDAY-2026-06-16-7",
+   "meeting_id": "2082076",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CDW-2026-05-21-5",
+   "meeting_id": "2067157",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "WH-2026-05-14-4",
+   "meeting_id": "2058499",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "TYL-2026-05-05-4",
+   "meeting_id": "2057065",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "SGI-2026-05-13-3",
+   "meeting_id": "2061956",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "MOH-2026-05-06-4",
+   "meeting_id": "2057132",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "SNPS-2026-04-16-5",
+   "meeting_id": "2043142",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "AN-2026-04-28-6",
+   "meeting_id": "2055185",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "SF-2026-06-09-4",
+   "meeting_id": "2079630",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "COF-2026-05-08-2",
+   "meeting_id": "2058555",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "GLW-2026-04-30-4",
+   "meeting_id": "2056437",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "DOW-2026-04-09-4",
+   "meeting_id": "2046784",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BAX-2026-05-05-4",
+   "meeting_id": "2056978",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "OMC-2026-05-05-2",
+   "meeting_id": "2059353",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CMCSA-2026-06-10-3",
+   "meeting_id": "2075385",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ECL-2026-05-07-1m",
+   "meeting_id": "2056640",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "MA-2026-06-16-4",
+   "meeting_id": "2076317",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "STLD-2026-05-06-4",
+   "meeting_id": "2058160",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CMCSA-2026-06-10-1.2",
+   "meeting_id": "2075385",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "LLY-2026-05-04-7",
+   "meeting_id": "2056674",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "NVDA-2026-06-24-4",
+   "meeting_id": "2084342",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "META-2026-05-27-11",
+   "meeting_id": "2070103",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CNC-2026-05-12-4",
+   "meeting_id": "2059341",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "WFC-2026-04-28-5",
+   "meeting_id": "2055624",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "NVDA-2026-06-24-7",
+   "meeting_id": "2084342",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "HPE-2026-04-01-3",
+   "meeting_id": "2040539",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "GPN-2026-04-30-4",
+   "meeting_id": "2055200",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "DGX-2026-05-20-4",
+   "meeting_id": "2064763",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "IQV-2026-04-23-4",
+   "meeting_id": "2046808",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "GOOGL-2026-06-05-4",
+   "meeting_id": "2075272",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "STT-2026-05-20-4",
+   "meeting_id": "2065834",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "TMO-2026-05-20-2",
+   "meeting_id": "2064963",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "OKTA-2026-06-18-3",
+   "meeting_id": "2082799",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "SMCI-2026-04-15-1a",
+   "meeting_id": "2047887",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "UTHR-2026-06-26-3",
+   "meeting_id": "2078536",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CNP-2026-04-16-1d",
+   "meeting_id": "2048445",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "BMY-2026-05-05-5",
+   "meeting_id": "2058490",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "BJ-2026-06-18-7",
+   "meeting_id": "2082418",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "D-2026-05-05-4",
+   "meeting_id": "2055851",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "HWM-2026-05-19-3",
+   "meeting_id": "2064712",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CNP-2026-04-16-1j",
+   "meeting_id": "2048445",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "OTIS-2026-05-27-4",
+   "meeting_id": "2070927",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "MRVL-2026-06-25-2",
+   "meeting_id": "2084739",
+   "dissent": true,
+   "weight": 2.0866666666666664,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "IPGP-2026-05-12-2",
+   "meeting_id": "2062891",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "SARO-2026-06-25-3",
+   "meeting_id": "2080404",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "DHR-2026-05-05-3",
+   "meeting_id": "2058317",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "SON-2026-04-15-3",
+   "meeting_id": "2053769",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "KR-2026-06-25-2",
+   "meeting_id": "2084738",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "FIS-2026-06-10-2",
+   "meeting_id": "2077736",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "VLTO-2026-05-13-3",
+   "meeting_id": "2059779",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "GM-2026-06-02-3",
+   "meeting_id": "2071798",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "FRT-2026-05-06-2",
+   "meeting_id": "2059720",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "DG-2026-05-28-2",
+   "meeting_id": "2065182",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BSX-2026-04-30-2",
+   "meeting_id": "2055603",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BSX-2026-04-30-4",
+   "meeting_id": "2055603",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "EPR-2026-05-05-2",
+   "meeting_id": "2058906",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "FFIN-2026-04-28-3",
+   "meeting_id": "2049868",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "LLY-2026-05-04-2",
+   "meeting_id": "2056674",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BJ-2026-06-18-3",
+   "meeting_id": "2082418",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ADSK-2026-06-17-3",
+   "meeting_id": "2082413",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "NBIX-2026-05-27-3",
+   "meeting_id": "2069482",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "AME-2026-05-07-2",
+   "meeting_id": "2052045",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CHYM-2026-06-02-4",
+   "meeting_id": "2070909",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ADC-2026-05-14-3",
+   "meeting_id": "2063815",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "LDOS-2026-05-01-2",
+   "meeting_id": "2055992",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "UBSI-2026-05-13-3",
+   "meeting_id": "2062416",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ZTS-2026-05-20-2",
+   "meeting_id": "2065646",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ED-2026-05-18-3",
+   "meeting_id": "2065825",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "HBAN-2026-04-22-2",
+   "meeting_id": "2052817",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ROP-2026-05-19-5",
+   "meeting_id": "2065175",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "FSLR-2026-05-13-3",
+   "meeting_id": "2063792",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "PNFP-2026-05-21-2",
+   "meeting_id": "2066302",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "LAD-2026-04-30-2",
+   "meeting_id": "2052255",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CDW-2026-05-21-2",
+   "meeting_id": "2067157",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "TRV-2026-05-20-4",
+   "meeting_id": "2064946",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BIO-2026-04-21-3",
+   "meeting_id": "2058484",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "PSX-2026-05-13-2",
+   "meeting_id": "2063343",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "LOPE-2026-06-10-3",
+   "meeting_id": "2074159",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "FERG-2026-04-30-3",
+   "meeting_id": "2054478",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "AWK-2026-05-13-4",
+   "meeting_id": "2057632",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "DLTR-2026-06-16-2",
+   "meeting_id": "2081069",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "KNF-2026-05-20-2",
+   "meeting_id": "2064594",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "PNC-2026-04-22-4",
+   "meeting_id": "2052252",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "RH-2026-06-18-2",
+   "meeting_id": "2081604",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "HGV-2026-05-06-3",
+   "meeting_id": "2055209",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "TRMB-2026-05-26-4",
+   "meeting_id": "2066593",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "DHR-2026-05-05-4",
+   "meeting_id": "2058317",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CMG-2026-06-11-2",
+   "meeting_id": "2077200",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BJ-2026-06-18-2",
+   "meeting_id": "2082418",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "SPXC-2026-05-12-2",
+   "meeting_id": "2061957",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CTVA-2026-04-28-2",
+   "meeting_id": "2055990",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "WFC-2026-04-28-3",
+   "meeting_id": "2055624",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "HSY-2026-05-05-3",
+   "meeting_id": "2058507",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "WAT-2026-05-21-3",
+   "meeting_id": "2066597",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "KEY-2026-05-14-4",
+   "meeting_id": "2059707",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CHDN-2026-04-21-3",
+   "meeting_id": "2052994",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "AMZN-2026-05-20-3",
+   "meeting_id": "2066170",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CYTK-2026-05-27-4",
+   "meeting_id": "2070897",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ADM-2026-05-07-2",
+   "meeting_id": "2059318",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ROST-2026-05-20-3",
+   "meeting_id": "2064904",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "MIDD-2026-05-19-2",
+   "meeting_id": "2065405",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "OSK-2026-05-05-3",
+   "meeting_id": "2059324",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "HSIC-2026-05-21-2",
+   "meeting_id": "2065583",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "DOC-2026-04-30-2",
+   "meeting_id": "2053002",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CUZ-2026-04-28-2",
+   "meeting_id": "2055626",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "GILD-2026-04-30-3",
+   "meeting_id": "2056623",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BRK.B-2026-05-02-2",
+   "meeting_id": "2053772",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "DY-2026-05-28-2",
+   "meeting_id": "2069897",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "WTRG-2026-04-29-2",
+   "meeting_id": "2055198",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "DELL-2026-06-25-3",
+   "meeting_id": "2085617",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "EXEL-2026-05-26-3",
+   "meeting_id": "2069478",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BALL-2026-04-29-4",
+   "meeting_id": "2055247",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "HUBS-2026-06-15-3",
+   "meeting_id": "2076372",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "DGX-2026-05-20-2",
+   "meeting_id": "2064763",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BRX-2026-04-22-4",
+   "meeting_id": "2052283",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "DAL-2026-06-18-2",
+   "meeting_id": "2075313",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "NOV-2026-05-20-3",
+   "meeting_id": "2066206",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ROL-2026-04-28-3",
+   "meeting_id": "2055202",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "VRSN-2026-05-21-3",
+   "meeting_id": "2067603",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "PFG-2026-05-19-2",
+   "meeting_id": "2064700",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CFG-2026-04-23-2",
+   "meeting_id": "2050659",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ONB-2026-05-13-2",
+   "meeting_id": "2063774",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BCO-2026-04-28-2",
+   "meeting_id": "2056629",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "KNX-2026-05-12-2",
+   "meeting_id": "2063702",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "EXR-2026-05-14-3",
+   "meeting_id": "2062913",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ORLY-2026-05-14-2",
+   "meeting_id": "2060335",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "TFC-2026-04-28-2",
+   "meeting_id": "2054398",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "PNFP-2026-05-21-4",
+   "meeting_id": "2066302",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ARW-2026-05-12-3",
+   "meeting_id": "2060793",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "MRK-2026-05-26-2",
+   "meeting_id": "2065844",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CL-2026-05-08-3",
+   "meeting_id": "2058282",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "VOYA-2026-05-21-2",
+   "meeting_id": "2066735",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "MS-2026-05-14-3",
+   "meeting_id": "2063886",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "NVST-2026-05-19-3",
+   "meeting_id": "2065191",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "DBX-2026-05-21-3",
+   "meeting_id": "2065190",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "TOST-2026-06-12-3",
+   "meeting_id": "2074263",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "BMY-2026-05-05-3",
+   "meeting_id": "2058490",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "ECL-2026-05-07-2",
+   "meeting_id": "2056640",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "RKT-2026-06-10-3",
+   "meeting_id": "2079747",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "GMED-2026-06-03-4",
+   "meeting_id": "2075297",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "PFE-2026-04-23-3",
+   "meeting_id": "2052818",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "WAB-2026-05-12-2",
+   "meeting_id": "2061644",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "XPO-2026-05-19-3",
+   "meeting_id": "2065207",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "DXCM-2026-05-27-3",
+   "meeting_id": "2069477",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "RMBS-2026-04-23-3",
+   "meeting_id": "2049925",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "MTD-2026-05-07-3",
+   "meeting_id": "2055460",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "AFG-2026-05-20-3",
+   "meeting_id": "2064253",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "CSX-2026-05-12-3",
+   "meeting_id": "2061019",
+   "dissent": false,
+   "weight": 7.20952380952381,
+   "category": "pay",
+   "alarm": []
+  },
+  {
+   "case_id": "MAS-2026-05-08-7",
+   "meeting_id": "2067594",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "WFC-2026-04-28-6",
+   "meeting_id": "2055624",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "VZ-2026-05-21-7",
+   "meeting_id": "2064702",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "HCA-2026-04-23-4",
+   "meeting_id": "2053767",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "NFLX-2026-06-04-7",
+   "meeting_id": "2070113",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "AMD-2026-05-13-5",
+   "meeting_id": "2060141",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "EBAY-2026-06-17-4",
+   "meeting_id": "2080725",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "MDLZ-2026-05-20-4",
+   "meeting_id": "2064377",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "D-2026-05-05-6",
+   "meeting_id": "2055851",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "XYZ-2026-06-16-4",
+   "meeting_id": "2075273",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "DPZ-2026-04-21-4",
+   "meeting_id": "2051073",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "GOOGL-2026-06-05-6",
+   "meeting_id": "2075272",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "BBY-2026-06-12-4",
+   "meeting_id": "2080883",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "GOOGL-2026-06-05-14",
+   "meeting_id": "2075272",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ALL-2026-05-22-4",
+   "meeting_id": "2067639",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "MUSA-2026-05-07-6",
+   "meeting_id": "2058840",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CRM-2026-05-28-6",
+   "meeting_id": "2070108",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "GOOGL-2026-06-05-8",
+   "meeting_id": "2075272",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "TRV-2026-05-20-5",
+   "meeting_id": "2064946",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "META-2026-05-27-9",
+   "meeting_id": "2070103",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "PPC-2026-04-29-5",
+   "meeting_id": "2063261",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "HD-2026-05-21-11",
+   "meeting_id": "2065057",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CMI-2026-05-12-16",
+   "meeting_id": "2063828",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "YUM-2026-05-14-4",
+   "meeting_id": "2064371",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CVS-2026-05-14-5",
+   "meeting_id": "2064372",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ADBE-2026-04-15-5",
+   "meeting_id": "2046780",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "AMZN-2026-05-20-5",
+   "meeting_id": "2066170",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ADSK-2026-06-17-5",
+   "meeting_id": "2082413",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "DG-2026-05-28-4",
+   "meeting_id": "2065182",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "BJ-2026-06-18-5",
+   "meeting_id": "2082418",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "WFC-2026-04-28-10",
+   "meeting_id": "2055624",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "META-2026-05-27-12",
+   "meeting_id": "2070103",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "LOW-2026-05-29-6",
+   "meeting_id": "2069861",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "AXP-2026-05-05-5",
+   "meeting_id": "2058281",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CINF-2026-05-02-3",
+   "meeting_id": "2055509",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "GOOGL-2026-06-05-10",
+   "meeting_id": "2075272",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "BCO-2026-04-28-5",
+   "meeting_id": "2056629",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "IBM-2026-04-28-5",
+   "meeting_id": "2051335",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "GILD-2026-04-30-7",
+   "meeting_id": "2056623",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "DLTR-2026-06-16-4",
+   "meeting_id": "2081069",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "JPM-2026-05-19-7",
+   "meeting_id": "2064562",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "HD-2026-05-21-12",
+   "meeting_id": "2065057",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "BKNG-2026-06-02-6",
+   "meeting_id": "2072445",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "T-2026-05-14-7",
+   "meeting_id": "2057139",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "PEP-2026-05-06-6",
+   "meeting_id": "2060168",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "KO-2026-04-29-6",
+   "meeting_id": "2054584",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "TGT-2026-06-10-6",
+   "meeting_id": "2076321",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "MRK-2026-05-26-5",
+   "meeting_id": "2065844",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "CVX-2026-05-27-5",
+   "meeting_id": "2065201",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ZION-2026-05-01-4",
+   "meeting_id": "2055984",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "IBM-2026-04-28-8",
+   "meeting_id": "2051335",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "NVDA-2026-06-24-6",
+   "meeting_id": "2084342",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "FSLR-2026-05-13-4",
+   "meeting_id": "2063792",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "DOCU-2026-06-01-5",
+   "meeting_id": "2070088",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ADBE-2026-04-15-8",
+   "meeting_id": "2046780",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ADM-2026-05-07-5",
+   "meeting_id": "2059318",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "DG-2026-05-28-6",
+   "meeting_id": "2065182",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "PYPL-2026-05-19-6",
+   "meeting_id": "2065243",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "GE-2026-05-05-7",
+   "meeting_id": "2053046",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "MRK-2026-05-26-4",
+   "meeting_id": "2065844",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "FLS-2026-05-14-4",
+   "meeting_id": "2063295",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "SPGI-2026-05-20-5",
+   "meeting_id": "2061721",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "DAL-2026-06-18-5",
+   "meeting_id": "2075313",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "KO-2026-04-29-5",
+   "meeting_id": "2054584",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "VZ-2026-05-21-5",
+   "meeting_id": "2064702",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ELV-2026-05-13-4",
+   "meeting_id": "2060334",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "GOOGL-2026-06-05-12",
+   "meeting_id": "2075272",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "BSX-2026-04-30-8",
+   "meeting_id": "2055603",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "NVDA-2026-06-24-5",
+   "meeting_id": "2084342",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "MA-2026-06-16-5",
+   "meeting_id": "2076317",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "HUM-2026-04-16-5",
+   "meeting_id": "2049706",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "TGT-2026-06-10-7",
+   "meeting_id": "2076321",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "DKS-2026-06-10-4",
+   "meeting_id": "2081122",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "GM-2026-06-02-7",
+   "meeting_id": "2071798",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "META-2026-05-27-4",
+   "meeting_id": "2070103",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "COF-2026-05-08-4",
+   "meeting_id": "2058555",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "NVR-2026-05-07-4",
+   "meeting_id": "2055144",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "SO-2026-05-13-10",
+   "meeting_id": "2064276",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "TFC-2026-04-28-5",
+   "meeting_id": "2054398",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "AMZN-2026-05-20-6",
+   "meeting_id": "2066170",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ALLY-2026-05-06-6",
+   "meeting_id": "2055586",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "KO-2026-04-29-7",
+   "meeting_id": "2054584",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "UPS-2026-05-07-7",
+   "meeting_id": "2056040",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "HD-2026-05-21-6",
+   "meeting_id": "2065057",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ROP-2026-05-19-6",
+   "meeting_id": "2065175",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "NFLX-2026-06-04-5",
+   "meeting_id": "2070113",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "WMT-2026-06-04-8",
+   "meeting_id": "2074320",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "GOOGL-2026-06-05-5",
+   "meeting_id": "2075272",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "WMT-2026-06-04-7",
+   "meeting_id": "2074320",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "IBM-2026-04-28-7",
+   "meeting_id": "2051335",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "OSK-2026-05-05-4",
+   "meeting_id": "2059324",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ABNB-2026-06-05-4",
+   "meeting_id": "2074689",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "SO-2026-05-13-9",
+   "meeting_id": "2064276",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "UPS-2026-05-07-6",
+   "meeting_id": "2056040",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "RF-2026-05-06-8",
+   "meeting_id": "2057136",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "MRK-2026-05-26-6",
+   "meeting_id": "2065844",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "D-2026-05-05-5",
+   "meeting_id": "2055851",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "WDAY-2026-06-16-6",
+   "meeting_id": "2082076",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "EFX-2026-05-07-5",
+   "meeting_id": "2059690",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "ARW-2026-05-12-6",
+   "meeting_id": "2060793",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "TKR-2026-05-08-4",
+   "meeting_id": "2054947",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "EIX-2026-04-23-4",
+   "meeting_id": "2053760",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "RVTY-2026-04-28-5",
+   "meeting_id": "2054421",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "EQIX-2026-05-13-4",
+   "meeting_id": "2063835",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "SHW-2026-04-22-5",
+   "meeting_id": "2052007",
+   "dissent": false,
+   "weight": 1.4952380952380953,
+   "category": "shareholder",
+   "alarm": []
+  },
+  {
+   "case_id": "BDC-2026-05-21-1e",
+   "meeting_id": "2066592",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "LECO-2026-04-17-1.4",
+   "meeting_id": "2055799",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "SIGI-2026-04-29-1i",
+   "meeting_id": "2058995",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "SON-2026-04-15-1.11",
+   "meeting_id": "2053769",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "NOV-2026-05-20-1f",
+   "meeting_id": "2066206",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "KEY-2026-05-14-1.7",
+   "meeting_id": "2059707",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "META-2026-05-27-1.12",
+   "meeting_id": "2070103",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "MCO-2026-04-14-1i",
+   "meeting_id": "2048377",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "GATX-2026-04-24-1.3",
+   "meeting_id": "2053546",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "APO-2026-06-08-1.3",
+   "meeting_id": "2075320",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CMCSA-2026-06-10-1.10",
+   "meeting_id": "2075385",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PRU-2026-05-12-1.7",
+   "meeting_id": "2059310",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "KO-2026-04-29-1.11",
+   "meeting_id": "2054584",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "WTFC-2026-05-28-1.4",
+   "meeting_id": "2066557",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "TFC-2026-04-28-1c",
+   "meeting_id": "2054398",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "BURL-2026-05-19-1g",
+   "meeting_id": "2063810",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "LEN-2026-04-08-1i",
+   "meeting_id": "2045832",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "THC-2026-05-27-1.5",
+   "meeting_id": "2070104",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ULTA-2026-06-09-1a",
+   "meeting_id": "2072721",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "AAL-2026-06-10-1.9",
+   "meeting_id": "2077655",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PSX-2026-05-13-1c",
+   "meeting_id": "2063343",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "XYL-2026-05-14-1i",
+   "meeting_id": "2060951",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "NUE-2026-05-14-1.3",
+   "meeting_id": "2059761",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CMS-2026-05-08-1e",
+   "meeting_id": "2058980",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ALGN-2026-05-20-1.7",
+   "meeting_id": "2065181",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CARR-2026-04-15-1f",
+   "meeting_id": "2047721",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "XYL-2026-05-14-1b",
+   "meeting_id": "2060951",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CBOE-2026-05-14-1a",
+   "meeting_id": "2063307",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "RSG-2026-05-07-1c",
+   "meeting_id": "2057956",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "STT-2026-05-20-1c",
+   "meeting_id": "2065834",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CMI-2026-05-12-10",
+   "meeting_id": "2063828",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "DD-2026-05-21-1j",
+   "meeting_id": "2067589",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "RS-2026-05-20-1e",
+   "meeting_id": "2063804",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "FIX-2026-05-18-1.2",
+   "meeting_id": "2066000",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PPL-2026-05-13-1f",
+   "meeting_id": "2062729",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "VLY-2026-05-18-1e",
+   "meeting_id": "2064158",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CHD-2026-05-01-1d",
+   "meeting_id": "2055978",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PPG-2026-04-16-1a",
+   "meeting_id": "2049173",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "TROW-2026-05-07-1f",
+   "meeting_id": "2054934",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CBRE-2026-05-21-1i",
+   "meeting_id": "2064170",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "LEA-2026-05-14-1f",
+   "meeting_id": "2063883",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "TWLO-2026-06-16-1.2",
+   "meeting_id": "2077644",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ALL-2026-05-22-1g",
+   "meeting_id": "2067639",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "M-2026-05-15-1e",
+   "meeting_id": "2061966",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PWR-2026-05-21-1.9",
+   "meeting_id": "2067020",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ADBE-2026-04-15-1i",
+   "meeting_id": "2046780",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PLTR-2026-06-03-1.2",
+   "meeting_id": "2074574",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CVS-2026-05-14-1d",
+   "meeting_id": "2064372",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "KEY-2026-05-14-1.14",
+   "meeting_id": "2059707",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "NVDA-2026-06-24-1c",
+   "meeting_id": "2084342",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "LAMR-2026-05-14-1.7",
+   "meeting_id": "2063803",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CI-2026-04-22-1k",
+   "meeting_id": "2053776",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PFG-2026-05-19-1.3",
+   "meeting_id": "2064700",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ULS-2026-05-20-1i",
+   "meeting_id": "2063805",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "RGEN-2026-05-14-1f",
+   "meeting_id": "2063824",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "EBAY-2026-06-17-1f",
+   "meeting_id": "2080725",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PNFP-2026-05-21-1b",
+   "meeting_id": "2066302",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "DAR-2026-05-07-1c",
+   "meeting_id": "2055991",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "SPGI-2026-05-20-1.10",
+   "meeting_id": "2061721",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "SOLS-2026-05-22-1a",
+   "meeting_id": "2063332",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "NSC-2026-05-07-1a",
+   "meeting_id": "2059739",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "WAT-2026-05-21-1.6",
+   "meeting_id": "2066597",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CFG-2026-04-23-1.11",
+   "meeting_id": "2050659",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "AMD-2026-05-13-1h",
+   "meeting_id": "2060141",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "OTIS-2026-05-27-1g",
+   "meeting_id": "2070927",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ROST-2026-05-20-1e",
+   "meeting_id": "2064904",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ORLY-2026-05-14-1a",
+   "meeting_id": "2060335",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "WTS-2026-05-19-1.3",
+   "meeting_id": "2062692",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "SAIA-2026-04-29-1.1",
+   "meeting_id": "2054382",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "WTFC-2026-05-28-1.12",
+   "meeting_id": "2066557",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "DTM-2026-05-05-1.6",
+   "meeting_id": "2058839",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "TEX-2026-06-25-1b",
+   "meeting_id": "2079314",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "MOH-2026-05-06-1h",
+   "meeting_id": "2057132",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "MAR-2026-05-08-1a",
+   "meeting_id": "2059827",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "MCO-2026-04-14-1f",
+   "meeting_id": "2048377",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PSA-2026-05-06-1f",
+   "meeting_id": "2059500",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "LTH-2026-04-22-1.1",
+   "meeting_id": "2052285",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "IDCC-2026-06-10-1g",
+   "meeting_id": "2080760",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ITW-2026-05-08-1b",
+   "meeting_id": "2059706",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "AHR-2026-06-24-1d",
+   "meeting_id": "2066545",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "SPG-2026-05-13-1a",
+   "meeting_id": "2062633",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "AN-2026-04-28-1a",
+   "meeting_id": "2055185",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CSX-2026-05-12-1i",
+   "meeting_id": "2061019",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CUBE-2026-05-19-1.4",
+   "meeting_id": "2064241",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "VST-2026-04-29-1c",
+   "meeting_id": "2055437",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "RVTY-2026-04-28-1d",
+   "meeting_id": "2054421",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "MIDD-2026-05-19-1h",
+   "meeting_id": "2065405",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ES-2026-05-06-1.6",
+   "meeting_id": "2060083",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "FISV-2026-05-21-1.4",
+   "meeting_id": "2063836",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "USFD-2026-05-14-1c",
+   "meeting_id": "2063826",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "AVNT-2026-05-14-1.5",
+   "meeting_id": "2059778",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "MLM-2026-05-14-1.4",
+   "meeting_id": "2069485",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "WY-2026-05-15-1e",
+   "meeting_id": "2062517",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "TRU-2026-05-12-1e",
+   "meeting_id": "2057882",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PEP-2026-05-06-1h",
+   "meeting_id": "2060168",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PKG-2026-05-12-1.9",
+   "meeting_id": "2059708",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PNW-2026-05-14-1.1",
+   "meeting_id": "2064290",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "MA-2026-06-16-1c",
+   "meeting_id": "2076317",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "CDE-2026-05-12-1c",
+   "meeting_id": "2062347",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "RGA-2026-05-20-1g",
+   "meeting_id": "2066544",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "ULS-2026-05-20-1b",
+   "meeting_id": "2063805",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "THC-2026-05-27-1.12",
+   "meeting_id": "2070104",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "AGNC-2026-04-16-1d",
+   "meeting_id": "2049921",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "PPC-2026-04-29-1h",
+   "meeting_id": "2063261",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "TRMB-2026-05-26-1.8",
+   "meeting_id": "2066593",
+   "dissent": false,
+   "weight": 52.58095238095238,
+   "category": "director",
+   "alarm": []
+  },
+  {
+   "case_id": "SON-2026-04-15-2",
+   "meeting_id": "2053769",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "DINO-2026-05-13-3",
+   "meeting_id": "2061973",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "RMBS-2026-04-23-2",
+   "meeting_id": "2049925",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "ALK-2026-05-12-3",
+   "meeting_id": "2061319",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "PNFP-2026-05-21-5",
+   "meeting_id": "2066302",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "ABBV-2026-05-08-2",
+   "meeting_id": "2057145",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "LEN-2026-04-08-3",
+   "meeting_id": "2045832",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "SIRI-2026-05-28-4",
+   "meeting_id": "2067123",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "BBY-2026-06-12-2",
+   "meeting_id": "2080883",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "RS-2026-05-20-3",
+   "meeting_id": "2063804",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "CARR-2026-04-15-3",
+   "meeting_id": "2047721",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "GLW-2026-04-30-3",
+   "meeting_id": "2056437",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "PKG-2026-05-12-2",
+   "meeting_id": "2059708",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "CFR-2026-04-29-3",
+   "meeting_id": "2056612",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "HWM-2026-05-19-2",
+   "meeting_id": "2064712",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "CMS-2026-05-08-4",
+   "meeting_id": "2058980",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "FRT-2026-05-06-3",
+   "meeting_id": "2059720",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "EXLS-2026-06-16-2",
+   "meeting_id": "2076276",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "MUSA-2026-05-07-4",
+   "meeting_id": "2058840",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "GMED-2026-06-03-3",
+   "meeting_id": "2075297",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "SARO-2026-06-25-2",
+   "meeting_id": "2080404",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "BDC-2026-05-21-2",
+   "meeting_id": "2066592",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "ES-2026-05-06-3",
+   "meeting_id": "2060083",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "KR-2026-06-25-3",
+   "meeting_id": "2084738",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "DHR-2026-05-05-2",
+   "meeting_id": "2058317",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "AME-2026-05-07-3",
+   "meeting_id": "2052045",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "HUBS-2026-06-15-2",
+   "meeting_id": "2076372",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "GKOS-2026-05-28-3",
+   "meeting_id": "2069740",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "AFL-2026-05-04-3",
+   "meeting_id": "2055774",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "MKSI-2026-05-11-4",
+   "meeting_id": "2061731",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "MA-2026-06-16-3",
+   "meeting_id": "2076317",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "KEY-2026-05-14-2",
+   "meeting_id": "2059707",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "LLY-2026-05-04-5",
+   "meeting_id": "2056674",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "PODD-2026-05-20-3",
+   "meeting_id": "2064713",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  },
+  {
+   "case_id": "GL-2026-04-30-4",
+   "meeting_id": "2055819",
+   "dissent": false,
+   "weight": 21.085714285714285,
+   "category": "other",
+   "alarm": []
+  }
+ ]
+}
