@@ -1,16 +1,26 @@
-# Split Vote
+# The Fourth Seat
+
+[![The Fourth Seat: three AI board members at a round table high above Manhattan, and an empty gold chair](film/poster.jpg)](https://taz33m.github.io/the-fourth-seat/film.mp4)
 
 **When should an AI vote, and when should it call a person?**
 
 Norges Bank Investment Management (NBIM) votes on about 110,000 shareholder resolutions a year. In 2025 it backed the
 company's board on 94% of them. The skill is in spotting the rest.
 
-Split Vote is a `/board` command for Claude Code. Three AI seats read each resolution on a company's ballot. If none of
-them objects, the AI votes with the company's board. If any seat objects, at any point, a person decides.
+Type `/board NVDA` in Claude Code and three AI seats go through the company's ballot. One argues from NBIM's voting rules,
+one from its past votes, one from the company's own case. If none of them objects, the AI votes with the company's board.
+If any seat objects, at any point, the fourth seat decides. That one is yours.
+
+**[Play it in your browser](https://taz33m.github.io/the-fourth-seat/)** or **[see the test results](https://taz33m.github.io/the-fourth-seat/results/)**.
 
 *Independent student project. Not affiliated with or endorsed by NBIM.*
 
+<sub>The film is a real run on NVIDIA's June 2026 ballot, shortened: the waits and the second round of argument are cut, the
+lines were recorded again in new voices, and the command line is redrawn so you can read it.</sub>
+
 ## The result
+
+500 real votes, one question: if a person reads only 10% of them, how many of NBIM's objections do they see?
 
 <!-- result -->
 **Debating or just asking again: too close to call.** When a person reads 10% of the votes, the board puts 84% of NBIM’s objections in front of them. The same AI asked six times manages 83%, asked once 86%, and a checklist that only looks at the type of vote 64%. Against six asks, the board is likely somewhere from 6 points behind to 10 ahead. Asking once takes a sixth of the calls, and the test cannot tell it apart from the board either.
@@ -18,8 +28,8 @@ them objects, the AI votes with the company's board. If any seat objects, at any
 A tougher rival, added after the test, is a plain lookup of how NBIM voted before. With no AI it finds 81%, and the board is not clearly better than that: somewhere from 2 points behind to 9 ahead.
 <!-- /result -->
 
-The main comparison, board against six asks, was fixed before the test ran. The full page is in `page/index.html`, and
-the test numbers on it are built from `data/results/`.
+The main comparison, board against six asks, was fixed before the test ran. The numbers here and on the
+[results page](https://taz33m.github.io/the-fourth-seat/results/) are built from `data/results/`.
 
 ## How the board works
 
@@ -28,40 +38,45 @@ the test numbers on it are built from `data/results/`.
 | Rulebook | NBIM's public voting guidelines |
 | Precedent | How NBIM voted on similar items before |
 | Company | The company's own case in its proxy statement |
+| Yours | Your judgment, when the other three don't settle it |
 
 1. Each seat votes alone and must quote the documents word for word. If the quote is not there, the seat gets one more
-   try, and after that a person decides. This checks each seat's one main quote. Words in quote marks inside its longer
-   argument are not checked in the test or the saved meetings, and a few turned out to be loose or credited to the wrong
-   side. In the live room below they are checked, and nothing unverified is spoken as a quote.
+   try, and after that a person decides.
 2. Each seat reads the other two and votes again.
 3. No objection in either round: the AI votes with the company's board. Anything else goes to a person, with the
    arguments side by side and the one question that would settle it.
 
 The AI never opposes a company's board on its own.
 
+The quote check covers each seat's one main quote. Words in quote marks inside its longer argument are not checked in the
+test or the saved meetings, and a few turned out to be loose or credited to the wrong side. In the live room they are
+checked, and nothing unverified is spoken as a quote.
+
 ## Try it
 
 You need [uv](https://docs.astral.sh/uv/) and [Claude Code](https://claude.com/claude-code), signed in.
 
 ```
+git clone https://github.com/Taz33m/the-fourth-seat
+cd the-fourth-seat
 uv run board LLY --saved       # replay a saved meeting, with no AI calls
 uv run board LLY 7 --saved     # open one item and read the arguments
-uv run board LLY               # hold the meeting live, in about half a minute
 ```
 
 Saved meetings: AAPL, CIEN, COST, DIS, JPM, LLY, MCD, NVDA, PEP, SBUX.
 
-Inside Claude Code, open this folder and type `/board NVDA`. The meeting opens in a 3D council room in your browser. While
-it is open, whatever you type in Claude Code is said in the room: all three seats reread the documents and answer you. Type
-`for` or `against` to vote. A full ballot takes about a minute to reach the first argument; `/board NVDA 7` opens one item
-and is faster. The short lines the seats speak are written by the AI from their full arguments. The room is a demonstration:
-nothing said in it counts in the test. For voices: `uv sync --group voice`, then `uv run python -m split_vote.voice` (350 MB).
+**Hold a live meeting.** Open the folder in Claude Code and type `/board NVDA`. The meeting opens in a 3D council room in
+your browser. While it is open, whatever you type in Claude Code is said in the room: all three seats reread the documents
+and answer you. Type `for` or `against` to vote. A full ballot takes about a minute to reach the first argument;
+`/board NVDA 7` opens one item and is faster. To run it as text in the terminal, use `uv run board LLY`.
 
-A live run downloads the proxy statement from the SEC, which asks for a
-contact address: set `SEC_CONTACT` to your email first. It also uses your Claude plan.
-
-A fresh copy knows only the past votes of the company you ask about, because NBIM's full record is not included here. The
-test used the record of 900 US companies, so expect a live run to have thinner evidence on what NBIM did elsewhere.
+- It uses your Claude plan. No API key is needed.
+- It downloads the proxy statement from the SEC, which asks for a contact address: set `SEC_CONTACT` to your email first.
+- For voices: `uv sync --group voice`, then `uv run python -m split_vote.voice` (350 MB).
+- The short lines the seats speak are written by the AI from their full arguments. The room is a demonstration: nothing
+  said in it counts in the test.
+- A fresh copy knows only the past votes of the company you ask about, because NBIM's full record is not included here.
+  The test used the record of 900 US companies, so expect a live run to have thinner evidence on what NBIM did elsewhere.
 
 ## The test
 
@@ -111,11 +126,29 @@ locked, so it stays as it is.
 - NBIM talks to companies and knows things no public document says.
 - Contested meetings, where two sides put up rival ballots, are left out.
 
+## What is where
+
+| Folder | What it holds |
+|---|---|
+| `split_vote/` | The board, the rivals, the scoring and the live room's server. The test froze this folder under its working name, so it kept it. |
+| `prompts/` | What each seat is told |
+| `data/results/`, `data/live/`, `data/demo/` | Test results, locked predictions, saved meetings |
+| `room/` | The 3D room: three.js, with the light worked out once in Blender |
+| `page/`, `film/` | The results page and the film |
+| `tests/` | `uv run pytest` |
+
 ## Credits
 
 - Lee and Souther, [*Beyond Bias: AI as a Proxy Advisor*](https://www.ecgi.global/publications/working-papers/beyond-bias-ai-as-a-proxy-advisor)
-  (2026), gave an AI the ISS voting guidelines and matched ISS on 75% of shareholder proposals. Split Vote asks the next question: which votes should the AI not make?
+  (2026), gave an AI the ISS voting guidelines and matched ISS on 75% of shareholder proposals. This project asks the next
+  question: which votes should the AI not make?
 - [nuwa-skill](https://github.com/alchaincyf/nuwa-skill), for the idea of skills that hold a round table.
-- Votes from [NBIM's voting records](https://www.nbim.no/en/responsible-investment/voting/our-voting-records/).
-  Company documents from SEC EDGAR. Typeface: Public Sans, under the SIL Open Font License.
-- Built with Claude Code.
+- Voting guidelines and votes: Norges Bank Investment Management, from its
+  [guidelines](https://www.nbim.no/en/responsible-investment/voting/global-voting-guidelines/) and
+  [voting records](https://www.nbim.no/en/responsible-investment/voting/our-voting-records/). They are NBIM's copyright, quoted
+  here for a personal, non-commercial project. Company documents: SEC EDGAR.
+- The seats' look is inspired by the characters in OpenAI's
+  [hide-and-seek](https://openai.com/index/emergent-tool-use/) research. The models here are original, not theirs.
+- Scanned materials and props from [Poly Haven](https://polyhaven.com), skyline photo by Ferdinand Stöhr (all CC0). Voices by
+  [Kokoro](https://github.com/hexgrad/kokoro). Typeface: Public Sans ([license](licenses/PublicSans.md)).
+- Built by [Tazeem Mahashin](https://tazeem.dev) with Claude Code.

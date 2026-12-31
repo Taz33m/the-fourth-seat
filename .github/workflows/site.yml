@@ -1,0 +1,34 @@
+# Puts the room, the results page and the film on GitHub Pages.
+name: site
+on:
+  push:
+    branches: [main]
+    paths: [room/dist/**, page/**, film/**, licenses/**, .github/workflows/site.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Put the site together
+        run: |
+          cp -R room/dist site
+          mkdir site/results
+          cp page/index.html page/PublicSans.woff2 site/results/
+          cp film/the-fourth-seat.mp4 site/film.mp4
+          cp film/poster.jpg site/poster.jpg
+          cp -R licenses site/licenses
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - uses: actions/deploy-pages@v5
+        id: pages

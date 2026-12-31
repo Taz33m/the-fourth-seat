@@ -4,11 +4,11 @@ __pycache__/
 .pytest_cache/
 .superpowers/
 .env
+.DS_Store
 data/*
 !data/results/
 !data/live/
 !data/guidelines.txt
 !data/companies.csv
 !data/demo/
-docs/private/
 room/node_modules/
