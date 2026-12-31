@@ -118,14 +118,14 @@ def _memory(report: dict) -> str:
     return (
         f"Asked with only the company, date and title, the AI named {m['dissents_called_against']} objections but also "
         f"{m['agreements_called_against']} agreements, so it knows which topics NBIM tends to object to. A person reading "
-        f"10% of the votes that way sees {pct(report['title_only_at_10'])} of the objections."
+        f"10% of the votes that way sees {pct(report['title_only_at_10'])} of the objections (a check added after the test)."
     )
 
 
 def _misses(report: dict) -> str:
     caught = {k: f"{a} of {b}" for k, (a, b) in report["caught_by_type"].items()}
     return (
-        f"In the test it caught {caught['shareholder']} objections on shareholder proposals, but only "
+        f"By type, counted after the test, it caught {caught['shareholder']} objections on shareholder proposals, but only "
         f"{caught['director']} on directors and {caught['pay']} on pay."
     )
 

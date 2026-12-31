@@ -60,6 +60,7 @@ def test_page_says_where_the_board_misses_and_what_titles_alone_find():
     html = page.render(report(), EXAMPLE, [])
     assert "22 of 40" in html and "19 of 34" in html and "72 of 75" in html
     assert "68%" in html and "reciting" not in html
+    assert html.count("added after the test") == 1 and html.count("counted after the test") == 1
 
 
 def test_page_admits_where_the_checklist_is_ahead():
