@@ -1,8 +1,10 @@
 # The Fourth Seat
 
-[![The Fourth Seat: three AI board members at a round table high above Manhattan, and an empty gold chair](film/poster.jpg)](https://taz33m.github.io/the-fourth-seat/film.mp4)
+[![The Fourth Seat: /board NVDA is typed, a council room above Manhattan lights up, and three AI board members argue until they can't agree](film/preview.webp)](https://taz33m.github.io/the-fourth-seat/film.mp4)
 
-**When should an AI vote, and when should it call a person?**
+**[Watch the 40-second film, with sound](https://taz33m.github.io/the-fourth-seat/film.mp4)**
+
+## When should an AI vote, and when should it call a person?
 
 Norges Bank Investment Management (NBIM) votes on about 110,000 shareholder resolutions a year. In 2025 it backed the
 company's board on 94% of them. The skill is in spotting the rest.
