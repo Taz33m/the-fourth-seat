@@ -77,29 +77,33 @@
    "trusted": [
     true,
     true,
+    true,
+    true,
+    true,
     true
    ],
    "answers": [
     {
      "vote": "with",
      "confidence": 85,
-     "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles",
-     "argument": "No stated guideline is triggered: Olsen is independent, sits on 2 other public boards (under the 3-board overboarding cap), meets the 75% attendance bar, and board/committee independence and gender-diversity thresholds are satisfied. The strongest counter-ground I checked (overboarding, attendance) doesn't apply here, unlike Cabot/Warner/Jabil dissents which cited specific attendance/time-commitment failures absent for Olsen."
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline ground for opposition is met: Olsen is independent, meets 75% attendance, holds only 2 other boards (within the 3-board limit for non-executives), and committee/gender-diversity thresholds are satisfied. The other seats' points reinforce rather than contradict this; nothing in the facts triggers a \"will not support\" clause."
     },
     {
      "vote": "with",
      "confidence": 82,
-     "quote": "Each of our directors attended at least 75% of the total number of meetings of the Board of Directors and the committees on which they served during fiscal 2025.",
-     "argument": "All three other seats agree, and the record supports them: attendance \u226575% for every director, Olsen is independent, sits on only 2 other boards, and the board meets gender/independence thresholds. No precedent dissent ground (attendance failures as in Cabot/Jabil/Warner Music, or diversity gaps as in MACOM) applies here. Nothing raised against this view changes the analysis."
+     "quote": "Keysight Technologies, Inc.: Elect Director Satish C. Dhanasekaran. Board said For, NBIM voted For.",
+     "argument": "No new facts raised against the other seats. Olsen matches routine \"For\" precedents (Keysight, Starbucks, TD SYNNEX) with no attendance, overboarding, or independence red flags\u2014unlike dissent cases (Cabot, Warner Music, Jabil) which cited specific documented time-commitment failures absent here."
     },
     {
      "vote": "with",
      "confidence": 85,
-     "quote": "Each of our directors attended at least 75% of the total number of meetings of the Board of Directors and the committees on which they served during fiscal 2025.",
-     "argument": "Olsen is an independent director with relevant cloud/tech industry expertise, serves on only two other public boards (within limits), and meets the 75% attendance bar applicable to all directors. The board satisfies independence and gender-diversity thresholds. No disclosed misconduct, pay, or governance failures are tied to her. No stated NBIM ground for withholding applies."
+     "quote": "Each of our directors is in compliance with our overboarding limitations contained in our Principles of Corporate Governance.",
+     "argument": "All three seats independently find no disclosed failure: Olsen is independent, chairs Compensation Committee, within overboarding limits (2 boards), and meets attendance norms. No seat identified a governance red flag unique to her. Consensus across rulebook, precedent, and company facts supports backing the board here."
     }
    ],
-   "question": ""
+   "question": "",
+   "failures": 0
   },
   {
    "case_id": "CIEN-2026-03-26-1b",
@@ -117,29 +121,33 @@
    "trusted": [
     true,
     true,
+    true,
+    true,
+    true,
     true
    ],
    "answers": [
     {
      "vote": "with",
      "confidence": 85,
-     "quote": "Our starting point when deciding how to vote is to support the board.",
-     "argument": "No applicable \"will not support\" trigger is disclosed for Puma: she's independent, within overboarding limits (3 boards), met 75% attendance, and no committee-independence or governance-failure facts exist. All three seats converge on this; no counter-fact surfaced. Default deference to the board applies."
+     "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles to fulfil effectively his or her responsibilities",
+     "argument": "All three seats converge on no guideline breach: time-commitment, independence, committee, and accountability tests are each satisfied (3 other boards, \u226575% attendance, independent, audit financial expert). No counter-fact surfaces. The only \"should\" preferences (industry expertise, diversity) are satisfied too, and none are phrased as hard \"will not support\" bars here."
     },
     {
      "vote": "with",
      "confidence": 80,
-     "quote": "2026-03-19, Keysight Technologies, Inc.: Elect Director Satish C. Dhanasekaran. Board said For, NBIM voted For.",
-     "argument": "All three seats agree Puma meets attendance, overboarding, and independence criteria\u2014no disclosed trigger for dissent. Precedent of routine \"for\" votes (TD SYNNEX, Starbucks, Arrowhead, Keysight) for compliant nominees supports this; no fact resembles Cabot/Jabil/MACOM-type failures (attendance/diversity). Nothing raised against me changes this."
+     "quote": "2026-03-25, TD SYNNEX Corporation: Elect Director Ann Vezina. Board said For, NBIM voted For.",
+     "argument": "No other seat found a conflicting fact. Puma meets all stated thresholds: independent, \u226575% attendance, 3 other boards (within overboarding limits), audit committee expert. This matches routine \"for\" precedents like TD SYNNEX/Starbucks rather than the attendance- or overcommitment-triggered dissents (Cabot, Warner Music, Jabil). No guideline or precedent supports opposing."
     },
     {
      "vote": "with",
      "confidence": 85,
-     "quote": "Each of Mr. Claflin, Ms. Fitt, Mr. Kumar, and Ms. Puma is an \"audit committee financial expert\" as defined in Item 407(d)(5) of Regulation S-K",
-     "argument": "No disclosed ground for opposition applies to Puma: she's independent, an audit committee financial expert, within overboarding limits (3 boards), and attendance met the 75% bar. The other seats' review confirms no conflict, attendance, or committee-independence issue exists. Default to supporting the board's nominee."
+     "quote": "Each of Mr. Claflin, Ms. Fitt, Mr. Kumar, and Ms. Puma is an \"audit committee financial expert\" as defined in Item 407(d)(5) of Regulation S-K of the Exchange Act",
+     "argument": "All three seats converge and I see no contrary fact. Puma meets attendance (\u226575%), overboarding (3 boards), independence, and audit-committee-expert criteria; no accountability or conduct red flags appear in the proxy. This matches NBIM's default deference to the board absent a specific triggered guideline."
     }
    ],
-   "question": ""
+   "question": "",
+   "failures": 0
   },
   {
    "case_id": "CIEN-2026-03-26-1c",
@@ -157,29 +165,33 @@
    "trusted": [
     true,
     true,
+    true,
+    true,
+    true,
     true
    ],
    "answers": [
     {
      "vote": "with",
      "confidence": 80,
-     "quote": "We will not support the election of an executive director who is a member of the remuneration committee.",
-     "argument": "All three seats converge on the same facts: Smith is CEO but not Chair (Fitt is independent Chair since 2025), sits on no audit/remuneration committee, meets the 75% attendance bar, and isn't overboarded (one other board). None of NBIM's enumerated \"will not support\" triggers for executive directors apply. No contrary fact raised changes this."
+     "quote": "We may not support the election of a chairperson who is also the CEO of the company.",
+     "argument": "All three seats converge, and no fact cited contradicts my read. Smith is CEO but not Chair; Fitt holds an independent Chair role, the board is 8-of-9 independent, and no attendance/overboarding breach is disclosed for Smith. The sole counter-consideration\u2014his management status\u2014doesn't itself trigger any \"will not support\" guideline absent a combined CEO/Chair role or committee conflict."
     },
     {
      "vote": "with",
-     "confidence": 78,
-     "quote": "Board: 11 | 8 | 8 | 5",
-     "argument": "No cited precedent dissent (Cabot, Warner Music, Jabil) involved an executive director in a role like Smith's; all centered on attendance/overboarding of non-executive chairs. Smith has separated chair/CEO roles, no disclosed attendance or committee-conflict issues, mirroring the \"for\" precedents (TD SYNNEX, Starbucks, Keysight). No fact here triggers a withhold ground."
+     "confidence": 75,
+     "quote": "Starbucks Corporation: Elect Director Richard E. Allison, Jr.. Board said For, NBIM voted For.",
+     "argument": "All three seats converge, and no past-vote precedent shows NBIM opposing a long-tenured CEO-director absent attendance, overboarding, or chair/CEO-merger red flags. The Starbucks precedent (routine support of a CEO-type director nominee) fits closer than any dissent example, none of which involve executive directors at all\u2014they concern attendance/time-commitment or diversity issues inapplicable to Smith."
     },
     {
      "vote": "with",
-     "confidence": 82,
-     "quote": "Each of our directors attended at least 75% of the total number of meetings of the Board of Directors and the committees on which they served during fiscal 2025.",
-     "argument": "Smith is CEO, not Chair (Fitt is independent Chair); he sits on no audit/comp committees; attendance and overboarding limits are met. No disclosed governance, financial, or sustainability failure triggers any NBIM \"will not support\" ground for his election."
+     "confidence": 85,
+     "quote": "Although the Board of Directors does not have a formal policy on separation of the roles of CEO and Chair, Ciena has kept these positions separate since 2001.",
+     "argument": "No counter-evidence emerged; all three independent reviews converge. Smith is CEO but not Chair, board is 8-of-9 independent, no attendance/overboarding flags, and separation maintained since 2001. This is a routine CEO-director election with safeguards intact, matching NBIM's pattern of supporting such elections absent specific red flags."
     }
    ],
-   "question": ""
+   "question": "",
+   "failures": 0
   },
   {
    "case_id": "CIEN-2026-03-26-2",
@@ -197,35 +209,39 @@
    "trusted": [
     true,
     true,
+    true,
+    true,
+    true,
     true
    ],
    "answers": [
     {
      "vote": "with",
-     "confidence": 93,
+     "confidence": 92,
      "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
-     "argument": "All three seats converge on the same correct test: the 50% non-audit-fee threshold, which is clearly not met (15.4% and 11.3% in FY2024/2025). No seat raised a disclosure gap, unexplained auditor switch, or adverse opinion that would trigger a different guideline. I see no overlooked fact or rule, so there is no genuine basis to dissent from this unanimous, well-supported view."
+     "argument": "No seat found any disqualifying fact: non-audit fees (~$602k of $5.3M, ~11%) are far below the 50% threshold in two consecutive years, no undisclosed auditor name, and no unexplained replacement. All three independent grounds for withholding support are unmet, consistent with last year's identical For vote at Ciena."
     },
     {
      "vote": "with",
      "confidence": 92,
      "quote": "2025-03-27, Ciena Corporation: Ratify PricewaterhouseCoopers LLP as Auditors. Board said For, NBIM voted For.",
-     "argument": "No seat surfaced a fact that distinguishes this year from last year's identical Ciena PwC ratification, which NBIM supported. Non-audit fees remain well under 50%, no disclosure gaps or unexplained auditor change appear, and this matches NBIM's near-universal pattern of backing PwC ratifications across large US companies this cycle."
+     "argument": "No dissent found anywhere near this fact pattern. Same auditor ratified at Ciena last year unanimously, and across every 2026 PwC-ratification precedent shown. Other seats' points reinforce rather than contradict this; nothing here suggests fee thresholds or disclosure gaps that would trigger NBIM's rare dissent."
     },
     {
      "vote": "with",
      "confidence": 91,
-     "quote": "Audit Fees | $ | 4,484,000 | $ | 4,705,026",
-     "argument": "All seats converge: non-audit fees (tax+other) are ~11-15% of total, far under the 50% two-year threshold, auditor name is disclosed, no unexplained replacement or adverse opinion appears. No seat identified a countervailing fact I missed. Consistent with NBIM's own prior For vote at Ciena and across the sector this cycle."
+     "quote": "Fee Category | Fiscal 2024 | Fiscal 2025 Audit Fees | $ | 4,484,000 | $ | 4,705,026",
+     "argument": "All seats agree the facts favor ratification: non-audit fees ($602k) are far under the 50% threshold against $5.3M total fees, with no disclosed independence or replacement issues, and NBIM approved this same auditor at Ciena last year. No seat found a contrary fact, so the consistent conclusion holds."
     }
    ],
-   "question": ""
+   "question": "",
+   "failures": 0
   },
   {
    "case_id": "CIEN-2026-03-26-3",
    "method": "board",
    "first": [
-    "with",
+    "against",
     "with",
     "with"
    ],
@@ -237,29 +253,33 @@
    "trusted": [
     true,
     true,
+    true,
+    true,
+    true,
     true
    ],
    "answers": [
     {
      "vote": "with",
-     "confidence": 80,
-     "quote": "We will not support a remuneration policy or report where there is clear misalignment between remuneration and long-term value creation.",
-     "argument": "No \"will not support\" trigger applies: pay (170-200% of target) tracked strong, disclosed performance metrics (TSR, EPS, revenue), prior say-on-pay got 94% support, and severance/pension terms are standard double-trigger with no flagged excessivness. The other seats' points reinforce rather than contradict this; nothing suggests misalignment with long-term value creation or undisclosed terms."
+     "confidence": 62,
+     "quote": "A substantial proportion of annual remuneration should be provided as shares that are locked in for five to ten years, regardless of resignation or retirement.",
+     "argument": "The precedent seat's point is decisive: NBIM voted \"For\" on this exact company last year with the same RSU/PSU/MSU vesting structure (4/2/3 years), showing the 5-10 year lock-in \"should\" preference alone doesn't trigger dissent here. The Against votes elsewhere likely involved additional concerns (pensions, severance) not evidenced for Ciena. No new facts distinguish this year's structure from last year's approved one."
     },
     {
      "vote": "with",
-     "confidence": 80,
+     "confidence": 68,
      "quote": "2025-03-27, Ciena Corporation: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted For.",
-     "argument": "Ciena's own 2025 precedent is the closest match: identical say-on-pay structure received NBIM's \"For\" vote and ~94% shareholder support. This year's pay outcomes (170-200% of target) remain tied to strong, disclosed performance metrics, with no new red flags (pension, severance, or low prior support) distinguishing 2026 from 2025. All three seats converge; no dissenting fact emerged."
+     "argument": "Rulebook's 5-10 year lock-in point is real, but that same guideline existed last year too, with Ciena's RSU/PSU/MSU structure essentially unchanged (4yr/2yr/3yr vesting). NBIM still voted For in 2025. Since the company-specific vesting mechanics are the same and no new red flag (pension, golden parachute) is shown here, precedent outweighs a generic guideline match."
     },
     {
      "vote": "with",
-     "confidence": 82,
+     "confidence": 68,
      "quote": "Ciena's TSR outperformed the TSR of the S&P North American Technology-Multimedia Networking Index by 119.21%",
-     "argument": "Pay outcomes are clearly performance-linked (170% cash, 187% PSU, 200% MSU driven by TSR outperformance), prior say-on-pay got 94% support, and no documented NBIM trigger (excessive pension, golden parachute, misalignment, low prior support) applies. The CFO sign-on was disclosed and market-based. No seat identified a disqualifying fact, so I retain my original assessment."
+     "argument": "The lock-in guideline is a stated preference, not a \"will not support\" rule, and NBIM already voted For at Ciena last year on an equivalent multi-year vesting structure (RSU/PSU/MSU mix) with no new red flags. Strong pay-for-performance outcomes (187%/200% payouts tied to real overachievement) and double-trigger severance reinforce that the board's recommendation merits continued support absent a changed structure."
     }
    ],
-   "question": ""
+   "question": "",
+   "failures": 0
   }
  ],
  "left_out": []

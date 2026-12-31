@@ -1,0 +1,996 @@
+{
+ "model": "claude-sonnet-5",
+ "meeting": {
+  "id": "2060168",
+  "company": "PepsiCo, Inc.",
+  "ticker": "PEP",
+  "date": "2026-05-06",
+  "type": "Annual",
+  "country": "United States"
+ },
+ "resolutions": [
+  {
+   "meeting_id": "2060168",
+   "number": "1a",
+   "title": "Elect Director Jennifer Bailey",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "1b",
+   "title": "Elect Director Cesar Conde",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "1c",
+   "title": "Elect Director Ian Cook",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "1d",
+   "title": "Elect Director Edith W. Cooper",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "1e",
+   "title": "Elect Director Susan M. Diamond",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "1f",
+   "title": "Elect Director Dina Dublon",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "1g",
+   "title": "Elect Director Michelle Gass",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "1h",
+   "title": "Elect Director David W. Gibbs",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "1i",
+   "title": "Elect Director Ramon L. Laguarta",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "1j",
+   "title": "Elect Director Dave J. Lewis",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "1k",
+   "title": "Elect Director Robert C. Pohlad",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "1l",
+   "title": "Elect Director Daniel Vasella",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "1m",
+   "title": "Elect Director Alberto Weisser",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "2",
+   "title": "Ratify KPMG LLP as Auditors",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "3",
+   "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "Against",
+   "reason": "The board is responsible for attracting the right CEO and setting appropriate remuneration. A substantial proportion of annual remuneration should be provided as shares that are locked in for five to ten years, regardless of resignation or retirement. The board should provide transparency on total remuneration to avoid unacceptable outcomes. The board should ensure that all benefits have a clear business rationale. Pensionable income should constitute a minor part of total remuneration.",
+   "guidelines": [
+    "CEO remuneration"
+   ]
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "4",
+   "title": "Require Independent Board Chair",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "For",
+   "reason": "The board should exercise objective judgement on corporate affairs and be able to make decisions independently of management. The board must establish clear mechanisms to ensure effective oversight. We believe shareholders are best served when the chairperson and CEO roles are held by different individuals.",
+   "guidelines": [
+    "Separation of chairperson and CEO"
+   ]
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "5",
+   "title": "Report on Effectiveness of Human Rights Policies and Oversight",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "For",
+   "reason": "The board should account for material sustainability risks facing the company, and the broader environmental and social consequences of its operations and products. Sustainability disclosures should be aligned with applicable global reporting standards and frameworks to support investors in their analysis of risks and opportunities. Where a company\u2019s disclosure does not meet our needs as a financial investor, we will consider supporting a well-founded shareholder proposal calling for reasonable disclosure. We will not support a shareholder proposal that appears to impose a strategy or prescribe detailed methods, unrealistic timeframes or targets for implementation.",
+   "guidelines": [
+    "Corporate sustainability reporting"
+   ]
+  },
+  {
+   "meeting_id": "2060168",
+   "number": "6",
+   "title": "Report on Animal Welfare in Supply Chain",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk. We assess companies against our public expectations on environmental and social issues. We may consider direction of travel and pace of change as part of our assessments.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "case_id": "PEP-2026-05-06-1a",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline trigger is met: Bailey is independent, serves on Audit (not chair/exec conflict), and proxy confirms no director fell below 75% attendance. No over-boarding or disclosure issue is flagged. This matches NBIM's own stated thresholds for withholding support, none of which apply here."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2024-05-01, PepsiCo, Inc.: Elect Director Jennifer Bailey. Board said For, NBIM voted For.",
+     "argument": "Same director, same company, two consecutive prior \"For\" votes by NBIM (2024, 2025) with no changed facts disclosed this year regarding attendance, independence, or committee conflicts. The other seats' points about attendance disclosure and committee role don't introduce new adverse facts that would break this consistent precedent."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "In fiscal year 2025, no incumbent director attended fewer than 75% of the total number of Board and applicable Committee meetings.",
+     "argument": "All three independent seats converge: Bailey is disclosed as independent, Audit Committee member (not chair, no exec-committee conflict), with no attendance shortfall disclosed company-wide, and identical facts supported NBIM \"For\" votes in 2024 and 2025. No seat identified a new adverse fact (independence loss, attendance, conflict) that would change the analysis this year."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-1b",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline condition for withholding is triggered: Conde is listed as independent, attendance across the board met the 75% threshold, and he's not overboarded (two other boards). The chairperson/CEO separation guideline doesn't target him since he's not the combined Chair/CEO. The other seats' points don't surface any rule violation I missed."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-05-07, PepsiCo, Inc.: Elect Director Cesar Conde. Board said For, NBIM voted For.",
+     "argument": "NBIM voted For Conde at PepsiCo in both 2024 and 2025 under identical circumstances. No attendance, overboarding, or misconduct issues are disclosed here, and his added Presiding Director role (replacing an independent incumbent) only reinforces independent oversight. No facts distinguish this year from the established precedent."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "the independent directors in February 2026 elected Cesar Conde to serve as the next Presiding Director, effective May 6, 2026",
+     "argument": "No new adverse facts distinguish 2026 from 2024-25, when NBIM voted For this identical election. Conde is independent, chairs Compensation, sits on NCG, and is now ascending to Presiding Director\u2014strengthening independent oversight of the combined Chair/CEO role. No disclosed attendance, overboarding, or conflict issues."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-1c",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "We will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles",
+     "argument": "No stated guideline condition is triggered: Cook is independent, sits only on NCG (not audit/remuneration), attendance meets the 75% threshold, and his other directorships are non-profit only\u2014no overboarding under the five-board/two-chair test. The other seats' facts confirm this; nothing changes my assessment."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2025-05-07, PepsiCo, Inc.: Elect Director Ian Cook. Board said For, NBIM voted For.",
+     "argument": "NBIM voted For on Cook at PepsiCo in both 2024 and 2025 under essentially identical facts (independent director, NCG committee only, no attendance issues). Cook is now transitioning out as Presiding Director in an orderly, disclosed process\u2014no new adverse fact like the recurring Laguarta chair/CEO conflict. Precedent strongly supports continued support; no seat identified a changed fact warranting departure."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "Ian Cook has served as the Presiding Director of the Board since 2013",
+     "argument": "All three seats agree: Cook is independent, sits only on NCG committee, attendance is fine, and NBIM supported him identically in 2024 and 2025. The disclosed succession to Conde as Presiding Director is orderly, not a red flag. No guideline trigger (independence, attendance, overboarding, committee conflict) applies, unlike the separate Laguarta Chair/CEO issue which is a distinct resolution."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-1d",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "A majority of shareholder-elected board members in a non-controlled company should be independent of management, dominant shareholders and related third parties.",
+     "argument": "No guideline ground for withholding is met: Cooper is independent, not combining chair/CEO, no attendance or audit-independence issue disclosed. Her move off Audit onto Compensation chair raises no stated concern (she's not executive). Company seat's and Precedent seat's points reinforce rather than contradict this; no new fact changes the analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-05-07, PepsiCo, Inc.: Elect Director Edith W. Cooper. Board said For, NBIM voted For.",
+     "argument": "Direct two-year precedent at this exact company: NBIM voted For Cooper in 2024 and 2025 alongside the board, while simultaneously voting against Laguarta on separate chair/CEO grounds\u2014showing NBIM differentiates by director. Nothing here (attendance, conduct, committee shift to Audit/Compensation) resembles the fact patterns triggering withholds elsewhere."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "she possesses a strong financial background through over 30 years of experience in management and sales leadership at leading organizations across the financial services industry",
+     "argument": "No seat identified an attendance, independence, or conduct issue for Cooper, and NBIM supported her identical nomination in both 2024 and 2025. Her expanded role chairing Compensation reflects board confidence, not a red flag. The strongest counter\u2014generic board-leadership concerns\u2014attaches to Laguarta, not Cooper, as prior votes confirm."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-1e",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "We will not support the election of any non-independent director if the audit committee does not have at least 50 percent independent members.",
+     "argument": "No guideline condition for withholding is met: Diamond is independent, chairs Audit (majority-independent), isn't overboarded, and has no disclosed attendance or conduct issues. The other seats' points (precedent, expertise) reinforce rather than contradict this; nothing raises a rulebook trigger."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "2024-05-01, PepsiCo, Inc.: Elect Director Susan M. Diamond. Board said For, NBIM voted For.",
+     "argument": "Direct, unambiguous precedent: NBIM voted For Diamond's PepsiCo election in both 2024 and 2025 with identical facts (independent director, audit chair). No seat identified any new concern (attendance, overboarding, conduct) that would distinguish this year's election from prior ones, so precedent dominates."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Financial Expertise and Independence The Board of Directors has determined that Segun Agbaje, Susan M. Diamond and Alberto Weisser satisfy the criteria adopted by the SEC to serve as \"audit committee financial experts\"",
+     "argument": "All disclosed facts support Diamond: independent director, Audit Committee Chair, designated financial expert, no attendance or conflict issues, and two prior NBIM \"For\" votes on identical facts. No seat identified any new concern or triggered guideline. The strongest counter-point would be board-leadership structure (Chair/CEO combined), but NBIM's own pattern targets Laguarta for that, not Diamond."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-1f",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles to fulfil effectively his or her responsibilities at the company",
+     "argument": "No guideline condition is met: Dublon is independent, attendance is not flagged below 75%, and she holds only one outside public directorship (T. Rowe Price), far under the five-board/two-chair overcommitment threshold. Facts are unchanged from 2024/2025 when NBIM voted For."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-05-07, PepsiCo, Inc.: Elect Director Dina Dublon. Board said For, NBIM voted For.",
+     "argument": "All three seats agree: NBIM voted For Dublon in both 2024 and 2025 under the same independence, committee, and board-count facts, and no new attendance or overboarding issue is disclosed for 2026. No seat found a changed fact triggering dissent, so I retain my precedent-based vote."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Ms. Dublon brings to our Board of Directors deep expertise in financial, accounting, strategic and banking matters and capital markets operations",
+     "argument": "All three seats converge, and I agree: Dublon is independent, serves on Compensation and SPP committees with no disclosed attendance or overboarding issues, and NBIM approved her identical election in 2024 and 2025. Nothing in the proxy signals changed facts warranting a different outcome this year."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-1g",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "At a company in developed markets, we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles to fulfil effectively his or her responsibilities at the company.",
+     "argument": "No guideline threshold is triggered: Gass holds only one other board (Levi Strauss, as CEO), is deemed independent, and no attendance/conflict issues are disclosed. The other seats' points reinforce this; nothing rebuts it. Direct precedent (For in 2024/2025) with unchanged facts confirms the outcome under NBIM's time-commitment and independence guidelines."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2024-05-01, PepsiCo, Inc.: Elect Director Michelle Gass. Board said For, NBIM voted For.",
+     "argument": "All three seats converge, and rightly so: NBIM's own record shows consecutive \"For\" votes on Gass in 2025 and 2024, with no attendance/conflict issue raised here. The only PepsiCo dissent on record targets Laguarta's chair/CEO combination specifically, not Gass. Nothing in the other seats' points undermines this direct, repeated precedent."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Michelle Gass Director Since: 2019 Age: 58 | Independent Committee Memberships: \u25a0 Sustainability and Public Policy CHAIR",
+     "argument": "All seats converge: Gass is independent, chairs the Sustainability Committee, no disclosed attendance/overboarding/conflict issues, and NBIM supported her election identically in 2024 and 2025 with no change in circumstances. No guideline trigger (independence, time commitment, committee conflict) is met. The board's proposal is well-supported by facts in the proxy."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-1h",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "Our starting point when deciding how to vote is to support the board.",
+     "argument": "No guideline condition against Gibbs is triggered: he's a new nominee affirmatively found independent, with no disclosed attendance, overboarding, or audit-committee-executive conflicts (he joins Audit Committee as non-executive). The other seats' points reinforce rather than contradict this; nothing changes my view."
+    },
+    {
+     "vote": "with",
+     "confidence": 70,
+     "quote": "2026-05-05, Oshkosh Corporation: Elect Director Keith J. Allman. Board said For, NBIM voted For.",
+     "argument": "No precedent shows NBIM opposing a new director nominee absent a specific trigger (attendance, overboarding, chair/CEO combo). PepsiCo's own history shows NBIM distinguishing Laguarta (chair/CEO conflict) from other nominees it supported. Gibbs, a new independent director with no disclosed issues, fits the routine \"for\" pattern seen at Charles River, Fortune Brands, Omnicom and Oshkosh, not the Laguarta dissent pattern."
+    },
+    {
+     "vote": "with",
+     "confidence": 75,
+     "quote": "Consistent with these considerations, the Board of Directors\nhas affirmatively determined that all of our non-management director nominees, who are listed below, are independent within the\nmeaning of the SEC and Nasdaq rules.",
+     "argument": "All three seats independently converge: Gibbs is a new nominee, affirmatively deemed independent, with no disclosed attendance, overboarding, or conflict issues\u2014the only facts NBIM's guidelines condition dissent on. No red flag like Laguarta's chair/CEO combination applies to him specifically. Nothing in the proxy undercuts this."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-1i",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "against"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 85,
+     "quote": "We may not support the election of a chairperson who is also the CEO of the company.",
+     "argument": "All three seats align, and I find no fact that undermines this. The combined chair/CEO structure persists unchanged from 2024-2025 when NBIM voted against on identical grounds. The Company seat's Presiding Director point doesn't meet NBIM's stated bar, which disfavors the combination itself, not just inadequate mitigation\u2014no founder exception applies here."
+    },
+    {
+     "vote": "against",
+     "confidence": 85,
+     "quote": "The roles of chairperson and CEO should not be held by the same individual. Where a company founder combines both roles, we may support this for a limited period",
+     "argument": "NBIM voted Against Laguarta's election in 2024 and 2025 for identical combined Chair/CEO reasons. No facts have changed this year\u2014same structure, same rationale. The Company seat's point about Conde's new Presiding Director role doesn't alter this, since Ian Cook held that exact mitigating role in 2024-2025 too, and NBIM still voted Against both times."
+    },
+    {
+     "vote": "against",
+     "confidence": 80,
+     "quote": "the independent members of the Board elected Cesar Conde as the new Presiding Director, effective following the 2026 Annual Meeting",
+     "argument": "Safeguards like the Presiding Director existed in prior years too, yet NBIM still opposed Laguarta in 2024 and 2025 on identical chair/CEO combination grounds. Nothing here\u2014Conde's election, independent committees\u2014represents a structural change from those years. Without a founder exception or new facts, consistency with stated guidelines and unbroken precedent outweighs the unchanged mitigations."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-1j",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No stated NBIM guideline condition for withholding (independence, attendance, overboarding, conflicts) is triggered by Lewis's disclosed record. The other seats' points (precedent, industry expertise) reinforce rather than contradict this; nothing in the guidelines text changes my reading, so I maintain support."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2024-05-01, PepsiCo, Inc.: Elect Director Dave J. Lewis. Board said For, NBIM voted For.",
+     "argument": "All three seats converge, and none surfaced facts contradicting direct precedent: NBIM voted \"For\" Lewis in both 2024 and 2025 under identical facts (same committee seat, same CEO-of-another-company status). No new attendance, overboarding, or conduct issue is disclosed for 2026. Repeated identical outcomes is the strongest predictor here."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "Sir Dave brings to our Board of Directors a wealth of international consumer experience and expertise in business strategy, brand management and customer development through his significant experience over three decades",
+     "argument": "No seat found facts suggesting withholding support: Lewis remains independent, brings direct relevant consumer/retail experience, serves actively on Sustainability Committee, and NBIM has twice backed his election under identical circumstances, even while opposing Laguarta on chair/CEO grounds. Nothing here implicates Lewis personally."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-1k",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 83,
+     "quote": "At a large- or mid-cap company in developed markets, we will not support the election of any non-executive, non-independent director if the board does not have at least 50 percent independent members.",
+     "argument": "No guideline condition against Pohlad is triggered: board is 12/13 independent (exceeds 50% threshold), related-party ties were reviewed and found not to impair independence, no attendance/overboarding/misconduct flagged for him. The Company seat's point on related-party disclosure doesn't change this\u2014disclosure was adequate, not insufficient."
+    },
+    {
+     "vote": "with",
+     "confidence": 86,
+     "quote": "Elect Director Robert C. Pohlad. Board said For, NBIM voted For.",
+     "argument": "Direct, repeated precedent: NBIM supported Pohlad in both 2024 and 2025 despite the same related-party disclosures and combined chair/CEO structure at PepsiCo. Unlike Laguarta, no NBIM guideline has ever been triggered against Pohlad personally. No new adverse fact (attendance, overboarding, misconduct) appears here, so the two-year pattern should hold."
+    },
+    {
+     "vote": "with",
+     "confidence": 83,
+     "quote": "determined that they do not impair Mr. Pohlad's independence or his ability to exercise independent judgment in carrying out the responsibilities of a director",
+     "argument": "All seats converge: Pohlad is deemed independent after board review, chairs Nominating/Governance, board exceeds 50% independence (12/13), and NBIM has twice approved his election with unchanged facts. No attendance, over-boarding, or misconduct evidence appears. No new fact distinguishes this year from 2024-2025 precedent."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-1l",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline condition is triggered: Vasella is independent, not an executive on Audit/Comp committees, attendance meets the 75% threshold, and he's not overboarded. The other seats' facts align with this; nothing rebuts it. Consistent with 2024/2025 precedent, confirming the guideline-based reading holds."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "2024-05-01, PepsiCo, Inc.: Elect Director Daniel Vasella. Board said For, NBIM voted For.",
+     "argument": "All three seats align with my prior read: NBIM voted For Vasella in both 2024 and 2025, and no new adverse fact (attendance, overboarding, independence) is disclosed for 2026. No seat found evidence changing this trajectory, so I maintain my vote."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "Daniel Vasella, MD Director Since: 2002 Age: 72 | Independent Committee Memberships: \u25a0 Compensation \u25a0 Nominating and Corporate Governance",
+     "argument": "No new adverse fact appears: Vasella is affirmed independent, has no disclosed attendance or overboarding issue, and NBIM approved his election in 2024 and 2025 under the same board/committee circumstances. The other seats' points about independence and precedent are correct and unrebutted; nothing in this proxy changes the calculus."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-1m",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of an executive director who is a member of the audit committee.",
+     "argument": "The controlling guideline is independence/audit-committee membership: \"We will not support the election of an executive director who is a member of the audit committee\" and audit committee must be majority independent. Weisser is listed as independent, audit committee has 5 of 5 independent members. No attendance, overboarding, or misconduct trigger is evidenced. No seat found a fact overriding this."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-05-07, PepsiCo, Inc.: Elect Director Alberto Weisser. Board said For, NBIM voted For.",
+     "argument": "Direct precedent: NBIM voted For Weisser at PepsiCo in both 2025 and 2024. No seat identified any new adverse fact (attendance lapse, overboarding, audit failure) this year that would distinguish this election from that unbroken two-year track record at the same company for the same director."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Mr. Weisser brings to our Board of Directors his extensive experience with and keen understanding of commodities, gained from his role as former Chairman and Chief Executive Officer of Bunge Limited",
+     "argument": "No guideline trigger (independence, attendance, overboarding, audit-opinion concern) is evidenced, and identical director was approved by NBIM at this same company in 2024 and 2025 with no changed facts. His added Sustainability Committee role and continued audit-expert status support continuity, not entrenchment."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-2",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+     "argument": "All three seats align and I agree: the non-audit-fee guideline is the operative test, and fees here (tax $409K/$152K vs audit $31.7M/$29.3M) are nowhere near the 50% threshold in either year. No counter-fact raised (undisclosed name, unexplained replacement, adverse opinion) applies. The consistent PepsiCo history reinforces this reading rather than contradicting it."
+    },
+    {
+     "vote": "with",
+     "confidence": 93,
+     "quote": "2024-05-01, PepsiCo, Inc.: Ratify KPMG LLP as Auditors. Board said For, NBIM voted For.",
+     "argument": "All three seats converge, and the facts match: identical PepsiCo/KPMG ratification was voted For in 2025 and 2024, with no new concern raised. No seat found a fee, independence, or disclosure issue distinguishing this year. No basis to change course."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "The Audit Committee concurred with KPMG's conclusion that they are independent from PepsiCo and its management.",
+     "argument": "No seat found facts shifting the analysis: non-audit fees remain minimal relative to total fees, independence was confirmed, and this mirrors NBIM's identical For votes on PepsiCo/KPMG in 2025 and 2024. The 50% non-audit fee threshold is clearly not met, and no disclosed irregularities exist."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-3",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "against"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 78,
+     "quote": "A substantial proportion of annual remuneration should be provided as shares that are locked in for five to ten years, regardless of resignation or retirement.",
+     "argument": "PepsiCo's PSUs vest after three years with pro-rata/full vesting upon retirement (Passage 16), not locked in five-to-ten years regardless of resignation or retirement as the guideline requires. This unchanged structure drove NBIM's against votes in 2024 and 2025 on this identical resolution. Nothing in the 2026 proxy shows this vesting/holding design was altered, so the guideline's condition is still unmet."
+    },
+    {
+     "vote": "against",
+     "confidence": 75,
+     "quote": "2024-05-01, PepsiCo, Inc.: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted Against.",
+     "argument": "All three seats converge, and precedent is clear: NBIM voted Against this identical PepsiCo resolution in both 2024 and 2025 on structural grounds (vesting/pension). The 2026 proxy shows the same features persisting (e.g., retirement-based pro-rata/full vesting of PSUs, pension-linked CAP adjustments) with no indication PepsiCo altered these structures, so the two-year dissent pattern remains the best predictor."
+    },
+    {
+     "vote": "against",
+     "confidence": 68,
+     "quote": "Each of the PSU awards listed in the table vests three years after the grant date",
+     "argument": "PSUs/RSUs vest at 3 years (not 5-10) and vest pro-rata/fully on retirement\u2014unchanged from 2024/2025 when NBIM voted against identically. Clawbacks and ownership requirements, while genuine, don't address the specific vesting-period and retirement-acceleration structure that triggered prior dissent; no proxy evidence shows this design changed."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-4",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "with"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 78,
+     "quote": "We will support a proposal to separate the roles of chairperson and CEO.",
+     "argument": "The guideline is unconditional: NBIM \"will support\" separation proposals regardless of a Presiding Director's powers. The Company seat's point about robust Presiding Director duties and past shareholder rejection doesn't satisfy this stated rule\u2014NBIM's own guideline doesn't carve out an exception for strong lead-director structures, only a weaker \"should\" preference for board flexibility elsewhere."
+    },
+    {
+     "vote": "against",
+     "confidence": 78,
+     "quote": "2026-05-04, Bank of America Corporation: Require Independent Board Chair. Board said Against, NBIM voted For.",
+     "argument": "The Company seat notes PepsiCo shareholders rejected this same proposal 75%/69%/75% in 2019/2022/2023, but the record doesn't reveal how NBIM itself voted those years\u2014that gap doesn't offset the directly on-point, very recent pattern of NBIM voting For identical \"Require Independent Board Chair\" proposals at BMS, Carvana, Dominion and BofA just before this meeting, all against board recommendation."
+    },
+    {
+     "vote": "against",
+     "confidence": 68,
+     "quote": "The Presiding Director has clearly defined and robust responsibilities, which include:",
+     "argument": "The presiding-director safeguard is real, but NBIM's own very recent votes (BMS, Carvana, Dominion, BofA, all within days of this meeting) show it no longer treats a strong lead/presiding director as sufficient to excuse a combined Chair/CEO\u2014it voted For separation at all four despite similar structures. That consistent, contemporaneous pattern outweighs PepsiCo's historical shareholder-rejection record, which reflects broader investor sentiment, not NBIM's own stance."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-5",
+   "method": "board",
+   "first": [
+    "with",
+    "against",
+    "against"
+   ],
+   "final": [
+    "against",
+    "with",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 56,
+     "quote": "Where a company\u2019s disclosure does not meet our needs as a financial investor, we will consider supporting a well-founded shareholder proposal calling for reasonable disclosure.",
+     "argument": "The Rulebook seat's \"no significant gaps\" cases (Microsoft, Merck, Mastercard) lacked specific documented incidents. Here, PepsiCo admits franchisee oversight is a \"new assessment process,\" and the proxy shows no evidence of remediation at Varun Beverages (90% of India sales) despite documented 2025 court-confirmed abuses. That is a concrete, named gap in oversight of a material relationship, meeting the bar for supporting disclosure."
+    },
+    {
+     "vote": "with",
+     "confidence": 58,
+     "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "The closest precedent match is structural: broad \"report on human rights effectiveness/oversight\" asks at companies with extensive existing policies (Microsoft, Merck, Mastercard, Nike) all got Against votes. PepsiCo's ask mirrors that structure and its disclosure (Human Rights Policy, SCoC, Modern Slavery Statement, due diligence/audits) parallels those companies more than the \"For\" cases, which involved adopting new policies or narrow, discrete risk topics absent here."
+    },
+    {
+     "vote": "against",
+     "confidence": 56,
+     "quote": "Despite its policy commitment, PepsiCo has provided investors no evidence of oversight or remediation across high-risk franchisees, high-risk commodities and regions.",
+     "argument": "Rulebook seat notes PepsiCo's extensive policies, but policies \u2260 closing gaps. The proposal cites named, documented failures\u2014Bombay High Court ruling on Varun Beverages sugarcane workers, Malaysian palm oil abuses, Russia expansion\u2014showing existing disclosure doesn't cover high-risk franchisees/commodities, unlike Merck/Microsoft where no specific gap was shown. This matches the Dollar General/Travelers pattern where NBIM supported disclosure despite existing policies."
+    }
+   ],
+   "question": "Does PepsiCo's current public disclosure (Modern Slavery Statement, SCoC, Human Rights Policy) already specifically address the documented Varun Beverages/India and Malaysian palm oil abuses, or is that gap entirely unaddressed in existing reporting?",
+   "failures": 0
+  },
+  {
+   "case_id": "PEP-2026-05-06-6",
+   "method": "board",
+   "first": [
+    "with",
+    "against",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 62,
+     "quote": "We will not support a proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "The decisive test is whether PepsiCo has \"significant gaps in their management or reporting\" of animal welfare risk. Unlike Darden (where no comparable remediation was shown), PepsiCo has a Five Freedoms policy, Supplier Code, grievance mechanism, and already acted on PETA's specific Maharashtra concerns\u2014engaging its bottler, joining CRSI, advising on Bonsucro. No gap is evident."
+    },
+    {
+     "vote": "with",
+     "confidence": 58,
+     "quote": "Report on Reliance on Child Labor in Supply Chain. Board said Against, NBIM voted Against.",
+     "argument": "Darden is distinguishable: there NBIM backed a report on Darden's own direct pork supply chain. Here, the alleged harm sits in a third-party bottler's sugar sourcing that PepsiCo states is \"not within our supply chain,\" while PepsiCo already took remediation steps. That pattern (existing policy + action, no direct control) matches Ford/GM/Citigroup/BofA \"Against\" votes more closely than Darden."
+    },
+    {
+     "vote": "with",
+     "confidence": 58,
+     "quote": "Engaging with key stakeholders with operational and local expertise in the cane sugar value chain to better understand the situation surrounding these concerns",
+     "argument": "Darden parallel is weaker than it looks: there NBIM pushed for disclosure of concrete phase-out targets where PepsiCo already has detailed policies (Five Freedoms), a grievance mechanism, and documented remedial steps despite the sugar not being in its own supply chain. That record shows no significant reporting gap, the operative NBIM test, so I stay with the board."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  }
+ ],
+ "left_out": []
+}

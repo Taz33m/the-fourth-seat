@@ -39,12 +39,14 @@ The AI never opposes a company's board on its own.
 You need [uv](https://docs.astral.sh/uv/) and [Claude Code](https://claude.com/claude-code), signed in.
 
 ```
-uv run board SBUX --saved      # replay a saved meeting, no network needed
-uv run board SBUX 4 --saved    # open one item and read the arguments
-uv run board SBUX              # hold the meeting live
+uv run board LLY --saved       # replay a saved meeting, no network needed
+uv run board LLY 7 --saved     # open one item and read the arguments
+uv run board LLY               # hold the meeting live, in about half a minute
 ```
 
-Inside Claude Code, `/board SBUX` does the same. A live run downloads the proxy statement from the SEC, which asks for a
+Saved meetings: AAPL, CIEN, COST, DIS, JPM, LLY, MCD, NVDA, PEP, SBUX.
+
+Inside Claude Code, `/board LLY` does the same. A live run downloads the proxy statement from the SEC, which asks for a
 contact address: set `SEC_CONTACT` to your email first. It also uses your Claude plan.
 
 ## The test

@@ -1,0 +1,942 @@
+{
+ "model": "claude-sonnet-5",
+ "meeting": {
+  "id": "2064562",
+  "company": "JPMorgan Chase & Co.",
+  "ticker": "JPM",
+  "date": "2026-05-19",
+  "type": "Annual",
+  "country": "United States"
+ },
+ "resolutions": [
+  {
+   "meeting_id": "2064562",
+   "number": "1a",
+   "title": "Elect Director Linda B. Bammann",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "1b",
+   "title": "Elect Director Michele G. Buck",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "1c",
+   "title": "Elect Director Stephen B. Burke",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "1d",
+   "title": "Elect Director Alicia Boler Davis",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "1e",
+   "title": "Elect Director James Dimon",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "1f",
+   "title": "Elect Director Alex Gorsky",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "1g",
+   "title": "Elect Director Mellody Hobson",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "1h",
+   "title": "Elect Director Phebe N. Novakovic",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "1i",
+   "title": "Elect Director Virginia M. Rometty",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "1j",
+   "title": "Elect Director Brad D. Smith",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "1k",
+   "title": "Elect Director Mark A. Weinberger",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "2",
+   "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "3",
+   "title": "Ratify PricewaterhouseCoopers LLP as Auditors",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "4",
+   "title": "Report on Alignment of Security and Resiliency Initiative with Climate-Related Commitments",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk. We assess companies against our public expectations on environmental and social issues. We may consider direction of travel and pace of change as part of our assessments.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "5",
+   "title": "Require Independent Board Chair",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "For",
+   "reason": "The board should exercise objective judgement on corporate affairs and be able to make decisions independently of management. The board must establish clear mechanisms to ensure effective oversight. We believe shareholders are best served when the chairperson and CEO roles are held by different individuals.",
+   "guidelines": [
+    "Separation of chairperson and CEO"
+   ]
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "6",
+   "title": "Report on Alignment of Lobbying Activities with Stated Public Policy Positions",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk. We assess companies against our public expectations on environmental and social issues. We may consider direction of travel and pace of change as part of our assessments.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  },
+  {
+   "meeting_id": "2064562",
+   "number": "7",
+   "title": "Report on Expected Return on Investment of Company's Sustainability Investments",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal that appears to be overly prescriptive in regard to the company\u2019s strategy and/or operations, or that sets unrealistic timeframes, targets or methods for implementation.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "case_id": "JPM-2026-05-19-1a",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline ground for withholding is met: Bammann is confirmed independent, chairs Risk and no conflicting committee memberships, and firm-wide 2025 attendance met the 75% threshold. The other seats' points reinforce this rather than surface a new rule I missed, so I maintain support."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-05-20, JPMorgan Chase & Co.: Elect Director Linda B. Bammann. Board said For, NBIM voted For.",
+     "argument": "NBIM voted For Bammann at JPMorgan in both 2024 and 2025 under identical facts (Risk Committee Chair, independent). No new adverse fact is disclosed this year. The other seats' points about attendance and independence reinforce rather than contradict this precedent, so I maintain my vote with the board."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Each director attended 75% or more of the total meetings of the Board and the committees on which he or she served in 2025",
+     "argument": "Bammann is independent, chairs Risk Committee, met the 75% attendance threshold, and no committee conflict applies. NBIM backed her identically in 2024-2025 with no new concerns disclosed. All three seats align; nothing in the proxy suggests governance failure, overboarding, or risk-oversight breach tied to her specifically."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-1b",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Our starting point when deciding how to vote is to support the board. We participate in electing the board and entrust it with running the company.",
+     "argument": "No guideline condition for withholding support is triggered: Buck is independent, financial expert, no disclosed attendance/overboarding/conduct issues, and no executive-committee conflicts. All three seats converge, confirming the board-support default applies absent a stated breach."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-05-20, JPMorgan Chase & Co.: Elect Director Michele G. Buck. Board said For, NBIM voted For.",
+     "argument": "All three seats agree, and precedent is clean: same director, same company, same board recommendation last year, NBIM voted For with no new adverse facts disclosed this year (attendance, independence, conduct). No seat found a changed circumstance warranting departure."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "The Board has determined each member of the Audit Committee (Michele G. Buck, Alex Gorsky, Phebe N. Novakovic and Mark A. Weinberger) to be an audit committee financial expert in accordance with the definition established by the SEC",
+     "argument": "No disclosed independence, attendance, overboarding, or conduct issues for Buck; she's deemed independent and an audit financial expert. NBIM supported her identically last year with no changed facts. The other seats' points reinforce this; I find no contrary ground in the proxy to justify dissent."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-1c",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No triggering condition is met: Burke is independent, chairs CMDC without being an executive, attendance meets the 75% bar, and tenure/role is unchanged from prior years when NBIM supported him. The other seats confirm no new concern; I find no overlooked fact or rule against support."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "2024-05-21, JPMorgan Chase & Co.: Elect Director Stephen B. Burke. Board said For, NBIM voted For.",
+     "argument": "Precedent confirmed: NBIM voted For Burke in both 2024 and 2025 in this identical role. No new adverse facts (attendance, overboarding, independence) appear in this proxy. The other seats' points reinforce rather than undermine this\u2014consistent facts plus consistent precedent both point the same way."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "Each director attended 75% or more of the total meetings of the Board and the committees on which he or she served in 2025.",
+     "argument": "All three other seats agree, and the facts support them: Burke is independent, meets attendance, holds only one other listed directorship, and NBIM already supported his election in 2024 and 2025 with no changed circumstances. No stated guideline trigger (attendance, overboarding, independence, undisclosed nomination) applies here."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-1d",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No triggering condition is met: Boler Davis is confirmed independent, attendance met the 75% threshold firm-wide, and board diversity exceeds the two-per-gender minimum. All three seats converge; no seat identified a fact suggesting changed circumstances from 2024-2025 when NBIM voted For on this same director."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "2024-05-21, JPMorgan Chase & Co.: Elect Director Alicia Boler Davis. Board said For, NBIM voted For.",
+     "argument": "Direct two-year precedent: NBIM voted For on Boler Davis in both 2025 and 2024 under identical board recommendation. No seat identifies any changed fact (attendance, independence, conduct) that would break this pattern, so the strongest ground remains repetition of NBIM's own prior behavior on this exact director."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "each director attended 75% or more of the total meetings of the Board and the committees on which he or she served in 2025",
+     "argument": "All three seats align: no disclosed independence, attendance, overboarding, or conduct issue attaches to Boler Davis, and NBIM backed her identically in 2024 and 2025 under the same facts. Nothing in the proxy suggests changed circumstances warranting a different outcome this year."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-1e",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "against"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 85,
+     "quote": "We may not support the election of a chairperson who is also the CEO of the company.",
+     "argument": "The decisive rule is separation of chair/CEO. The Company seat's point about the Lead Independent Director and strong results doesn't satisfy NBIM's stated test, which turns on role separation itself, not on mitigants or performance. Dimon remains both Chairman and CEO with only a future-transition policy, matching the facts NBIM already voted against twice."
+    },
+    {
+     "vote": "against",
+     "confidence": 85,
+     "quote": "2025-05-20, JPMorgan Chase & Co.: Elect Director James Dimon. Board said For, NBIM voted Against.",
+     "argument": "NBIM voted Against Dimon's election in 2025 and 2024 on identical combined chair/CEO grounds. The 2026 proxy shows no change\u2014Dimon remains Chairman and CEO. The company's Lead Independent Director structure existed in prior years too and didn't change NBIM's vote then, so it shouldn't now absent a concrete separation date."
+    },
+    {
+     "vote": "against",
+     "confidence": 78,
+     "quote": "We may not support the election of a chairperson who is also the CEO of the company.",
+     "argument": "The Lead Independent Director safeguard and strong financial results don't cure the core issue: Dimon still holds combined Chair/CEO roles, which NBIM's guidelines disfavor absent a founder exception that doesn't apply here. NBIM voted Against identically in 2024 and 2025 with this same mitigating structure already in place and unchanged, so the safeguards were already weighed and found insufficient."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-1f",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles",
+     "argument": "No guideline condition is triggered: Gorsky is independent, serves on Audit/Governance without executive conflicts, holds only 2 other directorships (below the 5-board cap), and NBIM itself approved his election in 2024 and 2025 with identical facts. No attendance, misconduct, or independence issues are disclosed. The other seats' points reinforce rather than contradict this."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-05-20, JPMorgan Chase & Co.: Elect Director Alex Gorsky. Board said For, NBIM voted For.",
+     "argument": "NBIM voted For Gorsky's election at JPMorgan in both 2025 and 2024, the two most recent precedents. No disclosed change in his independence, attendance, or board-count status this year alters that pattern, and the other seats' facts (committee roles, independence findings) reinforce rather than contradict this continuity."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "The Board has determined that each member of our committee has no material relationship with the Firm under the Board's director independence standards",
+     "argument": "All three seats converge, and I see no contrary fact. Gorsky is independent, an audit committee financial expert, holds only 2 other directorships (within limits), and NBIM already voted \"For\" him in 2025 and 2024 with no disclosed change in circumstances this year."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-1g",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "At a large- or mid-cap company in developed markets, we will not support the election of any non-executive, non-independent director if the board does not have at least 50 percent independent members.",
+     "argument": "No guideline threshold is met for withholding: Hobson is independent, attendance \u226575%, now holds zero other public directorships, and prior years' support was given on identical facts. The other seats' points reinforce rather than contradict this; nothing new surfaces a conflict, overboarding, or accountability failure under NBIM's stated \"will not support\" triggers."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "2025-05-20, JPMorgan Chase & Co.: Elect Director Mellody Hobson. Board said For, NBIM voted For.",
+     "argument": "Direct two-year precedent (2024, 2025) shows NBIM supporting Hobson at this same company with no noted concerns. No new facts here\u2014same board role, same director\u2014suggest a changed assessment. Other seats confirm no independence, attendance, or overboarding issues arose this cycle, reinforcing rather than undermining the precedent."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Co-Chief Executive Officer and President of Ariel Investments, LLC Age: 57 Director since: 2018 Committees: Public Responsibility Committee (Chair) Risk Committee",
+     "argument": "No seat identifies a triggering fact: Hobson is independent, chairs Public Responsibility, meets attendance, no overboarding (zero other directorships post-Starbucks), no misconduct or conflicts disclosed. Consistent with NBIM's own 2024/2025 \"For\" votes on this same director with unchanged facts. The strongest counter would be a new concern, but none appears in the record."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-1h",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No triggered guideline: Novakovic is confirmed independent, attendance met the firmwide 75% threshold, and she holds only one other listed directorship. The other seats' points about precedent and committee fit are consistent with this; no counter-fact (e.g., overboarding, low attendance, undisclosed relationship) appears in the record to change the analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2024-05-21, JPMorgan Chase & Co.: Elect Director Phebe N. Novakovic. Board said For, NBIM voted For.",
+     "argument": "All three seats converge: NBIM voted For Novakovic in 2025 and 2024 at this same company under the same committee assignments (Audit, Public Responsibility). No seat identified new adverse facts\u2014attendance, independence, and committee structure remain unchanged. This repeated precedent, with no triggering guideline violation found by any seat, strongly supports continuing to vote with the board."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "The Board has determined that each member of our committee has no material relationship with the Firm under the Board's director independence standards",
+     "argument": "All three seats independently converge, and the record is consistent: Novakovic is confirmed independent, an audit committee financial expert, within board-count limits, met attendance thresholds, and was approved by NBIM in 2024 and 2025 under identical facts. No disclosed red flag (conflict, governance failure, attendance lapse) triggers any \"will not support\" ground. I see no basis to diverge."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-1i",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "Our starting point when deciding how to vote is to support the board. We participate in electing the board and entrust it with running the company.",
+     "argument": "No guideline threshold is breached: Rometty is confirmed independent, has no other U.S.-listed directorships (no overboarding), and firm-wide attendance met the 75% bar. Precedent and company seats correctly note NBIM supported her identically in 2024-2025 with no new adverse facts disclosed. Default support-the-board principle applies."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "2024-05-21, JPMorgan Chase & Co.: Elect Director Virginia M. Rometty. Board said For, NBIM voted For.",
+     "argument": "Precedent is direct and unanimous across seats: NBIM voted For Rometty in both 2025 and 2024 under essentially identical facts (same committee role, same independence status). No seat identified any changed circumstance\u2014attendance, overboarding, or conduct\u2014that would distinguish this year. The repeated prior support is the strongest signal."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "each director attended 75% or more of the total meetings of the Board and the committees on which he or she served in 2025",
+     "argument": "No new facts undermine the prior assessment: Rometty is independent, chairs CGNC, has no other public directorships, and firmwide attendance met 75%. Precedent and rulebook seats confirm nothing changed. The other seats' points stand unrebutted; I find no basis to deviate from NBIM's consistent two-year support."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-1j",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline condition is triggered: Smith is independent, sits on one other public board (within limits), and attendance met the 75% threshold. NBIM supported him identically in 2025 with no adverse facts disclosed this year. I agree with the other seats; no new fact changes the analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "2025-05-20, JPMorgan Chase & Co.: Elect Director Brad D. Smith. Board said For, NBIM voted For.",
+     "argument": "All three seats align with my precedent read: identical facts to 2025 (director since 2025, same committee roles) where NBIM voted For, and no new disclosed adverse facts here. No seat identified a changed circumstance that would alter the precedent, so I maintain my vote."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "President of Marshall University and Retired Executive Chairman, President and Chief Executive Officer of Intuit Inc. Age: 62 Director since: 2025 Committees: Public Responsibility Committee Risk Committee",
+     "argument": "All three seats converge on consistent facts: Smith is independent, attended \u226575% of meetings, holds only one other public directorship, and NBIM supported him at this same company in 2025 with no changed circumstances disclosed. No guideline trigger (independence, attendance, overboarding, committee conflict) is met. No evidence contradicts this."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-1k",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "The audit committee should have a majority of independent, shareholder-elected members.",
+     "argument": "Audit committee independence test is the controlling guideline: all four members, including Weinberger, are deemed independent, satisfying the \"majority of independent, shareholder-elected members\" standard. No stated ground (adverse audit opinion, overboarding, poor attendance, conflicts) applies to Weinberger. Direct prior-year precedent (2024, 2025 For votes) with unchanged facts confirms no new trigger exists."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-05-20, JPMorgan Chase & Co.: Elect Director Mark A. Weinberger. Board said For, NBIM voted For.",
+     "argument": "Direct, repeated precedent: NBIM voted For Weinberger in both 2024 and 2025 with identical Audit Chair role and independence status. No new adverse fact (attendance lapse, overboarding, auditor concern) appears in this proxy to distinguish 2026. Other seats' analyses confirm no changed circumstances, reinforcing continuity rather than contradicting it."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "The Board has determined each member of the Audit Committee (Michele G. Buck, Alex Gorsky, Phebe N. Novakovic and Mark A. Weinberger) to be an audit committee financial expert",
+     "argument": "No seat found adverse facts: audit committee is fully independent, chaired by a financial expert with industry-relevant (EY) background, attendance met the 75% threshold firm-wide, and NBIM supported this same director in 2024 and 2025 unchanged. Nothing in the proxy rebuts this."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-2",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "We will not support a remuneration policy or report where we have significant concerns over the structure of the remuneration.",
+     "argument": "No stated NBIM condition for withholding support is triggered: pay is heavily deferred into at-risk PSUs with long vesting/holding, strong ownership retention, no golden parachutes, capped severance. The other seats' points (precedent, structural detail) reinforce rather than contradict this; I see no rule violation or changed fact warranting dissent."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "2024-05-21, JPMorgan Chase & Co.: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted For.",
+     "argument": "NBIM approved JPMorgan's identical Say on Pay proposal both prior years (91% support in 2025), and no new disqualifying fact appears here. The scattered 2026 \"against\" votes at other companies show heightened scrutiny generally, but none point to a specific structural change at JPMorgan itself that would reverse this company's own established precedent."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Our 2025 Say on Pay proposal received 91% approval, and shareholders expressed their continued deep support for the management team, the Firm's strategy, long-term performance and pay-for-performance compensation program and practices.",
+     "argument": "All three seats converge, and nothing in the proxy contradicts that: 88% of CEO variable pay is at-risk PSUs with multi-year hold, firm-wide ownership/retention rules, no golden parachutes, capped severance, and prior-year 91% shareholder approval. No guideline trigger (poor vesting structure, excessive severance, unresolved low support) is met. I see no basis to diverge."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-3",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+     "argument": "All three seats agree, and correctly so: none of NBIM's \"will not support\" triggers for auditor ratification (excessive non-audit fees, undisclosed name, unexplained replacement, adverse opinion/material weaknesses) are present. Partner rotation per SEC rules supports independence. No new fact raised against this."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "2024-05-21, JPMorgan Chase & Co.: Ratify PricewaterhouseCoopers LLP as Auditors. Board said For, NBIM voted For.",
+     "argument": "Both other seats confirm no new facts beyond mine. NBIM ratified PwC at JPMorgan in 2024 and 2025 with no issue; 2026 shows the same pattern\u2014no adverse opinion, no excessive fees, proper rotation. This is a routine repeat case matching direct precedent at the same company, not just a sector-wide pattern."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "The lead audit engagement partner may provide services to our Firm for a maximum of five consecutive years.",
+     "argument": "All three seats converge: no triggers like excessive non-audit fees, adverse opinion, or undisclosed auditor name are present, and PwC was ratified at JPMorgan in both prior years with no changed facts. Partner rotation per SEC rules is a genuine independence safeguard, not a concern. Nothing in the proxy undercuts this; I see no basis to diverge."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-4",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 70,
+     "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "All three seats converge: NBIM's operative test is whether the company shows significant gaps in managing/reporting the sustainability risk. JPMorgan already discloses Carbon Compass targets, methodology, and climate reports, and explains SRI-climate complementarity. No evidence of a disclosure gap is presented, and this mirrors prior JPMorgan climate-disclosure proposals where NBIM found no such gap and voted with the board."
+    },
+    {
+     "vote": "with",
+     "confidence": 72,
+     "quote": "Report on Social Impacts of Climate Transition Finance. Board said Against, NBIM voted Against.",
+     "argument": "NBIM has twice voted Against similar JPMorgan climate-disclosure proposals (2024, 2025), each time finding no significant reporting gap. This proposal is JPMorgan-specific and analogous in structure. The Company seat's point about existing disclosure channels reinforces rather than undermines this precedent\u2014no new fact suggests JPMorgan's circumstances changed enough to break the pattern."
+    },
+    {
+     "vote": "with",
+     "confidence": 68,
+     "quote": "JPMorganChase provides regular disclosures regarding our approach to energy security and climate initiatives in our public reports, including our Sustainability Report, regulatory filings and other disclosures.",
+     "argument": "All three seats converge on no demonstrated disclosure gap. The proposal's own framing concedes SRI and climate targets \"may not be mutually exclusive,\" undermining its premise of conflict. JPMorgan already discloses climate approach via Sustainability Report and regulatory filings, matching NBIM's past pattern of rejecting similar JPMorgan climate-reporting proposals absent a clear gap."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-5",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "with"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 85,
+     "quote": "We believe shareholders are best served when the chairperson and CEO roles are held by different individuals.",
+     "argument": "The Company seat's point about the Lead Independent Director's powers and 90% support doesn't meet NBIM's bar: the guideline says roles \"should not be held by the same individual,\" not that a strong LID role suffices as substitute. NBIM applied this exact guideline to this exact proposal at this exact company twice before, voting For despite an identical LID structure then. No new facts justify reversal."
+    },
+    {
+     "vote": "against",
+     "confidence": 88,
+     "quote": "2025-05-20, JPMorgan Chase & Co.: Require Independent Board Chair. Board said Against, NBIM voted For.",
+     "argument": "NBIM voted For this identical JPMorgan proposal in 2024 and 2025, and For the same proposal type at Morgan Stanley and ICE in 2026 \u2014 a consistent pattern across years and peers. The Company seat's Lead Independent Director argument was equally true in those prior years yet didn't change NBIM's vote, so it doesn't change the precedent-based prediction now."
+    },
+    {
+     "vote": "against",
+     "confidence": 75,
+     "quote": "We believe shareholders are best served when the chairperson and CEO roles are held by different individuals.",
+     "argument": "The LID powers and 90%+ support cited are unchanged facts from 2024-2025, when NBIM still voted \"For\" this identical proposal against the board. Since nothing material changed (same Chair/CEO combination, same LID structure), the precedent seat's point is decisive: NBIM's own guideline preference for separation outweighs the LID safeguard it already considered insufficient twice before."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-6",
+   "method": "board",
+   "first": [
+    "with",
+    "against",
+    "against"
+   ],
+   "final": [
+    "with",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 55,
+     "quote": "We will not support a proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "The controlling guideline requires \"significant gaps\" in reporting before NBIM backs such proposals. JPM's extensive five-year Political Engagement Reports, trade-association dues disclosure, and annual PRC alignment review parallel Visa/Caterpillar (against) more than thinner-disclosure peers. The Goldman precedent is notable but unexplained here\u2014its disclosure facts aren't shown, so it can't override the gap-based test applied to JPM's own documented practices."
+    },
+    {
+     "vote": "against",
+     "confidence": 56,
+     "quote": "2026-04-29, The Goldman Sachs Group, Inc.: Report on Lobbying Payments and Policy. Board said Against, NBIM voted For.",
+     "argument": "Rulebook/Company seats lean on disclosure-sufficiency, but JPM's disclosure (PRC oversight, dues, annual review) closely resembles Goldman Sachs's, where NBIM voted For this identical resolution type just weeks earlier in the same sector and year. The 2025-2026 trend (Eli Lilly, Goldman, RTX, IBM) outweighs older Against votes (Visa, Caterpillar, AbbVie) in recency and sector relevance."
+    },
+    {
+     "vote": "against",
+     "confidence": 55,
+     "quote": "The PEPP Statement hosts five years of Political Engagement Reports that disclose key subjects on which we have lobbied and our aggregate annual federal lobbying expense.",
+     "argument": "The Goldman Sachs precedent (same sector, same proposal type, 2026) is compelling and recent\u2014NBIM voted For despite Goldman also having lobbying disclosures. This suggests NBIM's bar for \"significant gaps\" is lower than JPM's disclosure volume alone satisfies; four of five 2025-2026 lobbying-alignment votes went against boards. I shift away from disclosure-volume argument toward this stronger recency/sector-matched pattern."
+    }
+   ],
+   "question": "What specific disclosure or process gap does Goldman Sachs's lobbying report lack that JPMorgan's PRC oversight, dues disclosure, and annual alignment review already address?",
+   "failures": 0
+  },
+  {
+   "case_id": "JPM-2026-05-19-7",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support a shareholder proposal that appears to impose a strategy or prescribe detailed methods, unrealistic timeframes or targets for implementation.",
+     "argument": "The governing guideline: NBIM \"will not support a shareholder proposal that appears to impose a strategy or prescribe detailed methods.\" This proposal mandates a specific retroactive NPV/ROI methodology. No evidence shows significant disclosure gaps at JPMorgan. All three seats converge here with no new facts contradicting the board-support guideline; I see no basis to dissent."
+    },
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "Report on Expected Return on Investment of Company's Emissions Reduction Goals. Board said Against, NBIM voted Against.",
+     "argument": "Four near-identical \"Report on Expected Return on Investment\" proposals (Deere, Visa, Intuit, Constellation) were all opposed by NBIM alongside the board, with no company-specific disclosure gap cited. This JPMorgan proposal fits the same template exactly. No prior vote shows NBIM supporting this specific proposal type, so precedent strongly favors siding with the board again."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "Sustainability-related products and services, including transactions counted toward SDT, are subject to the same credit review, risk assessment, and return expectations as any other business activity the Firm undertakes.",
+     "argument": "All three seats converge, and precedent is unusually direct: NBIM voted against this exact resolution title at Deere months earlier. No seat found evidence of a company-specific disclosure gap distinguishing JPMorgan's SDT reporting from those precedents. The board's point that SDT transactions already face standard credit/risk review supports treating this as unnecessary, prescriptive duplication."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  }
+ ],
+ "left_out": []
+}

@@ -1,0 +1,666 @@
+{
+ "model": "claude-sonnet-5",
+ "meeting": {
+  "id": "2033995",
+  "company": "Apple Inc.",
+  "ticker": "AAPL",
+  "date": "2026-02-24",
+  "type": "Annual",
+  "country": "United States"
+ },
+ "resolutions": [
+  {
+   "meeting_id": "2033995",
+   "number": "1a",
+   "title": "Elect Director Wanda Austin",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2033995",
+   "number": "1b",
+   "title": "Elect Director Tim Cook",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2033995",
+   "number": "1c",
+   "title": "Elect Director Alex Gorsky",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2033995",
+   "number": "1d",
+   "title": "Elect Director Andrea Jung",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2033995",
+   "number": "1e",
+   "title": "Elect Director Art Levinson",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2033995",
+   "number": "1f",
+   "title": "Elect Director Monica Lozano",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2033995",
+   "number": "1g",
+   "title": "Elect Director Ron Sugar",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2033995",
+   "number": "1h",
+   "title": "Elect Director Sue Wagner",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2033995",
+   "number": "2",
+   "title": "Ratify Ernst & Young LLP as Auditors",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2033995",
+   "number": "3",
+   "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2033995",
+   "number": "4",
+   "title": "Amend Non-Employee Director Omnibus Stock Plan",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2033995",
+   "number": "5",
+   "title": "Report on Risks Related to Operations in China",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk. We assess companies against our public expectations on environmental and social issues. We may consider direction of travel and pace of change as part of our assessments.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "case_id": "AAPL-2026-02-24-1a",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles",
+     "argument": "No guideline condition is triggered against Austin: she's independent, within board limits (Amgen, Chevron plus Apple), meets attendance, and sits on a majority-independent audit committee. Prior-year identical resolution received NBIM support, reinforcing no changed facts. The attendance threshold argument raised by others is consistent with, not against, my reading."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2025-02-25, Apple Inc.: Elect Director Wanda Austin. Board said For, NBIM voted For.",
+     "argument": "The direct precedent\u2014same director, same company, one year prior\u2014shows NBIM supported Austin's election. No seat identified any changed fact (attendance drop, new overboarding, committee issue) that would distinguish this year. Precedent plus absence of new red flags strongly predicts repeat support."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "Each member of the Board who served during 2025 attended or participated in 75% or more of the aggregate of (i) the total number of meetings of the Board held during 2025",
+     "argument": "No triggered guideline condition and no dissenting fact appears: Austin is independent, Audit Committee member (majority-independent), within board-count limits, and attendance met the 75% threshold. NBIM approved this identical director election at Apple last year with no change in circumstances noted this cycle."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "AAPL-2026-02-24-1b",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "A majority of shareholder-elected board members in a non-controlled company should be independent of management, dominant shareholders and related third parties.",
+     "argument": "No seat identifies a stated ground for opposition. Apple's board is 7/8 independent (only Cook non-independent) and Chair/CEO roles are separated, satisfying the independence and separation guidelines. Routine re-election of a CEO-director meeting these thresholds has no guideline-based trigger for dissent."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-02-25, Apple Inc.: Elect Director Tim Cook. Board said For, NBIM voted For.",
+     "argument": "Direct, exact precedent: NBIM voted For on this identical resolution (Cook, Apple) at the prior meeting. No new facts (attendance lapses, conflicts, discharge concerns) appear here to distinguish this year's election from last year's supported outcome."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Separation of Chair and CEO roles | Our CEO is focused on managing Apple and our independent Chair drives accountability at the Board level.",
+     "argument": "All seats converge: Apple separates Chair/CEO, maintains majority independence, Cook met attendance thresholds, and NBIM supported this identical election in 2025 with no new adverse facts disclosed (no misconduct, overboarding, or discharge concerns). No stated guideline ground is met to oppose."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "AAPL-2026-02-24-1c",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles",
+     "argument": "No triggering condition met: Gorsky serves on only two other boards (IBM, JPMorgan)\u2014within the five-board limit\u2014meets attendance thresholds, and is independent with relevant industry expertise. The other seats' points about precedent and attendance reinforce this; nothing in the proxy shows new adverse facts since NBIM's 2025 \"For\" vote on this same director."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "2025-02-25, Apple Inc.: Elect Director Alex Gorsky. Board said For, NBIM voted For.",
+     "argument": "Direct precedent confirmed: NBIM voted For on Gorsky at Apple last year with identical facts (same committees, boards, attendance). No other seat found new adverse facts to distinguish this year's election, so precedent controls."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Each member of the Board who served during 2025 attended or participated in 75% or more",
+     "argument": "No guideline threshold is breached: Gorsky is independent, serves on two committees, attendance met the 75% bar board-wide, and his outside board count (IBM, JPMorgan) is within limits. Precedent seat's point stands\u2014NBIM backed him last year on identical facts and nothing in this proxy indicates deterioration."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "AAPL-2026-02-24-1d",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline condition is triggered: Jung is independent, chairs Comp Committee (not an exec), sits on one other board, and attendance met 75%. Other seats' points confirm rather than undermine this\u2014precedent and company facts align with the rule-based conclusion. No fact changes my reading."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "2025-02-25, Apple Inc.: Elect Director Andrea Jung. Board said For, NBIM voted For.",
+     "argument": "Direct precedent is exact and recent: NBIM voted For this same director at this same company last year. No disclosed attendance, independence, or conduct issues have changed since then. The other seats' points (board seat counts, 75% attendance) reinforce rather than contradict this; nothing shifts the analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Each member of the Board who served during 2025 attended or participated in 75% or more",
+     "argument": "Jung is independent, chairs People and Compensation Committee, sits on one other current public board (Wayfair), and board-wide attendance met the 75% threshold. NBIM supported her identical nomination in 2025 with no new independence, attendance, or conduct issues disclosed here. No guideline trigger is met; prior precedent and facts align."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "AAPL-2026-02-24-1e",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "The board should exercise objective judgement on corporate affairs and be able to make decisions independently of management.",
+     "argument": "No guideline addresses age or age-waivers. All stated tests\u2014independence, attendance, chair/CEO separation, time commitment\u2014are satisfied, and Levinson holds no other public boards. The other seats' points reinforce rather than contradict this; nothing here meets any \"we will not support\" trigger."
+    },
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "2025-02-25, Apple Inc.: Elect Director Art Levinson. Board said For, NBIM voted For.",
+     "argument": "Direct precedent matches: NBIM supported this exact director at this exact company at the identically-structured prior meeting. No seat identified a changed fact (attendance, discharge dispute, misconduct) that would distinguish this year from last. Age-waiver existed in substance before too; it didn't alter NBIM's vote then."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "The Board believes its current leadership structure, in which the roles of Chair and CEO are separated, best serves Apple's overall corporate structure",
+     "argument": "No seat found a guideline breach: Levinson's independence, chair/CEO separation, attendance, and sole-board status all check out. Age waiver is a disclosed board judgment, not a guideline trigger. Identical facts produced NBIM support in 2025. Nothing in this proxy signals a changed risk that would justify breaking precedent."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "AAPL-2026-02-24-1f",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "We will not support the election of any non-independent director if the audit committee does not have at least 50 percent independent members.",
+     "argument": "All three seats agree and the facts support it: Lozano is independent, serves on a fully independent Audit Committee, meets attendance thresholds, and NBIM already voted For her identical nomination in 2025 with no new adverse facts disclosed. No guideline condition for withholding support is triggered."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-02-25, Apple Inc.: Elect Director Monica Lozano. Board said For, NBIM voted For.",
+     "argument": "Identical director, same company, prior-year precedent of NBIM voting For under the same board composition (independent, Audit Committee member). No new adverse facts disclosed. The other seats' points reinforce rather than undercut this; no fact changes the precedent."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Monica Lozano Director since 2021 Audit Committee | Key Skills and Qualifications Monica Lozano brings to the Board executive leadership experience",
+     "argument": "Lozano is independent, serves on the fully-independent Audit Committee, and no attendance, overboarding, or conduct issues are disclosed. NBIM approved this identical nomination in 2025 with no changed facts here. All three seats concur; I find no guideline trigger or new red flag that would justify a dissent at a company where NBIM's bar for withholding is high."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "AAPL-2026-02-24-1g",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline is violated: Sugar meets independence, attendance, committee-structure, and overboarding standards. The age-75 waiver is a company bylaw matter, not among NBIM's stated voting criteria. Direct 2025 precedent at this same company confirms no new concern arose. I agree with the other seats; no rule or fact was missed that would flip this to \"against.\""
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "2025-02-25, Apple Inc.: Elect Director Ron Sugar. Board said For, NBIM voted For.",
+     "argument": "Direct precedent is decisive: NBIM voted For this identical director at this identical company one year ago, and no new disclosed fact (attendance, independence, audit role) differs here. The age-75 waiver existed as context then too, implying NBIM already weighed it. No seat identified a changed fact that would flip this precedent."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "Dr. Sugar, 77, is the retired Chairman and Chief Executive Officer of Northrop Grumman Corporation, a global security company.",
+     "argument": "No breached guideline exists: Sugar is independent, chairs an all-independent Audit Committee, meets attendance and other-board-count thresholds, and NBIM itself approved this identical nominee last year. The age-75 waiver is disclosed but not a stated NBIM voting ground. Other seats' facts confirm rather than contradict this; no new adverse information appears in this proxy."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "AAPL-2026-02-24-1h",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "At a large- or mid-cap company in developed markets, we will not support the election of any non-executive, non-independent director if the board does not have at least 50 percent independent members.",
+     "argument": "No guideline condition for withholding is met: Wagner is independent, board has multiple women (satisfying gender-diversity test for nomination chair), she sits on only three public boards (within the five-board cap), and attendance met the 75% threshold. All three seats agree; no new fact changes this."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-02-25, Apple Inc.: Elect Director Sue Wagner. Board said For, NBIM voted For.",
+     "argument": "NBIM voted For on this exact resolution (Sue Wagner, Apple) in 2025. No disclosed attendance, independence, or conduct issues distinguish 2026's nomination. The other seats' case-specific points don't overturn this direct precedent; nothing suggests circumstances changed."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "Ms. Wagner also brings extensive financial expertise and experience in the highly regulated financial services industry.",
+     "argument": "Wagner is independent, chairs Nominating and sits on Audit, with no disclosed attendance, conflict, or independence issues. NBIM approved this identical nomination in 2025 with no new facts since. The other seats' points on diversity/industry-expertise and precedent are consistent with the proxy; nothing here meets a stated \"will not support\" trigger."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "AAPL-2026-02-24-2",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 91,
+     "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+     "argument": "All three seats agree and the numbers confirm it: non-audit fees (audit-related+tax+other \u2248$9.57M) are well below the 50% threshold of total fees ($34.28M, ~28%), and no independence or irregularity concerns are disclosed. No seat found a fact I missed; the threshold guideline is clearly not triggered, consistent with prior-year approval."
+    },
+    {
+     "vote": "with",
+     "confidence": 93,
+     "quote": "2025-02-25, Apple Inc.: Ratify Ernst & Young LLP as Auditors. Board said For, NBIM voted For.",
+     "argument": "All three seats converge, and the facts align with direct precedent: NBIM supported this exact proposal at Apple in 2025, and continued supporting EY/auditor ratifications across multiple companies into 2026 with no dissents in 221 similar resolutions. Fee mix here is essentially unchanged from prior years. No distinguishing fact warrants departure."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "Ernst & Young has served as Apple\u2019s independent registered public accounting firm since 2009 and rotates its lead audit engagement partner every five years.",
+     "argument": "All three seats agree: non-audit fees (~$9.57M) are far below 50% of total fees ($34.28M), EY's independence was reviewed with no flagged irregularities, and NBIM supported this identical proposal at Apple last year. No fact here distinguishes 2026 from 2025. No counterargument changes this."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "AAPL-2026-02-24-3",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 78,
+     "quote": "We will not support a remuneration policy or report where there is clear misalignment between remuneration and long-term value creation.",
+     "argument": "No guideline trigger is met: pay is overwhelmingly performance-based, severance is absent, and no \"clear misalignment\" or excessive pension/severance condition applies. The other seats' points (prior 92% approval, Apple's own 2025 \"For\" vote, unchanged structure) reinforce rather than contradict this; nothing distinguishes Apple from last year's approved program."
+    },
+    {
+     "vote": "with",
+     "confidence": 78,
+     "quote": "2025-02-25, Apple Inc.: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted For.",
+     "argument": "Apple's own prior-year identical resolution is the strongest precedent: same board recommendation, same unchanged pay structure (no severance, capped cash, TSR-RSUs), 92% approval, and NBIM voted For. Other seats' points (guideline test, disclosure quality) reinforce rather than contradict this; none identify a structural change versus Microsoft/Cisco/Palo Alto dissents, so the direct Apple precedent controls."
+    },
+    {
+     "vote": "with",
+     "confidence": 77,
+     "quote": "The People and Compensation Committee considered this strong shareholder support and did not make any changes to the overall structure of our executive compensation program",
+     "argument": "No seat found a disqualifying fact: maximum cash payouts and 187% PSU vesting reflect strong actual performance (record $416.2B revenue, 81st percentile TSR), not misalignment. No severance/golden parachute concerns, structure unchanged from the 92%-approved 2025 program NBIM already supported. This matches the precedent and rulebook seats' conclusions."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "AAPL-2026-02-24-4",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 78,
+     "quote": "No adjustment may be made to the plan or",
+     "argument": "No \"will not support\" trigger applies: fixed $310,000 director RSU grant, no repricing, no options outstanding, no change-in-control acceleration. NBIM has consistently supported comparable Non-Employee Director plans (Harley-Davidson, Ford, MSA Safety). Nothing in the record rebuts this; the executive-plan dissents cited are inapposite since those concern CEO/executive pay structures, not routine director grants."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "Amend Non-Employee Director Omnibus Stock Plan. Board said For, NBIM voted For.",
+     "argument": "All four directly comparable precedents (Harley-Davidson, Park Hotels, MSA Safety, Ford) show NBIM voting \"for\" Non-Employee Director Omnibus Stock Plans, while every recent \"against\" vote targeted executive/CEO omnibus plans. Apple's plan is a fixed $310,000 director RSU grant, matching the supported category, not the dissented one. No new fact changes this pattern."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "The Director Plan provides that each Non-Employee Director serving on the Board immediately following Apple\u2019s annual",
+     "argument": "All three seats agree, and the facts support consensus: this is a routine director RSU plan with a fixed, modest $310,000 annual grant, no repricing, no discounted options, and matches prior Apple/peer director plans NBIM supported (Harley-Davidson, Ford, MSA Safety). No \"will not support\" trigger in NBIM's guidelines applies."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "AAPL-2026-02-24-5",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "All three seats converge, and the precedent is exact: NBIM twice voted against this identical \"Report on Risks Related to Operations in China\" proposal at Berkshire and IBM, finding no significant disclosure gap. Apple's extensive segment, tariff, IP, and supply-chain disclosures match that pattern. No seat identified a fact distinguishing Apple's situation, so I see no basis to dissent."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "Report on Risks Related to Operations in China. Board said Against, NBIM voted Against.",
+     "argument": "The Berkshire (2024) and IBM (2024) precedents are directly on-point: identical proposal title, same reasoning (no significant disclosure gap), both resulted in NBIM siding with the board. No contrary precedent exists. The other seats' points don't change this\u2014they reinforce it. I find no fact distinguishing Apple's situation enough to break this clear pattern."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "we discuss our results of operations by segment, including our Greater China segment, and provide disclosures covering material risks to our business",
+     "argument": "Consistent with precedent (Berkshire/IBM), Apple's existing segment disclosures, tariff/IP risk factors, and supply chain reports show no significant disclosure gap on China risk. The proposal's prescriptive demand for scenario-based financial projections exceeds reasonable disclosure requests NBIM typically supports, matching prior Against votes on identical proposals."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  }
+ ],
+ "left_out": []
+}

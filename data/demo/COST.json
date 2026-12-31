@@ -1,0 +1,720 @@
+{
+ "model": "claude-sonnet-5",
+ "meeting": {
+  "id": "2027685",
+  "company": "Costco Wholesale Corporation",
+  "ticker": "COST",
+  "date": "2026-01-15",
+  "type": "Annual",
+  "country": "United States"
+ },
+ "resolutions": [
+  {
+   "meeting_id": "2027685",
+   "number": "1a",
+   "title": "Elect Director Susan L. Decker",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2027685",
+   "number": "1b",
+   "title": "Elect Director Kenneth D. Denman",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2027685",
+   "number": "1c",
+   "title": "Elect Director Helena B. Foulkes",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2027685",
+   "number": "1d",
+   "title": "Elect Director Hamilton E. James",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2027685",
+   "number": "1e",
+   "title": "Elect Director Sally Jewell",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2027685",
+   "number": "1f",
+   "title": "Elect Director Jeffrey S. Raikes",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2027685",
+   "number": "1g",
+   "title": "Elect Director Gina M. Raimondo",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2027685",
+   "number": "1h",
+   "title": "Elect Director John W. Stanton",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2027685",
+   "number": "1i",
+   "title": "Elect Director Ron M. Vachris",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2027685",
+   "number": "1j",
+   "title": "Elect Director Mary Agnes (Maggie) Wilderotter",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2027685",
+   "number": "2",
+   "title": "Ratify KPMG LLP as Auditors",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2027685",
+   "number": "3",
+   "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2027685",
+   "number": "4",
+   "title": "Assess and Report on Financial Risks and Costs of Climate Commitments",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk. We assess companies against our public expectations on environmental and social issues. We may consider direction of travel and pace of change as part of our assessments.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "case_id": "COST-2026-01-15-1a",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "A majority of shareholder-elected board members in a non-controlled company should be independent of management, dominant shareholders and related third parties.",
+     "argument": "No seat found a triggering fact. Board independence majority (8/10), separate Chair/CEO, Decker's audit committee has no executives, and no attendance/overboarding/related-party issue is disclosed. Identical prior-year vote confirms no change. The strongest counter (precedent) reinforces rather than undermines this; nothing shifts my assessment."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-01-23, Costco Wholesale Corporation: Elect Director Susan L. Decker. Board said For, NBIM voted For.",
+     "argument": "Direct company-specific precedent is decisive: NBIM voted For on this exact resolution (same director, same company) one year ago, and no new adverse fact (independence loss, attendance failure, committee conflict) is disclosed here. No other seat identified a changed circumstance since 2025 that would alter this."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Each director will be elected by a majority of the votes cast, virtually or by proxy, at the Annual Meeting, assuming a quorum is present.",
+     "argument": "No seat surfaced an adverse fact: Decker is independent, long-tenured, sits only among independent audit-committee members, and the board maintains separated Chair/CEO roles. Her identical nomination was supported by NBIM last year with unchanged circumstances disclosed here. Nothing in the proxy (attendance gaps, overboarding, related-party concerns) meets a stated withhold-ground, so the presumption of board support stands."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "COST-2026-01-15-1b",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "At a company in developed markets, we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles to fulfil effectively his or her responsibilities at the company.",
+     "argument": "No triggered guideline: Denman is independent, chairs Audit Committee without conflict, sits on only Motorola Solutions elsewhere (well under five-board cap), and no attendance/oversight failures are disclosed. The other seats' points reinforce rather than contradict this; precedent (2025 For vote) and unchanged facts confirm the board-support default applies."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-01-23, Costco Wholesale Corporation: Elect Director Kenneth D. Denman. Board said For, NBIM voted For.",
+     "argument": "Direct precedent: NBIM voted For this identical nominee last year under the same board structure. No new adverse facts (attendance, overboarding, audit issues) are disclosed here. Other seats' points on independence and workload reinforce rather than contradict this; nothing suggests circumstances changed since 2025-01-23."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "He is a member of the board of directors of Motorola Solutions, Inc., where he is the lead independent director and chair of the Nominating and Governance Committee.",
+     "argument": "No seat found disqualifying facts: Denman is independent, chairs Audit Committee properly (no executives on it), attends adequately (no attendance flag), and sits on only one other public board (Motorola Solutions), far under the five-board limit. NBIM approved this identical arrangement last year with no changed facts since. The unanimous convergence across all three independent seats reinforces rather than undermines this conclusion."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "COST-2026-01-15-1c",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "A majority of shareholder-elected board members in a non-controlled company should be independent of management, dominant shareholders and related third parties.",
+     "argument": "No triggered guideline condition: Foulkes is independent, board majority-independent with two+ women, no attendance/overboarding/related-party flags, and identical facts secured NBIM's \"For\" vote last year. The other seats' points reinforce rather than contradict this; nothing here changes the analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-01-23, Costco Wholesale Corporation: Elect Director Helena B. Foulkes. Board said For, NBIM voted For.",
+     "argument": "Exact precedent applies: NBIM voted For on Foulkes at this same company one year ago, and nothing in the record shows changed facts (independence, attendance, committee roles unchanged). Other seats' points reinforce rather than contradict this; no new red flag has emerged."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Directors currently serving on the Board who are deemed independent are Mmes. Decker, Foulkes, Jewell and Wilderotter",
+     "argument": "No guideline trigger is met: Foulkes is independent, serves on Audit/Nominating committees without conflicts, no attendance or overboarding issue disclosed, and NBIM approved her election last year on identical facts. The other seats' points reinforce rather than contradict this; nothing in the proxy suggests changed circumstances warranting dissent."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "COST-2026-01-15-1d",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 86,
+     "quote": "We believe shareholders are best served when the chairperson and CEO roles are held by different individuals.",
+     "argument": "No guideline condition triggers withholding: chair/CEO roles are separated, James is listed among independent directors, board is majority independent, and no attendance/time-commitment deficiency is disclosed for him. Precedent (2025 For vote) reinforces this reading. The other seats' points don't reveal any missed rule, so I retain my view."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "2025-01-23, Costco Wholesale Corporation: Elect Director Hamilton E. James. Board said For, NBIM voted For.",
+     "argument": "All three seats converge, and the precedent is exact: NBIM voted \"For\" James's election at this same company last year under the same chair/CEO split. No dissenting attendance or independence facts are disclosed for 2026. No seat found a new adverse fact, so consistency with the direct precedent controls."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Currently the positions of Chairman and Chief Executive Officer are filled separately.",
+     "argument": "James is non-executive Chairman, separate from CEO Vachris, independent, and part of a majority-independent board; NBIM supported his election in 2025 under identical structure. No attendance, interlock, or committee-conflict facts are disclosed here that would trigger a withhold. All three seats concur; no new adverse fact surfaces."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "COST-2026-01-15-1e",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "A majority of shareholder-elected board members in a non-controlled company should be independent of management, dominant shareholders and related third parties.",
+     "argument": "No guideline condition is triggered: board independence (8 of 10) exceeds the majority threshold, audit committee independence is satisfied, and no attendance/time-commitment or conduct issues are disclosed. Other seats' points on precedent and qualifications reinforce rather than challenge this; nothing presented changes the rulebook analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-01-23, Costco Wholesale Corporation: Elect Director Sally Jewell. Board said For, NBIM voted For.",
+     "argument": "Exact same resolution one year prior shows NBIM voted For Jewell at Costco with no adverse facts noted now; other seats' concerns (attendance, conflicts) are undisclosed here, same as last year. No new fact distinguishes this year's election, so direct precedent controls."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Directors currently serving on the Board who are deemed independent are Mmes. Decker, Foulkes, Jewell and Wilderotter and Messrs. Denman, James, Raikes and Stanton, who constitute a majority of the Board.",
+     "argument": "No disclosed independence, attendance, or conduct issues; Jewell is independent, serves on Audit and Compensation committees without conflict, and NBIM backed her identical election last year with no changed facts here. All three seats converge; nothing in the proxy meets a stated withhold-support trigger."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "COST-2026-01-15-1f",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "A majority of shareholder-elected board members in a non-controlled company should be independent of management, dominant shareholders and related third parties.",
+     "argument": "No guideline trigger is met: Raikes is confirmed independent (Passage 10), chairs Nominating/Governance (met 6x), board has 5/5 gender split and majority independence. No attendance deficit, overboarding, or committee-conflict is disclosed. Nothing distinguishes this from NBIM's identical \"For\" vote last year on the same nominee."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "2025-01-23, Costco Wholesale Corporation: Elect Director Jeffrey S. Raikes. Board said For, NBIM voted For.",
+     "argument": "Direct precedent exists: NBIM voted For this identical nominee at Costco last year under board recommendation For, with no disclosed change in independence, attendance, or committee conflicts this cycle. The other seats' points (independence, diversity, no triggers met) reinforce rather than contradict this; nothing distinguishes 2026 from 2025."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "Directors currently serving on the Board who are deemed independent are Mmes. Decker, Foulkes, Jewell and Wilderotter and Messrs. Denman, James, Raikes and Stanton, who constitute a majority of the Board.",
+     "argument": "All three seats agree, and I find no contrary fact. Raikes is independent, chairs a committee meeting its charter obligations, board meets independence/gender thresholds, and NBIM supported this identical nominee last year with no disclosed change (attendance, conflicts, misconduct). No guideline trigger is met."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "COST-2026-01-15-1g",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of a director whose name has not been disclosed in the proxy information, or where the disclosure is insufficient to assess his or her suitability.",
+     "argument": "No guideline condition is triggered: Raimondo's identity, bio, and independence are disclosed, and the board is already majority-independent without her. The Precedent seat's point about routine new-nominee elections getting \"For\" reinforces this. Default deference to the board applies absent a stated concern (attendance, overboarding, conflicts, chair/CEO combination, committee independence failures)."
+    },
+    {
+     "vote": "with",
+     "confidence": 75,
+     "quote": "2025-12-17, AutoZone, Inc.: Elect Director Philip B. Daniele, III. Board said For, NBIM voted For.",
+     "argument": "No precedent dissent trigger (attendance, overboarding, chair/CEO duality, committee conflict) applies to Raimondo, a new independent nominee with determined Nasdaq independence. Routine director elections without flagged issues (FactSet, Thor, AutoZone) were supported by NBIM, making these the closer analogs than the dissent cases, which all had specific, documented concerns absent here."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "the Board has determined that Ms. Raimondo, a nominee not currently on the Board, meets Nasdaq listing standards regarding \"independence,\" including applicable committee independence requirements",
+     "argument": "All three seats converge: Raimondo is a new, independent nominee with full disclosure, no attendance/overboarding/conflict issues, and the board remains majority-independent. No guideline trigger applies. The \"against\" examples (Commercial Metals, Cisco, Palo Alto, Vail) all had specific stated defects absent here. No new fact changes this."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "COST-2026-01-15-1h",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "At a large- or mid-cap company in developed markets, we will not support the election of any non-executive, non-independent director if the board does not have at least 50 percent independent members.",
+     "argument": "No guideline condition is triggered: Stanton is independent, board is majority-independent (8/10) with gender diversity meeting the two-per-gender threshold, chair/CEO roles are separated, and no attendance or overboarding facts are disclosed. The other seats' points (precedent, independence facts) reinforce rather than contradict this; nothing distinguishes this year's election from last year's supported vote."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-01-23, Costco Wholesale Corporation: Elect Director John W. Stanton. Board said For, NBIM voted For.",
+     "argument": "Identical resolution one year prior\u2014same company, same nominee\u2014resulted in NBIM voting For. No new adverse facts (attendance, independence loss, conduct) are disclosed this cycle to distinguish it. The other seats' points (independence, compensation chair role) don't conflict with this; they reinforce that nothing changed. Precedent and facts align."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "Directors currently serving on the Board who are deemed independent are Mmes. Decker, Foulkes, Jewell and Wilderotter and Messrs. Denman, James, Raikes and Stanton, who constitute a majority of the Board.",
+     "argument": "All three seats agree: no disclosed basis to oppose. Stanton is independent, attended meetings presumably (no flag), board is majority-independent with gender diversity, and NBIM approved this identical election last year with no new adverse facts raised. Default support applies."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "COST-2026-01-15-1i",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "We may not support the election of a chairperson who is also the CEO of the company.",
+     "argument": "Chair/CEO roles are separated (James chairs, Vachris is CEO/President), board stays majority-independent (8 of 10), and no attendance, committee-conflict, or accountability ground applies. Precedent confirms: NBIM backed this identical nominee last year under the same combined CEO/President/director role, with no new adverse facts disclosed here."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-01-23, Costco Wholesale Corporation: Elect Director Ron M. Vachris. Board said For, NBIM voted For.",
+     "argument": "Direct precedent governs: NBIM voted For on this identical nominee, same company, same combined CEO/President/Director role, at last year's meeting. No new facts (attendance lapses, committee conflicts, governance failures) are disclosed to distinguish this year's vote from last year's."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "Currently the positions of Chairman and Chief Executive Officer are filled separately.",
+     "argument": "All three seats agree, and the facts support it: Chairman/CEO roles are split (James/Vachris), board is majority independent (8 of 10), and NBIM already voted \"For\" this identical nominee in 2025 with no new concerns disclosed. No guideline trigger is met."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "COST-2026-01-15-1j",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of an executive director who is a member of the remuneration committee.",
+     "argument": "No guideline condition for withholding support (independence, attendance, committee conflicts, audit/comp overlap) is met; Wilderotter is independent, serves on Compensation and Nominating committees without conflicts, and NBIM previously voted For this same director. Nothing in the record contradicts that assessment this year."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2025-01-23, Costco Wholesale Corporation: Elect Director Mary Agnes (Maggie) Wilderotter. Board said For, NBIM voted For.",
+     "argument": "The closest precedent is exact: NBIM voted For this same director, Wilderotter, at Costco's prior meeting under identical board recommendation. No seat identified new adverse facts (attendance lapses, committee conflicts, failed say-on-pay) that would distinguish this year from last. Other seats' independent checks of guidelines and proxy facts corroborate rather than undermine this precedent."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Directors currently serving on the Board who are deemed independent are Mmes. Decker, Foulkes, Jewell and Wilderotter and Messrs. Denman, James, Raikes and Stanton",
+     "argument": "All three seats align, and nothing in the proxy or precedent contradicts that. Wilderotter is independent, serves actively on Compensation and Nominating committees, and NBIM supported her identical nomination last year with no changed facts (attendance, conflicts, committee role) since. No stated \"will not support\" trigger is met."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "COST-2026-01-15-2",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+     "argument": "The decisive guideline is the non-audit fee cap: withhold only if non-audit fees exceed 50% of total fees over two consecutive years. Here tax/audit-related fees total $465k against $23M total audit fees over FY2024-25, far below threshold. Auditor is named, not newly replaced, and independence affirmed, so no guideline condition for opposing is triggered. All three seats agree; no new fact changes this."
+    },
+    {
+     "vote": "with",
+     "confidence": 93,
+     "quote": "2025-01-23, Costco Wholesale Corporation: Ratify KPMG LLP as Auditors. Board said For, NBIM voted For.",
+     "argument": "All three seats agree with \"with,\" and no contrary fact is raised. Direct precedent: NBIM approved this identical Costco/KPMG ratification last year, plus five other 2025 KPMG ratifications at comparable companies, none opposed. No new independence concerns appear in this year's proxy, so precedent strongly supports continuity."
+    },
+    {
+     "vote": "with",
+     "confidence": 93,
+     "quote": "The Audit Committee has determined that the provision by KPMG of non-audit services to the Company in fiscal 2025 is compatible with KPMG\u2019s maintaining its independence.",
+     "argument": "All three seats converge, and the proxy shows no trigger for withholding support: audit-related plus tax fees total $465,000 versus $25.3M combined audit fees over two years, far below the 50% non-audit threshold, services were pre-approved, and independence was affirmed. No facts here suggest auditor misconduct, adverse opinions, or undisclosed replacement."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "COST-2026-01-15-3",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 75,
+     "quote": "A substantial proportion of annual remuneration should be provided as shares that are locked in for five to ten years, regardless of resignation or retirement.",
+     "argument": "No other seat identified a fact I missed. RSUs vest up to five years with performance conditions, matching the guideline's lock-in standard, and no \"will not support\" trigger (low prior support, excessive pensions, golden parachutes) is present. Costco's own 2025 precedent on this identical item confirms the structure was already acceptable. I maintain my vote."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "2025-01-23, Costco Wholesale Corporation: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted For.",
+     "argument": "The direct precedent is Costco's own 2025 say-on-pay vote, which NBIM supported with the board under essentially the same compensation structure. Recent Against votes (Microsoft, Cisco, Palo Alto, Lumentum) targeted other companies' distinct pay concerns, not Costco's. No fact here shows the program changed materially or that prior support dropped, so the strongest ground for dissent is absent."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "Following satisfaction of performance targets, RSUs become time-vested RSUs that, subject to accelerated vesting for long service (described below) vest 20% upon the first anniversary of the grant date",
+     "argument": "All three seats converge, and nothing contradicts them: five-year vesting, 94.70% prior support, Costco's own 2025 \"For\" precedent, clawback, and 7x ownership requirement. No disclosed red flag (adverse audit opinion, excessive non-audit fees, low prior support) meets NBIM's \"will not support\" thresholds. The structure is unchanged, so prior approval is the best predictor."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "COST-2026-01-15-4",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 75,
+     "quote": "We will not support a proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "Costco discloses its Climate Action Plan targets and states incremental spending is immaterial to financial results; prior near-identical proposal drew only 1.94% support. NBIM withholds support for sustainability proposals absent a significant reporting/management gap, and none is evident here."
+    },
+    {
+     "vote": "with",
+     "confidence": 70,
+     "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "Closest precedents (Amazon data centers/climate, Albertsons, Alphabet, Cisco) all sided with boards where companies already disclosed sustainability metrics and no significant reporting gap existed. Costco's disclosed Climate Action Plan with stated immaterial costs fits this pattern. No seat found a precedent where NBIM supported a near-identical \"assess climate costs\" proposal, so I maintain the board-aligned vote."
+    },
+    {
+     "vote": "with",
+     "confidence": 70,
+     "quote": "We believe our climate Plan also enhances our brand and builds customer loyalty.",
+     "argument": "All three seats converge: Costco already discloses Plan targets, states costs are \"immaterial,\" and a near-identical proposal from the same proponent was overwhelmingly rejected (1.94% support) two years ago. No significant disclosure gap is evident, and the proposal's rhetoric (apocalyptic framing, politicized sourcing) weakens its case as \"well-founded.\" No new fact changes this."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  }
+ ],
+ "left_out": []
+}

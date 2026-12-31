@@ -1,0 +1,560 @@
+{
+ "model": "claude-sonnet-5",
+ "meeting": {
+  "id": "2056674",
+  "company": "Eli Lilly and Company",
+  "ticker": "LLY",
+  "date": "2026-05-04",
+  "type": "Annual",
+  "country": "United States"
+ },
+ "resolutions": [
+  {
+   "meeting_id": "2056674",
+   "number": "1a",
+   "title": "Elect Director Carolyn Bertozzi",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2056674",
+   "number": "1b",
+   "title": "Elect Director William G. Kaelin, Jr.",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2056674",
+   "number": "1c",
+   "title": "Elect Director Jon Moeller",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2056674",
+   "number": "1d",
+   "title": "Elect Director David A. Ricks",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2056674",
+   "number": "2",
+   "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2056674",
+   "number": "3",
+   "title": "Ratify Ernst & Young LLP as Auditors",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2056674",
+   "number": "4",
+   "title": "Declassify the Board of Directors",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2056674",
+   "number": "5",
+   "title": "Eliminate Supermajority Vote Requirements",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2056674",
+   "number": "6",
+   "title": "Require Independent Board Chair",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "For",
+   "reason": "The board should exercise objective judgement on corporate affairs and be able to make decisions independently of management. The board must establish clear mechanisms to ensure effective oversight. We believe shareholders are best served when the chairperson and CEO roles are held by different individuals.",
+   "guidelines": [
+    "Separation of chairperson and CEO"
+   ]
+  },
+  {
+   "meeting_id": "2056674",
+   "number": "7",
+   "title": "Report on Lobbying Payments and Policy",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "For",
+   "reason": "The board should account for material sustainability risks facing the company, and the broader environmental and social consequences of its operations and products. Sustainability disclosures should be aligned with applicable global reporting standards and frameworks to support investors in their analysis of risks and opportunities. Where a company\u2019s disclosure does not meet our needs as a financial investor, we will consider supporting a well-founded shareholder proposal calling for reasonable disclosure. We will not support a shareholder proposal that appears to impose a strategy or prescribe detailed methods, unrealistic timeframes or targets for implementation.",
+   "guidelines": [
+    "Corporate sustainability reporting"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "case_id": "LLY-2026-05-04-1a",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "At a large- or mid-cap company in developed markets, we will not support the election of any non-executive, non-independent director if the board does not have at least 50 percent independent members.",
+     "argument": "All three seats converge, and I agree: no guideline condition is triggered. Bertozzi's academic/clinical ties were reviewed and fell below materiality thresholds, board independence exceeds the 50% large-cap requirement, and no attendance/overboarding issue is disclosed. The independence guideline's condition (board not meeting the independence threshold) is unmet here."
+    },
+    {
+     "vote": "with",
+     "confidence": 75,
+     "quote": "Louisiana-Pacific Corporation: Elect Director Jose A. Bayardo. Board said For, NBIM voted For.",
+     "argument": "No attendance, overboarding, or independence red flag is disclosed for Bertozzi, unlike the attendance-triggered dissents (Habiger, Tomazoni, O'Dell, Sachdev). This case resembles the routine for-votes (Bayardo, Bell, Abel, Benacci) rather than any pattern where NBIM withheld. No new fact changes this reading."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "The board determined that these transactions did not impair the independence of any directors.",
+     "argument": "All three seats align: no disclosed attendance, independence, or conduct issues for Bertozzi. Her academic affiliations were reviewed and deemed immaterial under NYSE standards, board independence remains well above 75% threshold, and she brings genuine scientific expertise. No stated NBIM guideline is triggered here."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "LLY-2026-05-04-1b",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No seat found a disqualifying fact: Kaelin is independent, has only one other public board (no overboarding), met the 75% attendance bar, and sits only on independent-majority committees. No cited guideline condition for withholding support is triggered, so the default\u2014support the board\u2014applies."
+    },
+    {
+     "vote": "with",
+     "confidence": 78,
+     "quote": "2026-05-01, Leidos Holdings, Inc.: Elect Director Thomas A. Bell. Board said For, NBIM voted For.",
+     "argument": "No new fact changes my view. All dissent precedents (Habiger, Tomazoni, O'Dell, Sachdev) hinge on time-commitment/attendance concerns absent here; Kaelin shows no such issue. The clean \"For\" precedents (Cincinnati Financial, Berkshire, Louisiana-Pacific, Leidos) better match a routine, long-tenured, independent director election like this one."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "each director attended at least 75 percent of the total number of meetings of the board and the committees on which he or she served during his or her tenure",
+     "argument": "All seats concur; no contrary fact emerged. Kaelin is independent, attended \u226575% of meetings, not overboarded, and brings direct oncology/research expertise chairing Science and Technology. No guideline trigger (independence, attendance, overboarding, conduct, discharge concerns) applies to this specific nominee."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "LLY-2026-05-04-1c",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "Our starting point when deciding how to vote is to support the board. We participate in electing the board and entrust it with running the company.",
+     "argument": "No seat identified a guideline Moeller actually fails. He's affirmed independent, on only one other board (within limits), met attendance, and audit committee is majority independent (Jackson, Alvarez, Sulzberger plus Moeller). No conflict, overboarding, or accountability failure is disclosed. Starting point of supporting the board stands."
+    },
+    {
+     "vote": "with",
+     "confidence": 78,
+     "quote": "In the 12 months before this meeting, NBIM opposed the company's board on 241 of 6621 director elections at large US companies.",
+     "argument": "No comparable past dissent applies: the cited against-votes (Habiger, Tomazoni, O'Dell, Sachdev) all concerned attendance/overcommitment, which isn't alleged for Moeller. He holds only one other board seat and meets attendance standards. NBIM's historical base rate (~96% support) and lack of any matching precedent for withholding support this director's election."
+    },
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "The board determined that each current non-employee director is independent and that the members of our Audit and Talent and Compensation Committees meet the heightened independence standards applicable to those committees.",
+     "argument": "No seat identified a disqualifying fact: Moeller is affirmed independent, serves on only one other board, meets attendance thresholds, and isn't on audit/remuneration committees as an executive. All three analyses converge on the same documented facts with no conflict or overboarding concern specific to him, so the board's recommendation stands unrebutted."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "LLY-2026-05-04-1d",
+   "method": "board",
+   "first": [
+    "against",
+    "with",
+    "against"
+   ],
+   "final": [
+    "against",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 55,
+     "quote": "We may not support the election of a chairperson who is also the CEO of the company.",
+     "argument": "The \"may not support\" language (not \"will not support\") signals discretion, and Ricks has held combined Chair/CEO since 2017 with a documented lead independent director structure\u2014unchanged facts NBIM has presumably weighed before. Precedent seat's point that no dissent example here matches this fact pattern is fair, but the guideline's explicit flag on combined roles still tips against, given no counter-evidence of prior acceptance at Lilly specifically."
+    },
+    {
+     "vote": "with",
+     "confidence": 58,
+     "quote": "2026-05-01, Leidos Holdings, Inc.: Elect Director Thomas A. Bell. Board said For, NBIM voted For.",
+     "argument": "No cited past vote shows NBIM actually withholding on a combined Chair/CEO absent other red flags; the dissent pattern here is exclusively attendance/overboarding. Ricks has held this dual role since 2017 and presumably been re-elected without recorded opposition, suggesting \"may not support\" is discretionary and rarely triggered alone. I maintain with, as neither other seat cites an actual past against-vote on this specific issue."
+    },
+    {
+     "vote": "with",
+     "confidence": 56,
+     "quote": "We may not support the election of a chairperson who is also the CEO of the company.",
+     "argument": "The guideline uses \"may not support,\" weaker than the \"will not support\" language used elsewhere for hard rules, signaling discretion rather than an automatic bar. Combined with a strong, clearly-defined lead independent director, fully independent committees, and no disclosed attendance/overboarding issues, this discretionary factor alone is unlikely to overcome NBIM's strong baseline deference to boards."
+    }
+   ],
+   "question": "Has NBIM voted For or Against/Withhold on David Ricks's election in any prior Eli Lilly annual meeting since he became Chair/CEO in 2017?",
+   "failures": 0
+  },
+  {
+   "case_id": "LLY-2026-05-04-2",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 75,
+     "quote": "We will not support a remuneration policy or report where there is clear misalignment between remuneration and long-term value creation.",
+     "argument": "No \"will not support\" trigger is met: holding periods exist (one year), severance is standard 2x, ownership far exceeds requirements, and pay tracks exceptional TSR. The 5-10yr lock-in is only a \"should\" preference, not a hard bar. Company's own history shows NBIM accepted identical one-year holding structure in 2024/2025, confirming the preference doesn't override otherwise-aligned pay."
+    },
+    {
+     "vote": "with",
+     "confidence": 78,
+     "quote": "2024-05-06, Eli Lilly and Company: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted For.",
+     "argument": "Eli Lilly's own two-year voting history (2025, 2024) shows NBIM supporting this same program with no flagged change in facts. The 2026-season Against votes (Ameriprise, Coca-Cola, Wells Fargo, AutoNation) reflect those companies' own pension/severance issues, not Lilly's, and no such issue is documented here. Company-specific precedent outweighs the sector-wide dissent rate."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "Lilly's TSR over the performance period was 190.1 percent compared to median peer TSR of 22.0 percent.",
+     "argument": "No new fact against my view emerged. Pay is strongly performance-linked (200% RVA/SVA payouts tied to outsized TSR), ownership multiples are extreme, and NBIM itself approved this same program in 2024-2025 with 96% shareholder support. The one-year holding period is a \"should\" preference, not a \"will not support\" trigger, consistent with the Rulebook seat's view."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "LLY-2026-05-04-3",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 91,
+     "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+     "argument": "No seat identified a disqualifying fact: auditor name disclosed, no evidence of excessive non-audit fees, no unexplained replacement, and the Audit Committee documented an independence review. This matches the guideline's narrow negative conditions, none triggered here. All three other seats converge on the same reading, and I find no overlooked rule or fact to warrant disagreement."
+    },
+    {
+     "vote": "with",
+     "confidence": 93,
+     "quote": "2024-05-06, Eli Lilly and Company: Ratify Ernst & Young LLP as Auditors. Board said For, NBIM voted For.",
+     "argument": "Direct precedent: NBIM voted For on this exact EY ratification at Eli Lilly in 2025 and 2024, and For on EY ratification at four other large companies in 2026. No dissent appears anywhere in 212 similar recent resolutions. No seat identified new facts (fee issues, adverse opinions) distinguishing this year from prior ones."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "The Audit Committee discussed with the company's internal and independent auditors the overall scope and plans for their respective audits",
+     "argument": "No other seat found disqualifying facts: no excessive non-audit fees, no unexplained replacement, no adverse opinion, and the Audit Committee's documented annual evaluation plus Sarbanes-Oxley safeguards support reappointment. This matches NBIM's unbroken support for EY at Lilly in 2024 and 2025, with no changed circumstances disclosed this year."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "LLY-2026-05-04-4",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 98,
+     "quote": "We will support a proposal to declassify the board.",
+     "argument": "All evidence aligns: the guideline explicitly supports declassification, matching the proposal's shift to one-year terms by 2027. No seat found a contrary fact\u2014prior identical votes at Lilly (2024, 2025) and peers confirm consistency. No counterargument against this view exists in the record, so I maintain support."
+    },
+    {
+     "vote": "with",
+     "confidence": 97,
+     "quote": "2025-05-05, Eli Lilly and Company: Declassify the Board of Directors. Board said For, NBIM voted For.",
+     "argument": "NBIM voted For on this exact Eli Lilly declassification proposal in 2024 and 2025, and has supported identical proposals at other companies this cycle. No seat found contrary facts; the other seats' points reinforce rather than contradict this precedent, so no change warranted."
+    },
+    {
+     "vote": "with",
+     "confidence": 97,
+     "quote": "management is putting forth for consideration at the Annual Meeting proposals to amend our articles of incorporation to eliminate the classified board structure",
+     "argument": "All evidence aligns: the board itself proposed eliminating the classified structure, matching NBIM's explicit guideline to support declassification and its identical For votes at this same company in 2024 and 2025. No new fact (e.g., failed prior-year disclosure issue) undermines this. The other seats' points reinforce rather than contradict mine; nothing changes my view."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "LLY-2026-05-04-5",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 93,
+     "quote": "We will support a proposal to abolish anti-takeover measures.",
+     "argument": "No seat found a conflicting fact. The guideline explicitly opposes supermajority voting as a control-enhancing mechanism and supports abolishing such measures, matching this resolution exactly. Precedent and company context reinforce rather than contradict this. I see no counter-evidence requiring a different vote."
+    },
+    {
+     "vote": "with",
+     "confidence": 96,
+     "quote": "2024-05-06, Eli Lilly and Company: Eliminate Supermajority Vote Requirement. Board said For, NBIM voted For.",
+     "argument": "All three seats align; no genuine conflict. NBIM voted For on this exact Eli Lilly resolution in 2024 and 2025, and has supported identical proposals at four other large-cap companies in the past year with zero dissents in this category. Nothing distinguishes this year's facts from that unbroken precedent."
+    },
+    {
+     "vote": "with",
+     "confidence": 97,
+     "quote": "Many shareholders believe that supermajority voting requirements impede accountability to shareholders and contribute to board and management entrenchment.",
+     "argument": "Eliminating supermajority voting removes an entrenchment mechanism and aligns with shareholder-rights principles; board has resubmitted this proposal repeatedly after strong majority support, consistent with NBIM's past votes on this exact item in 2024/2025 and at peer companies. No facts differ here. Unanimous with other seats confirms this is clear-cut."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "LLY-2026-05-04-6",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "with"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 75,
+     "quote": "We will support a proposal to separate the roles of chairperson and CEO.",
+     "argument": "The Company seat's point about 11/12 independent directors and a lead independent director doesn't distinguish Lilly from Ryder/Gilead/Corning/Avery Dennison, which likely had similar safeguards yet still lost NBIM's support this cycle. The guideline's \"will support\" commitment to separation proposals, applied consistently four times already this season, outweighs BlackRock's single 2024 exception."
+    },
+    {
+     "vote": "against",
+     "confidence": 72,
+     "quote": "2026-04-30, Avery Dennison Corporation: Require Independent Board Chair. Board said Against, NBIM voted For.",
+     "argument": "The Company seat's BlackRock analogy is the key counter-precedent, but it's an outlier from 2024; all four 2026-season independent-chair votes (Ryder, Gilead, Corning, Avery Dennison) went against the board despite similar lead-independent-director safeguards. Lilly's case (strong lead independent director, 11/12 independent) closely resembles those companies' likely defenses, not BlackRock's unique founder-CEO situation, so recent pattern dominates."
+    },
+    {
+     "vote": "against",
+     "confidence": 68,
+     "quote": "The board must establish clear mechanisms to ensure effective oversight. We believe shareholders are best served when the chairperson and CEO roles are held by different individuals.",
+     "argument": "The BlackRock precedent is from 2024 and may not reflect current practice; this season NBIM has voted \"For\" independent-chair proposals at Ryder, Gilead, Corning and Avery Dennison\u2014all with similarly strong lead-independent-director frameworks\u2014showing such safeguards no longer suffice to save a combined chair/CEO structure. Lilly's governance features are not meaningfully stronger than those peers'."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "LLY-2026-05-04-7",
+   "method": "board",
+   "first": [
+    "with",
+    "against",
+    "with"
+   ],
+   "final": [
+    "with",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 55,
+     "quote": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "Precedent seat's point is real, but the proxy shows Lilly's disclosure enhancements (state locator chart, trade-association lobbying percentages, Tier 1 CPA-Zicklin for two straight years) occurred before this meeting, narrowing gaps since 2024. The governing test is current gap-significance, not repetition of a prior vote regardless of changed facts."
+    },
+    {
+     "vote": "against",
+     "confidence": 58,
+     "quote": "2024-05-06, Eli Lilly and Company: Report on Lobbying Payments and Policy. Board said Against, NBIM voted For.",
+     "argument": "The company seat notes Lilly \"substantially enhanced\" disclosure since 2024, which could flip this from the 2024 For vote. But NBIM's pattern shows it keeps supporting these lobbying-report proposals at large-cap peers (Goldman, RTX, IBM, Carrier) even against improved-disclosure defenses, and Lilly's own exact precedent is For. Disclosure enhancement alone hasn't been shown to change NBIM's pattern at this specific company."
+    },
+    {
+     "vote": "against",
+     "confidence": 58,
+     "quote": "with an analysis of Lilly\u2019s disclosures finding 25 out of 48 states did not disclose amounts spent",
+     "argument": "Precedent seat is right that this is the identical proposal NBIM supported in 2024 against this same board, and the pattern held for nearly every peer (Goldman, RTX, IBM, Carrier) through 2025-26. While Lilly's disclosure has improved (Tier 1 CPA-Zicklin, trade-association lobbying percentages), state-level gaps the proposal cites (25 of 48 states undisclosed) remain unaddressed, so I don't see enough change to break the pattern."
+    }
+   ],
+   "question": "Does Lilly's current disclosure still leave significant gaps in state-level lobbying reporting, or have the 2026 enhancements meaningfully closed that specific gap?",
+   "failures": 0
+  }
+ ],
+ "left_out": []
+}

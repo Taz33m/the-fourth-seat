@@ -1,0 +1,882 @@
+{
+ "model": "claude-sonnet-5",
+ "meeting": {
+  "id": "2065244",
+  "company": "McDonald's Corporation",
+  "ticker": "MCD",
+  "date": "2026-05-20",
+  "type": "Annual",
+  "country": "United States"
+ },
+ "resolutions": [
+  {
+   "meeting_id": "2065244",
+   "number": "1a",
+   "title": "Elect Director Anthony Capuano",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "1b",
+   "title": "Elect Director Kareem Daniel",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "1c",
+   "title": "Elect Director Lloyd Dean",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "1d",
+   "title": "Elect Director Catherine Engelbert",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "1e",
+   "title": "Elect Director James Farley, Jr.",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "1f",
+   "title": "Elect Director Margaret Georgiadis",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "1g",
+   "title": "Elect Director Michael Hsu",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "1h",
+   "title": "Elect Director Christopher Kempczinski",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "1i",
+   "title": "Elect Director Jennifer Taubert",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "1j",
+   "title": "Elect Director Paul Walsh",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "1k",
+   "title": "Elect Director Amy Weaver",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "1l",
+   "title": "Elect Director Miles White",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "2",
+   "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "3",
+   "title": "Ratify Ernst & Young LLP as Auditors",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "4",
+   "title": "Require Independent Board Chair",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "For",
+   "reason": "The board should exercise objective judgement on corporate affairs and be able to make decisions independently of management. The board must establish clear mechanisms to ensure effective oversight. We believe shareholders are best served when the chairperson and CEO roles are held by different individuals.",
+   "guidelines": [
+    "Separation of chairperson and CEO"
+   ]
+  },
+  {
+   "meeting_id": "2065244",
+   "number": "5",
+   "title": "Provide Right to Act by Written Consent",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "For",
+   "reason": "Shareholders should in certain circumstances have the opportunity to raise issues of material importance without having to wait for management to schedule a meeting. All proposals subject to shareholder approval should be presented as individual items, and the vote tally should be published.",
+   "guidelines": []
+  }
+ ],
+ "outcomes": [
+  {
+   "case_id": "MCD-2026-05-20-1a",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles to fulfil effectively his or her responsibilities",
+     "argument": "No guideline threshold is triggered: Capuano is independent, holds only one other public board seat (well under the five-board/two-chair cap), and no attendance or conduct issues are disclosed. The overboarding and attendance rules are the only applicable tests, and the facts clearly fall within them."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2024-05-22, McDonald's Corporation: Elect Director Anthony Capuano. Board said For, NBIM voted For.",
+     "argument": "Direct two-year precedent (2024, 2025) of NBIM voting For on this same director at this same company, with no new disqualifying facts disclosed this cycle, outweighs any speculative concern. All three other seats independently converge on \"with,\" and no evidence contradicts this."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Mr. Capuano brings to our Board over 25 years of leadership experience gained from his senior executive roles, including president and chief executive officer, at Marriott.",
+     "argument": "All seats converge: no disclosed facts trigger any NBIM guideline (independence, overboarding at 1 other board, attendance, committee conflicts). NBIM supported Capuano in 2024 and 2025 with identical circumstances. Nothing in this proxy changes that analysis, so consistency favors supporting the board again."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-1b",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "Our starting point when deciding how to vote is to support the board.",
+     "argument": "No condition for withholding is met: Daniel is deemed independent, holds no other public boards (no overboarding), met the 75% attendance bar, and isn't an executive on Audit/Compensation committees. The other seats' points reinforce rather than contradict this; nothing in the guidelines' \"will not support\" clauses applies here."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "2025-05-20, McDonald's Corporation: Elect Director Kareem Daniel. Board said For, NBIM voted For.",
+     "argument": "Direct precedent: NBIM voted For Kareem Daniel at McDonald's in both 2024 and 2025, same company, same director, with no new adverse facts (attendance, independence, overboarding, misconduct) disclosed this year. The other seats' points about committee role and skills don't change this; repeated prior support is the strongest signal."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "Each of our Directors attended at least 75% of the total number of meetings of our Board and the respective Committees on which they served in 2025.",
+     "argument": "All three seats converge on the same facts: Daniel is independent, not overboarded, met attendance thresholds, and NBIM supported his election in both 2024 and 2025 with no adverse developments disclosed here. No guideline trigger (misconduct, low attendance, overcommitment) is met. I see no basis to diverge from consistent prior treatment."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-1c",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline condition is triggered: Dean is independent, chairs Compensation Committee with no executive conflict, sits within board-limit policy, and attendance met the 75% threshold. Prior two years NBIM supported him with identical facts. The other seats' points align with this and none surface a new adverse fact distinguishing this year."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "2024-05-22, McDonald's Corporation: Elect Director Lloyd Dean. Board said For, NBIM voted For.",
+     "argument": "All three other analyses converge with precedent: NBIM supported Dean in 2024 and 2025 at McDonald's, unlike Kempczinski who was opposed specifically on chair/CEO independence grounds. No seat identified any new adverse fact (attendance, overboarding, committee conflict) distinguishing 2026 from prior years, so the two-year pattern of support stands unchallenged."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Each of our Directors attended at least 75% of the total number of meetings of our Board and the respective Committees on which they served in 2025.",
+     "argument": "All three seats converge: Dean is independent, within overboarding limits, met attendance thresholds, chairs Compensation Committee, and NBIM supported him in 2024 and 2025 with no adverse facts since. No guideline trigger (independence, attendance, conflict, overboarding) is met. No critic-skipped fact changes this analysis."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-1d",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "The audit committee should have a majority of independent, shareholder-elected members.",
+     "argument": "All seats converge: no stated guideline trigger fires against Engelbert. She's independent, chairs Audit & Finance (majority independent satisfied), and precedent shows NBIM supported her in 2024-2025 while distinguishing Kempczinski's chair/CEO issue as the sole concern. No contrary fact (attendance, overboarding, audit failure) is disclosed."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2024-05-22, McDonald's Corporation: Elect Director Catherine Engelbert. Board said For, NBIM voted For.",
+     "argument": "Direct precedent confirms this: NBIM voted For Engelbert in both 2025 and 2024 at McDonald's while simultaneously opposing Kempczinski specifically over the chair/CEO combination. No new fact here (attendance, independence, overboarding) distinguishes Engelbert's 2026 nomination from those prior years, so consistent precedent supports voting with the board again."
+    },
+    {
+     "vote": "with",
+     "confidence": 91,
+     "quote": "Ms. Engelbert brings to our Board a wealth of experience in global business operations, finance, leadership, brand, customer strategy, financial reporting and internal controls, and risk management matters",
+     "argument": "All three seats align: Engelbert is independent, chairs Audit & Finance with clear financial expertise, attendance thresholds appear met, and NBIM supported her identically in 2025 and 2024 with no new adverse facts (no attendance lapse, overboarding, or governance failure) disclosed this year. No evidence contradicts this consensus."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-1e",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "Our starting point when deciding how to vote is to support the board. We participate in electing the board and entrust it with running the company.",
+     "argument": "No guideline condition for withholding\u2014independence, time commitment, attendance, or diversity\u2014is triggered by disclosed facts; Farley is independent with two boards (one being vacated), well under the five-board/overboarding threshold. The Company seat's overboarding mitigation point is valid and reinforces, not undermines, this reading. Default support applies."
+    },
+    {
+     "vote": "with",
+     "confidence": 68,
+     "quote": "2026-05-19, PayPal Holdings, Inc.: Elect Director Joy Chik. Board said For, NBIM voted For.",
+     "argument": "No comparable McDonald's precedent exists for Farley specifically, but the pattern across recent large-cap director elections (Kilroy, Rexford, Middleby, PayPal) shows NBIM votes \"For\" independent nominees absent flagged issues like overboarding, attendance, or diversity gaps. Farley has none disclosed here, unlike the Against/Withhold examples which all cite a specific triggering fact."
+    },
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "Harley-Davidson announced that Mr. Farley will not stand for re-election as a member of the board of directors when his term as director ends",
+     "argument": "All three independent reviews converge: Farley is a newly elected, independent director with directly relevant global-operations/consumer-brand experience, no attendance or overboarding issues (Harley-Davidson exit pending), and no triggered guideline for withholding support. No fact or rule was surfaced that overrides the default of supporting board nominees."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-1f",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Our starting point when deciding how to vote is to support the board. We participate in electing the board and entrust it with running the company.",
+     "argument": "No independence, attendance, accountability or committee-conflict condition from the guidelines is triggered for Georgiadis individually; she is deemed independent, meets attendance, and qualifies as audit financial expert. Nothing in the other seats' points changes this\u2014no new rule or fact surfaces."
+    },
+    {
+     "vote": "with",
+     "confidence": 91,
+     "quote": "2024-05-22, McDonald's Corporation: Elect Director Margaret Georgiadis. Board said For, NBIM voted For.",
+     "argument": "Direct, repeated precedent: NBIM voted For on this same director at this same company in both 2025 and 2024, and the proxy shows no change in her independence, committee role, or attendance. No seat identified any new adverse fact warranting departure."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Her experience as a senior executive at large global businesses affords her a broad knowledge of global consumer businesses, as well as of technology and cybersecurity, digital consumer insights, e-commerce and marketing.",
+     "argument": "No seat identified any independence, attendance, conflict, or accountability failure specific to Georgiadis. She's deemed independent, an audit committee financial expert, and NBIM supported her identical election in 2024 and 2025 with no disclosed change in circumstances. The unanimous \"with\" finding across all three evidentiary angles confirms no ground for dissent exists here."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-1g",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles to fulfil effectively his or her responsibilities at the company",
+     "argument": "No guideline condition for withholding is triggered: Hsu is independent, on 2 boards (under the 5-board cap), meets attendance, and has no conflicts on Audit/Corporate Responsibility committees. Others' points reinforce rather than contradict this\u2014no new adverse fact surfaces. Consistent with 2024/2025 \"For\" votes, the default \"support the board\" principle governs."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-05-20, McDonald's Corporation: Elect Director Michael Hsu. Board said For, NBIM voted For.",
+     "argument": "Direct, repeated precedent: NBIM voted For on this same director, Michael Hsu, at McDonald's in both 2024 and 2025, with no new adverse facts presented this year. The other seats' points (independence, attendance, board count, committee role) reinforce rather than contradict this precedent, so there's no basis to deviate."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "His qualification as an \"audit committee financial expert\" is also an important attribute as a member of our Audit & Finance Committee.",
+     "argument": "No seat identified independence, attendance, overboarding, or conduct issues for Hsu; he's independent, on only two boards, and serves capably on Audit & Finance. NBIM backed him in 2024 and 2025 with identical facts. The strongest counter\u2014board combined chair/CEO concerns\u2014applies to Kempczinski, not Hsu, so it doesn't change this individual election."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-1h",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "against"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 88,
+     "quote": "We may not support the election of a chairperson who is also the CEO of the company.",
+     "argument": "Kempczinski remains combined Chairman/CEO with no founder exception and no new mitigating structural measure beyond the Lead Independent Director role already deemed insufficient in 2024-2025. The Company's performance-based rationale doesn't satisfy a structural guideline on role separation."
+    },
+    {
+     "vote": "against",
+     "confidence": 90,
+     "quote": "The roles of chairperson and CEO should not be held by the same individual.",
+     "argument": "The exact same fact pattern recurred for a third straight year: Kempczinski remains Chairman/CEO. NBIM voted Against in both 2024 and 2025 on this identical basis, with no founder exception applying. No seat identified any new mitigating measure or structural change in the 2026 proxy beyond what was already rejected twice, so the precedent holds."
+    },
+    {
+     "vote": "against",
+     "confidence": 82,
+     "quote": "Christopher Kempczinski was elected Chairman of the Board and Miles White was elected as the Lead Independent Director following the 2024 Annual Shareholders\u2019 Meeting.",
+     "argument": "No seat identified a new structural fact\u2014same combined Chairman/CEO role, same Lead Independent Director arrangement that NBIM already found insufficient in 2024 and 2025. The company's \"flexible leadership\" rationale is unchanged rhetoric, not a new safeguard. Without evidence of altered facts, consistency with guidelines and precedent both point against."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-1i",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No triggering condition applies: Taubert is deemed independent, sits only on Compensation and Corporate Responsibility (not audit/remuneration conflict), has no overboarding, and met attendance thresholds. NBIM backed her identical nomination in 2024 and 2025 with no adverse facts disclosed here. Other seats' points confirm rather than contradict this; nothing new changes the analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-05-20, McDonald's Corporation: Elect Director Jennifer Taubert. Board said For, NBIM voted For.",
+     "argument": "All seats converge: NBIM has twice voted \"For\" Taubert's election (2024, 2025) with no committee, attendance, or conduct issues noted. No new adverse fact appears here\u2014same independent status, no audit role, no overboarding. Precedent strongly favors continued support; nothing in the record suggests a change."
+    },
+    {
+     "vote": "with",
+     "confidence": 86,
+     "quote": "Each of our Directors attended at least 75% of the total number of meetings of our Board and the respective Committees on which they served in 2025.",
+     "argument": "No new adverse fact appears versus 2024/2025 when NBIM supported this same nominee. Taubert is independent, sits only on Compensation and Corporate Responsibility (not audit), has no overboarding issue, and met attendance thresholds. The other seats' points about precedent and rule-compliance are correct and unrebutted; nothing in the proxy suggests governance failures tied to her specifically."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-1j",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No triggering condition applies to Walsh: he's deemed independent, met the 75% attendance threshold, and holds no non-independent committee seats. The other seats' points (precedent, independence disclosure) reinforce rather than contradict this\u2014none identify a guideline breach. I maintain my vote."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2025-05-20, McDonald's Corporation: Elect Director Paul Walsh. Board said For, NBIM voted For.",
+     "argument": "Direct precedent: NBIM voted For Paul Walsh at McDonald's in both 2024 and 2025 under identical board recommendation and no indication of changed circumstances (independence, attendance, misconduct). Repeated consistent support is the strongest signal of likely continuation."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Based on its review, our Board determined that none of our non-management Directors (Anthony Capuano, Kareem Daniel, Lloyd Dean, Catherine Engelbert, James Farley, Jr., Margaret Georgiadis, Michael Hsu, Jennifer Taubert, Paul Walsh, Amy Weaver, and Miles White) have a material relationship with our Company and that all of such non-management Directors are independent.",
+     "argument": "All three seats converge on the same conclusion with no conflicting fact raised. Walsh is board-determined independent, meets attendance/tenure norms, and NBIM has twice before voted For him on identical facts (committee chair, tenure). No new disclosed issue (attendance lapse, over-boarding, misconduct) changes that assessment this year."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-1k",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "We will not support the election of any non-executive, non-independent director if the board does not have at least 50 percent independent members.",
+     "argument": "No other seat found a trigger I missed. Weaver is deemed independent, on Audit & Finance/Governance only (no exec-director committee conflicts), zero other public boards, and attendance meets the 75% threshold. No guideline condition for withholding support is met, consistent with NBIM's own 2024/2025 For votes on her."
+    },
+    {
+     "vote": "with",
+     "confidence": 91,
+     "quote": "2024-05-22, McDonald's Corporation: Elect Director Amy Weaver. Board said For, NBIM voted For.",
+     "argument": "Precedent is unambiguous: NBIM voted For on this same director, Amy Weaver, in both 2025 and 2024. All three other seats agree no adverse facts have changed. No dissenting rule or new concern is raised anywhere in the documents, so direct repeat precedent dominates."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "Age: 59 Board Tenure: 3 years Other Public Company Directorships: \u00a7 None | Committee Memberships: \u00a7 Audit & Finance \u00a7 Governance",
+     "argument": "No new adverse fact appears: Weaver is deemed independent, sits on no other public boards, serves on Audit & Finance and Governance only, and NBIM supported her in both 2024 and 2025. The other seats' points are correct and I see nothing in the proxy contradicting them."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-1l",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "All three seats agree: no guideline condition (independence, attendance, overboarding, committee conflict) is triggered for White himself, who is independent and chairs Governance. The chair/CEO separation concern applies to Kempczinski's election, not White's\u2014a separate resolution. Prior identical facts (2024, 2025) produced \"For\" votes with no changed circumstances disclosed here."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-05-20, McDonald's Corporation: Elect Director Miles White. Board said For, NBIM voted For.",
+     "argument": "Same arrangement NBIM approved twice before: White as Lead Independent Director under combined Chairman/CEO Kempczinski. No disclosed change in White's independence, attendance, or duties this cycle, so the established precedent controls despite NBIM's continued objection to Kempczinski's dual role."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "Christopher Kempczinski was elected Chairman of the Board and Miles White was elected as the Lead Independent Director following the 2024 Annual Shareholders' Meeting.",
+     "argument": "White is independent, chairs Governance, and served as Lead Independent Director with defined oversight duties. NBIM supported identical facts in 2024 and 2025. No adverse facts on attendance, overboarding, or independence appear here. The chair/CEO combination concern attaches to Kempczinski, not to White's own election."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-2",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "We will not support a remuneration policy or report where there is clear misalignment between remuneration and long-term value creation.",
+     "argument": "No seat identified clear misalignment or structural red flags; all cite below-target payouts, no CIC/gross-up arrangements, and unchanged company history (For in 2024/2025). This matches the guideline threshold for withholding support, which requires \"clear misalignment\" \u2014 not met here. I maintain my vote."
+    },
+    {
+     "vote": "with",
+     "confidence": 81,
+     "quote": "2024-05-22, McDonald's Corporation: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted For.",
+     "argument": "All three seats converge, and rightly so: NBIM voted \"For\" on this exact McDonald's say-on-pay resolution in both 2024 and 2025 with no material change in pay structure. The 2026 industry-wide dissents (PayPal, United, Howmet, Motorola) lack stated company-specific facts matching McDonald's; precedent of repeated approval at this same company outweighs sector trend."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "resulting in a Corporate Short-Term Cash Incentive Plan (\"STIP\") payout factor for the named executive officers (\"NEOs\") of 76.4%",
+     "argument": "All three seats converge, and I agree: pay outcomes tracked below-target performance (76.4% STIP, 82.2% PRSU), with no CIC/employment agreements or gross-ups, consistent with the unchanged structure NBIM approved in 2024 and 2025. No fact here meets a \"we will not support\" trigger in the guidelines."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-3",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+     "argument": "The decisive guideline is the non-audit fee cap: NBIM withholds support only if non-audit fees exceed 50% of total fees in two consecutive years. Here tax fees were $0.8M/$13.7M (2025) and $0.6M/$11.4M (2024)\u2014well under threshold. No other \"will not support\" trigger (undisclosed name, unexplained change, adverse opinion) applies. All three seats converge independently; nothing rebuts this."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2024-05-22, McDonald's Corporation: Ratify Ernst & Young LLP as Auditors. Board said For, NBIM voted For.",
+     "argument": "Direct precedent: NBIM voted For EY ratification at this same company in 2024 and 2025, and again at four other large-cap companies in 2026. No seat identified any changed fact (fee ratios remain well under thresholds, no auditor-switch or adverse opinion). Consistent pattern across years and peers strongly predicts continuation; nothing here is novel enough to break it."
+    },
+    {
+     "vote": "with",
+     "confidence": 91,
+     "quote": "In assessing independence, our Audit & Finance Committee reviews the fees we have paid to EY, including those related to both audit and non-audit",
+     "argument": "All three seats converge on the same conclusive fact: non-audit fees ($0.8M/$13.7M in 2025, $0.6M/$11.4M in 2024) stay far under NBIM's 50% threshold, with no adverse opinion, undisclosed auditor, or unexplained change. Combined with unbroken prior McDonald's and 2026-season EY ratification approvals, nothing here meets any stated \"will not support\" condition."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-4",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "against"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 82,
+     "quote": "We will support a proposal to separate the roles of chairperson and CEO.",
+     "argument": "The controlling guideline unconditionally commits NBIM to support separation proposals, with no stated LID carve-out. The Company seat's LID argument addresses a different, softer guideline (\"may not support\" combined chair/CEO election), not this one. Since the guideline's \"will support\" language is unqualified and the facts (combined Chair/CEO) squarely match, the proposal should be backed, aligning with precedent at Amgen/JPMorgan/ICE/Morgan Stanley."
+    },
+    {
+     "vote": "against",
+     "confidence": 83,
+     "quote": "Require Independent Board Chair. Board said Against, NBIM voted For. Reason: The board should exercise objective judgement on corporate affairs and be able to make decisions independently of management.",
+     "argument": "The company seat's LID argument doesn't overcome the pattern: NBIM voted \"for\" identical independent-chair proposals at four other large US companies this same season (Amgen, JPMorgan, ICE, Morgan Stanley), all against board recommendation, despite those boards likely having similar LID safeguards. No precedent shows NBIM accepting a combined-role defense for this proposal type."
+    },
+    {
+     "vote": "against",
+     "confidence": 78,
+     "quote": "We will support a proposal to separate the roles of chairperson and CEO.",
+     "argument": "The precedent seat's 4-for-4 record on this identical proposal type, combined with the explicit guideline \"we will support a proposal to separate the roles,\" outweighs my LID argument. McDonald's LID powers (succession, agenda input, shareholder liaison) are generically similar to safeguards other boards likely cited too, yet NBIM still voted against those boards. Nothing in the proxy distinguishes McDonald's case enough to expect a different outcome."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "MCD-2026-05-20-5",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "with"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 63,
+     "quote": "Shareholders should in certain circumstances have the opportunity to raise issues of material importance without having to wait for management to schedule a meeting.",
+     "argument": "The Company seat's disenfranchisement concern is about implementation details, not a condition in NBIM's guideline itself, which simply affirms shareholders should sometimes raise material issues without waiting for board-called meetings. NBIM has applied this guideline to support identical written-consent proposals at four large-cap peers in 2026 alone, with no stated exception for companies offering special-meeting rights or engagement programs."
+    },
+    {
+     "vote": "against",
+     "confidence": 63,
+     "quote": "2026-05-19, United Airlines Holdings, Inc.: Provide Right to Act by Written Consent. Board said Against, NBIM voted For.",
+     "argument": "The company seat's disenfranchisement argument mirrors reasoning McDonald's and other boards always offer, yet NBIM voted For (against board) at United, Verisik, Cboe, and Wyndham in 2026 despite similar special-meeting alternatives. Only BorgWarner was an exception, with no distinguishing facts shown here for McDonald's. The 2026 large-cap pattern is the closest precedent and outweighs the board's standard rationale."
+    },
+    {
+     "vote": "against",
+     "confidence": 58,
+     "quote": "we provide that shareholders that collectively own at least 25% of the outstanding shares of the Company's common stock for at least one year have the ability to request that a special meeting be held",
+     "argument": "I maintained that MDs 25% special-meeting right and 45%+ engagement are real safeguards. But the precedent seat's point is decisive: NBIM voted For against the board at four 2026 large-cap peers with essentially the same boilerplate defenses (special meeting thresholds, engagement programs), showing those safeguards haven't swayed NBIM lately. McDonald's offers no distinguishing fact to break that pattern."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  }
+ ],
+ "left_out": []
+}

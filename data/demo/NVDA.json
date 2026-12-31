@@ -1,0 +1,886 @@
+{
+ "model": "claude-sonnet-5",
+ "meeting": {
+  "id": "2084342",
+  "company": "NVIDIA Corporation",
+  "ticker": "NVDA",
+  "date": "2026-06-24",
+  "type": "Annual",
+  "country": "United States"
+ },
+ "resolutions": [
+  {
+   "meeting_id": "2084342",
+   "number": "1a",
+   "title": "Elect Director Tench Coxe",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "1b",
+   "title": "Elect Director John O. Dabiri",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "1c",
+   "title": "Elect Director Jen-Hsun Huang",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "1d",
+   "title": "Elect Director Dawn Hudson",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "1e",
+   "title": "Elect Director Harvey C. Jones",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "1f",
+   "title": "Elect Director Melissa B. Lora",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "1g",
+   "title": "Elect Director Stephen C. Neal",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "1h",
+   "title": "Elect Director A. Brooke Seawell",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "1i",
+   "title": "Elect Director Aarti Shah",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "1j",
+   "title": "Elect Director Mark A. Stevens",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "2",
+   "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "3",
+   "title": "Ratify PricewaterhouseCoopers LLP as Auditors",
+   "by_shareholder": false,
+   "rec": "For",
+   "vote": "For",
+   "reason": "",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "4",
+   "title": "Adopt Simple Majority Vote",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "For",
+   "reason": "Anti-takeover measures are generally not in the interest of shareholders, and the introduction of such measures should, at a minimum, be subject to shareholder approval. We define anti-takeover measures to include any mechanism likely to deter or frustrate takeovers.",
+   "guidelines": []
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "5",
+   "title": "Report on Risks of Excluding Faith-Based Employee Resource Groups",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal that does not address a material sustainability risk or salient issue for the sector.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "6",
+   "title": "Report on Risks of DEI Requirements in Hiring and Training",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "Against",
+   "reason": "We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk. We assess companies against our public expectations on environmental and social issues. We may consider direction of travel and pace of change as part of our assessments.",
+   "guidelines": [
+    "Shareholder proposals on sustainability"
+   ]
+  },
+  {
+   "meeting_id": "2084342",
+   "number": "7",
+   "title": "Issue Report Disclosing Emissions from Use of Sold Products",
+   "by_shareholder": true,
+   "rec": "Against",
+   "vote": "For",
+   "reason": "The board should account for material sustainability risks facing the company, and the broader environmental and social consequences of its operations and products. Sustainability disclosures should be aligned with applicable global reporting standards and frameworks to support investors in their analysis of risks and opportunities. Where a company\u2019s disclosure does not meet our needs as a financial investor, we will consider supporting a well-founded shareholder proposal calling for reasonable disclosure. We will not support a shareholder proposal that appears to impose a strategy or prescribe detailed methods, unrealistic timeframes or targets for implementation.",
+   "guidelines": [
+    "Corporate sustainability reporting"
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "case_id": "NVDA-2026-06-24-1a",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "A majority of shareholder-elected board members in a non-controlled company should be independent of management, dominant shareholders and related third parties.",
+     "argument": "No guideline condition is triggered: Coxe is independent, on AC/CC (not chairing committees he's conflicted on), attendance \u226575% board-wide, no overboarding (no other public boards listed), and board is majority independent. The other seats' points reinforce rather than undermine this; nothing changes my read."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2024-06-26, NVIDIA Corporation: Elect Director Tench Coxe. Board said For, NBIM voted For.",
+     "argument": "NBIM voted For Coxe at NVIDIA in 2024 and 2025, same director, same company. No new disqualifying facts emerge this year. All three seats agree; no genuine conflict exists to resolve, so precedent and rules converge cleanly on supporting the board again."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "Tench Coxe was a Managing Director of Sutter Hill Ventures, a venture capital investment firm, from 1989 to 2020",
+     "argument": "No new disqualifying fact appears: Coxe is independent, attended \u226575% of meetings, serves on only AC/CC with disclosed relevant expertise, and NBIM supported him identically in 2024 and 2025. The other seats' points confirm rather than challenge this; nothing in the proxy shows changed circumstances warranting dissent."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-1b",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No stated NBIM \"will not support\" trigger applies: Dabiri is independent, met the 75% attendance bar, no committee-conflict (not on remuneration/audit as executive), no overboarding. The other seats' points about precedent and credentials reinforce rather than contradict this; nothing changes my read."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2024-06-26, NVIDIA Corporation: Elect Director John O. Dabiri. Board said For, NBIM voted For.",
+     "argument": "Direct two-year precedent at this exact company for this exact nominee under identical \"For\" board recommendations, with no disclosed change in attendance, independence, or conduct this cycle. The other seats' points (credentials, attendance, no conflicts) reinforce rather than contradict this; nothing here distinguishes 2026 from 2024-2025."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "Each Board member attended 75% or more of the applicable meetings of the Board and of each committee on which he or she served during Fiscal 2026.",
+     "argument": "All three seats agree: Dabiri is independent, meets the 75% attendance bar, has no disclosed conflicts or committee violations, and NBIM supported him identically in 2024 and 2025 with no changed facts here. No stated guideline is triggered. I concur with the consensus."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-1c",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 85,
+     "quote": "we will not support the election of any non-executive, non-independent director if the board does not have at least 50 percent independent members",
+     "argument": "Board has 9 of 10 independent directors, meeting NBIM's 50% threshold; only Huang (CEO-founder) is non-independent, which the independence guideline permits. Precedent confirms this reading. No guideline bars a founder-CEO director where independence thresholds are satisfied, so I maintain my vote."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2025-06-25, NVIDIA Corporation: Elect Director Jen-Hsun Huang. Board said For, NBIM voted For.",
+     "argument": "Precedent is unanimous and direct: NBIM voted For Huang in 2024 and 2025 with identical facts (founder-CEO, sole non-independent director). No seat has identified any new adverse fact (e.g., attendance, misconduct, pay controversy) triggering a guideline exception. Consistent precedent is decisive; nothing here changes my analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "our Board determined that, except for Mr. Huang, all of our directors who currently serve on the Board are, and all of our directors who served on the Board during Fiscal 2026 were, \u201cindependent\u201d",
+     "argument": "All seats align: independence ratio (9/10) clears NBIM's 50% threshold, and NBIM voted For Huang in 2024-25 under the same founder-CEO, non-independent structure. No guideline or fact here\u2014disclosed related-party pay for children, audit/comp committee composition\u2014differs materially from prior years, so consistency favors supporting the board again."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-1d",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "We will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles",
+     "argument": "No guideline trigger applies: Hudson is independent, financial expert, chairs CC, meets attendance threshold, no overboarding. Other seats' points reinforce rather than contradict this; no new fact (e.g., failed say-on-pay, governance breach) surfaces to meet any \"we will not support\" condition."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2024-06-26, NVIDIA Corporation: Elect Director Dawn Hudson. Board said For, NBIM voted For.",
+     "argument": "Unchanged: identical nominee, same role, approved For in 2025 and 2024 with no new disqualifying facts raised here. Rulebook/Company seats' points reinforce rather than contradict this\u2014no overboarding, attendance, or independence issue distinguishes this year from prior precedent."
+    },
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "Dawn Hudson | 68 | 2013 | Former Chief Marketing Officer, National Football League & Former CEO Pepsi-Cola North America | \u00fc | \u00fc | CC Chairperson",
+     "argument": "Hudson meets all relevant NBIM thresholds: independent, financial expert, no overboarding, attendance \u226575%, no disclosed governance failures. Consistent with NBIM's own identical votes in 2024 and 2025. No new fact in this proxy changes that assessment."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-1e",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline condition for withholding is met: Jones is independent, an audit committee financial expert, holds no other public boards, and attendance exceeded 75%. Other seats' points on precedent and bio reinforce this; I see no overlooked rule triggering dissent."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2024-06-26, NVIDIA Corporation: Elect Director Harvey C. Jones. Board said For, NBIM voted For.",
+     "argument": "Direct two-year precedent at this same company with this same director, under unchanged facts (independent, financial expert, sole AC/NCGC role), is strong evidence. No seat identified a changed fact distinguishing this year's election, so consistency controls."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "He provides valuable insight into innovation strategies, research and development efforts, as well as management and development of our technical employees.",
+     "argument": "All three seats align, and no evidence rebuts them. Jones is independent, an audit-committee financial expert, has no other public board seats diluting focus, meets attendance thresholds, and NBIM has twice approved him at NVIDIA with unchanged facts. No governance failure, conflict, or committee-independence issue is disclosed that would trigger a withhold ground."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-1f",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 91,
+     "quote": "We will not support the election of a director who sits on more than five boards, holds more than two board chairs, or otherwise has too many board or management roles to fulfil effectively his or her responsibilities at the company.",
+     "argument": "No guideline condition triggers dissent: Lora is independent, an audit-committee financial expert, within board-count limits, and meets attendance thresholds. No committee conflict, overboarding, or accountability failure applies. Consistent with prior years' identical facts, confirming no change warrants opposing the board here."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "2024-06-26, NVIDIA Corporation: Elect Director Melissa B. Lora. Board said For, NBIM voted For.",
+     "argument": "Direct precedent: NBIM voted For on this same director at NVIDIA in both 2025 and 2024. No facts cited here (independence, attendance, committee role, one other board) differ from those prior years, so continuity favors voting with the board again."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "Melissa B. Lora | 63 | 2023 | Former President, Taco Bell International | \u00fc | \u00fc | AC, NCGC | 1",
+     "argument": "All three seats converge and I agree: Lora is independent, an audit-committee financial expert, serves on only one other public board, attendance meets threshold, and NBIM supported her identical candidacy in 2024 and 2025 with no changed facts. No critic has identified a new governance failure, conflict, or overboarding issue this cycle."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-1g",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline condition is triggered: Neal is independent, holds no other public boards, chairs NCGC, and attendance met the 75% threshold. Precedent at this exact company (2024, 2025 \"For\") under identical facts reinforces this. No countervailing fact raised by other seats changes the analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "2024-06-26, NVIDIA Corporation: Elect Director Stephen C. Neal. Board said For, NBIM voted For.",
+     "argument": "Direct precedent: NBIM voted \"For\" Neal at NVIDIA in 2024 and 2025 under essentially identical facts (independent Lead Director, NCGC chair, no overboarding, 75%+ attendance). No one found a changed fact this year to justify breaking that pattern, so precedent again predicts \"For.\""
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Each Board member attended 75% or more of the applicable meetings of the Board and of each committee on which he or she served during Fiscal 2026.",
+     "argument": "All three other seats converge and nothing contradicts them: Neal is independent, chairs NCGC, no overboarding, meets attendance, and NBIM backed him identically in 2024 and 2025. No fact in the proxy triggers any \"will not support\" trigger. Consensus plus unchanged facts confirms a routine \"with\" vote."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-1h",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "we will not support the election of a director who sits on more than five boards, holds more than two board chairs",
+     "argument": "Seawell meets all independence, expertise, attendance, and over-boarding thresholds; no guideline trigger applies. Other seats' points on precedent and facts are consistent with my reading\u2014nothing contradicts the rulebook analysis, so no basis to change."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "2024-06-26, NVIDIA Corporation: Elect Director A. Brooke Seawell. Board said For, NBIM voted For.",
+     "argument": "Two consecutive identical precedent votes (2024, 2025) on this same director with unchanged qualifications confirm NBIM's pattern of support. No seat identified a changed fact (attendance, board count, committee independence) that would break this precedent. I concur with the other seats."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Each Board member attended 75% or more of the applicable meetings of the Board and of each committee on which he or she served during Fiscal 2026.",
+     "argument": "Seawell remains independent, Audit Committee chair, financial expert, within overboarding limits, met attendance thresholds, and NBIM re-elected him unchanged in 2024/2025. No seat identified new adverse facts (e.g., audit issues, related-party concerns). Consistency with unbroken precedent and unmet guideline triggers supports backing the board again."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-1i",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 87,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No guideline threshold is breached: Shah is independent, meets 75% attendance, board has multiple women, no executive-conflict on AC/CC, and no disclosed governance/pay/audit failures. Matches NBIM's own prior For votes on this exact director. Other seats' points reinforce rather than contradict this; nothing new changes the analysis."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "2024-06-26, NVIDIA Corporation: Elect Director Aarti Shah. Board said For, NBIM voted For.",
+     "argument": "NBIM's own record shows two consecutive \"For\" votes on Shah's election at NVIDIA (2025, 2024) under identical board recommendation, and no evidence here of new attendance lapses, committee conflicts, or governance failures distinguishing this cycle. Repeated company-specific precedent with unchanged facts is the strongest predictor of continued support; nothing in the other seats' points identifies a changed circumstance that would override this."
+    },
+    {
+     "vote": "with",
+     "confidence": 90,
+     "quote": "Dr. Shah brings to the Board executive leadership and senior operating experience. Additionally she brings expertise in drug development and technical expertise in the areas of information technology, cybersecurity, advanced analytics, data sciences, and digital health.",
+     "argument": "No new facts change the analysis. Shah is independent, serves on AC/CC without executive conflicts, meets attendance and gender-diversity thresholds, and brings relevant tech/cybersecurity expertise. All three seats converge on no disclosed trigger for withholding, consistent with two prior years of NBIM \"For\" votes on this identical nominee."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-1j",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 88,
+     "quote": "We will not support the election of a director who has attended fewer than 75 percent of board meetings over the last two years.",
+     "argument": "No triggered guideline exists: Stevens is independent, has one other public board seat(none currently), meets attendance, and faces no committee-conflict (he's not on a committee requiring independence he lacks). Prior identical facts produced \"For\" in 2024-2025, and nothing here changes that analysis. No dissenting ground applies."
+    },
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "2024-06-26, NVIDIA Corporation: Elect Director Mark A. Stevens. Board said For, NBIM voted For.",
+     "argument": "Direct, repeated precedent: NBIM supported Stevens's election at this same company in 2025 and 2024 under identical facts (independent designation, CC/NCGC committees, no other public boards). No new fact in this proxy (attendance, overboarding, conflicts) distinguishes this year, so the precedent should hold."
+    },
+    {
+     "vote": "with",
+     "confidence": 89,
+     "quote": "Other Current Public Company Boards: None | Independent Director",
+     "argument": "All three seats agree the facts are unchanged: Stevens is independent, meets attendance/overboarding thresholds, holds no other public boards, and NBIM supported his election identically in 2024 and 2025. No guideline trigger (independence, conflicts, attendance, discharge concerns) is met by the proxy's disclosures. No new fact surfaces to warrant departing from direct precedent."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-2",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 77,
+     "quote": "We will not support a remuneration policy or report where we have significant concerns over the structure of the remuneration.",
+     "argument": "No new facts changed my view. The other seats confirm the key guideline: dissent requires \"significant concerns over the structure\" or misalignment with long-term value. NVIDIA's structure\u2014100% at-risk CEO pay, rigorous caps, clawback, ownership rules, consistent with the arrangement NBIM already approved in 2024-2025\u2014doesn't meet that bar. The Against votes elsewhere involved different facts not shown here."
+    },
+    {
+     "vote": "with",
+     "confidence": 76,
+     "quote": "2024-06-26, NVIDIA Corporation: Advisory Vote to Ratify Named Executive Officers' Compensation. Board said For, NBIM voted For.",
+     "argument": "NVIDIA's own two prior say-on-pay votes (2024, 2025) were both For under the same board/CC and comparable PSU/RSU structure, unlike this cycle's Against votes at other companies with different arrangements. The 2026 proxy shows continuity, not a new red flag, so company-specific precedent outweighs the broader dissent rate."
+    },
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "Given Mr. Huang's position as CEO, to even more tightly align his interests with stockholders, the CC determined that 100% of his equity grants should be at-risk and performance-based.",
+     "argument": "No seat surfaced a disqualifying fact: pay remains heavily performance-based, caps and clawback are intact, and NBIM itself approved this same structure in 2025 and 2024. The other \"against\" precedents cited involve different companies with distinct pay issues (e.g., pensions, severance), not analogous to NVIDIA's disclosed program here."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-3",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 92,
+     "quote": "We will not support the appointment of an auditor if the fees paid to the auditor for non-audit services exceed 50 percent of the total fees paid in two consecutive years.",
+     "argument": "All three seats converge on the same decisive fact: non-audit fees (~$3.2M of $13.4M total, ~24%) stay well under the 50% two-year threshold, PwC is named, and no unexplained auditor switch occurred. Direct NVIDIA precedent in 2024-2025 reinforces this. No countervailing fact (adverse opinion, material weakness, undisclosed auditor) appears anywhere in the record."
+    },
+    {
+     "vote": "with",
+     "confidence": 93,
+     "quote": "2024-06-26, NVIDIA Corporation: Ratify PricewaterhouseCoopers LLP as Auditors. Board said For, NBIM voted For.",
+     "argument": "All three seats align: direct precedent exists\u2014NBIM supported PwC at NVIDIA in 2025 and 2024, with no changed facts (fees proportion stable, auditor consistent, no disclosed concerns). No seat identified any new risk factor distinguishing this year's ratification from prior ones, so direct historical precedent controls."
+    },
+    {
+     "vote": "with",
+     "confidence": 91,
+     "quote": "Audit Fees (1) | $ | 10,166,400 | $ | 8,067,106",
+     "argument": "No seat raised a counterpoint against ratification; all three independently confirm non-audit fees are far below the 50% threshold and NBIM ratified PwC at NVIDIA in both prior years. No disclosure or replacement issues appear in the proxy. This is a routine audit ratification with no red flags, so I maintain support for the board."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-4",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "against"
+   ],
+   "final": [
+    "against",
+    "against",
+    "against"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 78,
+     "quote": "We will support a proposal to abolish anti-takeover measures.",
+     "argument": "The decisive rule is NBIM's anti-takeover guideline, which explicitly classes supermajority vote requirements among entrenching mechanisms and commits support for proposals abolishing them. The Company seat's point about \"resubmission fatigue\" explains the board's rationale but doesn't change that the substantive mechanism (supermajority voting) remains unabolished\u2014NBIM's guideline targets the provision itself, not the board's stated reason for resisting removal."
+    },
+    {
+     "vote": "against",
+     "confidence": 60,
+     "quote": "Anti-takeover measures are generally not in the interest of shareholders, and the introduction of such measures should, at a minimum, be subject to shareholder approval.",
+     "argument": "The closest precedents are the 8 identical \"Adopt Simple Majority Vote\" votes this year: NBIM broke with the board 5 times (Five Below, Henry Schein, Avis, OGE) citing anti-takeover logic, and sided with the board only 3 times (BJ's, Wells Fargo, Citizens Financial)\u2014all banks/financials, a distinguishable sector pattern. NVIDIA is not a financial, so the majority pattern applies. No NVDA-specific precedent exists, which the Company seat's point doesn't offset."
+    },
+    {
+     "vote": "against",
+     "confidence": 70,
+     "quote": "To effectuate Proposal 4, the Board would need to resubmit a proposal substantially similar to the 2025 A&R Charter Proposal for stockholder approval at a future annual meeting.",
+     "argument": "I maintain against. The board's \"resubmission fatigue\" rationale is procedural, not substantive\u2014it doesn't dispute that supermajority provisions are entrenching. Rulebook and Precedent seats both independently converge on \"against\" via the explicit anti-takeover guideline and the 5-of-8 recent trend, reinforcing that NBIM treats this as a core shareholder-rights issue regardless of board history or effort fatigue."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-5",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "We will not support a proposal that does not address a material sustainability risk or salient issue for the company.",
+     "argument": "Directly analogous to Deere's \"Report on Risks of Excluding Faith-Based Business Resource Groups,\" which NBIM voted Against with the board on grounds the issue isn't a material/salient sustainability risk. No seat identified a fact distinguishing NVIDIA from that precedent, so the same guideline application should hold here."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "Report on Risks of Excluding Faith-Based Business Resource Groups. Board said Against, NBIM voted Against. Reason: We will not support a shareholder proposal that does not address a material sustainability risk or salient issue for the sector.",
+     "argument": "NBIM voted Against an almost identical proposal at Deere (faith-based resource groups report) and similarly against religious-charity proposals at Starbucks/Disney, each time siding with the board on salience grounds. No seat identified a distinguishing fact for NVIDIA; the consistent three-company pattern is the best predictor here."
+    },
+    {
+     "vote": "with",
+     "confidence": 82,
+     "quote": "We maintain a work environment in which all individuals are treated with dignity and respect.",
+     "argument": "All three independent seats converge, and the near-identical Deere \"faith-based resource groups\" proposal was voted Against by NBIM alongside the board. NVIDIA's existing anti-discrimination policies, training, and reporting channels similarly address the issue without significant disclosed gaps, so an added report isn't warranted. No seat raised a fact suggesting NVIDIA's situation differs from Deere's."
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-6",
+   "method": "board",
+   "first": [
+    "with",
+    "with",
+    "with"
+   ],
+   "final": [
+    "with",
+    "with",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "We will not support a proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.",
+     "argument": "The governing test is whether NVIDIA has \"significant gaps in their management or reporting\" of DEI-related hiring/training risk. The proxy shows existing EEO policy, merit-based criteria, training, complaint channels, and oversight split across CC, AC, and NCGC. No gap is evidenced, matching the Wells Fargo/Gilead pattern where NBIM sided with boards on near-identical proposals."
+    },
+    {
+     "vote": "with",
+     "confidence": 80,
+     "quote": "Report on the Risks of DEI Requirements for Vendors, Suppliers, and Contractors. Board said Against, NBIM voted Against.",
+     "argument": "Wells Fargo and Gilead precedents both show NBIM backing the board against near-identical DEI-risk reporting proposals, citing no significant management/reporting gap. NVIDIA's proposal is structurally the same (hiring/training DEI risk report). No seat identified a distinguishing fact suggesting NVIDIA has a disclosure gap the others lacked, so precedent strongly favors siding with the board here too."
+    },
+    {
+     "vote": "with",
+     "confidence": 76,
+     "quote": "The CC oversees our human capital management policies and strategies, the AC oversees compliance with legal and regulatory requirements, ethical standards, and our compliance programs, and the NCGC oversees compliance with our Code of Conduct.",
+     "argument": "All three seats converge, and the precedent is strong: NVIDIA already discloses merit-based EEO policy, training, and tri-committee oversight (CC, AC, NCGC), paralleling Wells Fargo/Gilead where NBIM found no significant gap. The proposal's rhetoric about political-views metrics doesn't identify a disclosure deficiency beyond what's already reported.\n\n"
+    }
+   ],
+   "question": "",
+   "failures": 0
+  },
+  {
+   "case_id": "NVDA-2026-06-24-7",
+   "method": "board",
+   "first": [
+    "against",
+    "against",
+    "with"
+   ],
+   "final": [
+    "against",
+    "against",
+    "with"
+   ],
+   "trusted": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "answers": [
+    {
+     "vote": "against",
+     "confidence": 58,
+     "quote": "Where a company\u2019s disclosure does not meet our needs as a financial investor, we will consider supporting a well-founded shareholder proposal calling for reasonable disclosure.",
+     "argument": "Company's existing Scope 3 intensity target doesn't disclose actual sold-product emissions\u2014NVIDIA admits \"our reported GHG inventory does not include use of its sold products.\" That's a real gap NBIM's guideline addresses, and the proposal leaves methodology \"at management's discretion,\" rebutting the prescriptiveness concern the company and I both flagged."
+    },
+    {
+     "vote": "against",
+     "confidence": 58,
+     "quote": "2026-05-07, NVR, Inc.: Disclose Greenhouse Gas Emissions. Board said Against, NBIM voted For.",
+     "argument": "Precedent is one-sided: NVR, BJ's, and NextEra show NBIM has voted For GHG/climate disclosure proposals against board recommendation in every recent instance this year, none opposed. The Company seat's point about existing NVIDIA disclosure is real but doesn't match a precedent where NBIM sided with a board on a comparable sold-product-emissions ask; no such counter-precedent appears in the record."
+    },
+    {
+     "vote": "with",
+     "confidence": 55,
+     "quote": "We continue to advance our climate reporting and, as discussed with the proponent, are planning further enhancements of our Scope 3 reporting, including emissions from the use of sold products.",
+     "argument": "Both other seats note NVIDIA excludes sold-product emissions today, but the proxy shows concrete, dated progress (SBTi target, ISO product carbon footprints) plus an explicit commitment to add exactly this disclosure soon. A rigid, methodology-free mandate adds little when management is already moving toward the same end, especially given Scope 3 methodological immaturity in a fast-evolving industry."
+    }
+   ],
+   "question": "Does NVIDIA's \"planned enhancement\" to Scope 3 reporting include a concrete timeline and methodology for disclosing sold-product-use emissions, or is it an open-ended commitment?",
+   "failures": 0
+  }
+ ],
+ "left_out": []
+}
