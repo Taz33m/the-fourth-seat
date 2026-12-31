@@ -232,9 +232,26 @@ def render(report: dict, example: dict, rows: list[dict]) -> str:
     return html
 
 
+def _ranked_table(report: dict) -> str:
+    """Every method, best first, with how the board compares once chance is allowed for."""
+    catch, look = report["catch_at_10"], report["lookup"]
+    rows = [
+        ("**The board**", catch["board"], None),
+        ("One AI, asked once", catch["one"], report["board_minus_one"]),
+        ("One AI, asked six times", catch["six"], report["board_minus_six"]),
+        ("How NBIM voted before, no AI (added after the test)", look["at_10"], look["board_minus_lookup"]),
+        ("Checklist by type of vote, no AI", catch["checklist"], report["board_minus_checklist"]),
+    ]
+    head = "| Who picks the 10% | NBIM’s objections found | The board against it (95% range) |\n|---|---|---|\n"
+    return head + "\n".join(
+        f"| {name} | {'**' + pct(x) + '**' if gap is None else pct(x)} | {_range(*gap[1:]) if gap else ''} |"
+        for name, x, gap in sorted(rows, key=lambda r: -r[1])
+    )
+
+
 def fill_readme(text: str, report: dict) -> str:
-    title, detail = answer(report)
-    block = f"<!-- result -->\n**{title}** {detail}\n\n{rival(report)}\n<!-- /result -->"
+    table = f"<details>\n<summary>The numbers, with their margins of error</summary>\n\n{_ranked_table(report)}\n\n</details>"
+    block = f"<!-- result -->\n**{answer(report)[0]}**\n\n{table}\n\n{rival(report)}\n<!-- /result -->"
     return re.sub(r"<!-- result -->.*?<!-- /result -->", lambda _: block, text, flags=re.S)
 
 

@@ -113,6 +113,15 @@ def test_readme_result_is_filled_from_the_same_numbers():
     assert "99%" not in new and "52%" in new and new.endswith("rest") and new.startswith("# Split Vote")
 
 
+def test_readme_table_ranks_every_method_and_shows_how_sure_we_are():
+    text = page.fill_readme("<!-- result -->\n<!-- /result -->", report())
+    rows = [r.split(" | ") for r in text.splitlines() if r.startswith("| ") and "%" in r and "10%" not in r.split(" | ")[0]]
+    assert [r[1].strip("* ") for r in rows] == ["81%", "52%", "50%", "41%", "30%"]
+    assert rows[0][0] == "| How NBIM voted before, no AI (added after the test)" and rows[0][2] == "2 points behind to 9 ahead |"
+    assert text.index("<details>") < text.index("| Who picks") < text.index("</details>") < text.index("A tougher rival")
+    assert rows[1][0] == "| **The board**" and rows[2][2] == "6 points behind to 10 ahead |" and rows[4][2] == "6 to 28 points ahead |"
+
+
 def test_the_answer_admits_how_close_a_plain_lookup_comes():
     said = page.fill_readme("<!-- result -->\n<!-- /result -->", report())
     assert "81%" in said and "added after the test" in said
