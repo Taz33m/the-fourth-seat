@@ -76,7 +76,8 @@ and answer you. Type `for` or `against` to vote. A full ballot takes about a min
 - The short lines the seats speak are written by the AI from their full arguments. The room is a demonstration: nothing
   said in it counts in the test.
 - A fresh copy knows only the past votes of the company you ask about, because NBIM's full record is not included here.
-  The test used the record of 900 US companies, so expect a live run to have thinner evidence on what NBIM did elsewhere.
+  The test used the record of 900 US companies, so a live run has thinner evidence on
+  what NBIM did elsewhere, and its seats may vote differently from the film and the saved meetings.
 
 ## The test
 
