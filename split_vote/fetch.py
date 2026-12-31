@@ -53,7 +53,7 @@ def get(url: str, headers: dict | None = None, retries: int = 2, fresh: bool = F
     path = CACHE / hashlib.sha256(url.encode()).hexdigest()
     if path.exists() and not fresh:
         return path.read_text()
-    headers = headers or {"User-Agent": "split-vote (student research project)"}
+    headers = headers or {"User-Agent": "Mozilla/5.0 (compatible; student research)"}
     for attempt in range(retries + 1):
         with _slots[urlsplit(url).netloc]:
             status, text = _download(url, headers)

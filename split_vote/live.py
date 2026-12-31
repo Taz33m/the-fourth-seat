@@ -311,7 +311,8 @@ def reveal(path: Path, name: str) -> dict:
             left.remove(found)
         nbim = ("against" if found.dissent else "with") if found else "not matched"
         items.append({"number": item["number"], "title": item["title"], "ours": item["result"], "nbim": nbim})
-    body = {"status": "revealed", "items": items, "not_on_our_ballot": [r.title for r in left]}
+    extra = [{"title": r.title, "nbim": "against" if r.dissent else "with"} for r in left]
+    body = {"status": "revealed", "items": items, "not_on_our_ballot": extra}
     path.with_suffix(".revealed").write_text(json.dumps(body, indent=1))
     return body
 
@@ -357,6 +358,7 @@ def main(argv: list[str]) -> int:
                 except FetchError as e:
                     status = f"could not check: {e}"
                 print(f"{path.stem}  {'verified' if good else 'CHANGED'}  {status}")
+        (LIVE / "checked.json").write_text(json.dumps({"at": datetime.now(UTC).isoformat(timespec="seconds")}))
     else:
         print("usage: python -m split_vote.live list | predict | reveal")
         return 2

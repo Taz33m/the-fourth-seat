@@ -182,7 +182,7 @@ def test_reveal_matches_titles_not_numbers_and_leaves_the_lock_alone(world, tmp_
     ])]
     got = reveal(p, "Example")
     assert [(i["number"], i["nbim"]) for i in got["items"]] == [("1a", "with"), ("2", "against")]
-    assert got["not_on_our_ballot"] == ["Ratify Auditors"]
+    assert got["not_on_our_ballot"] == [{"title": "Ratify Auditors", "nbim": "with"}]
     assert p.read_text() == before and verify(p)
 
 

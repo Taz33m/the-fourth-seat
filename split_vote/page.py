@@ -54,11 +54,23 @@ def answer(report: dict) -> tuple[str, str]:
     detail = (
         f"When a person reads 10% of the votes, the board puts {pct(catch['board'])} of NBIM’s objections in front of them. "
         f"The same AI asked six times manages {pct(catch['six'])}, asked once {pct(catch['one'])}, "
-        f"and a checklist with no AI {pct(catch['checklist'])}. "
+        f"and a checklist that only looks at the type of vote {pct(catch['checklist'])}. "
         f"Against six asks, the board is likely somewhere from {_range(low, high)}."
         + (" Asking once takes a sixth of the calls, and the test cannot tell it apart from the board either." if same else "")
     )
     return title, detail
+
+
+def rival(report: dict) -> str:
+    """The strongest rival without AI. It was added after the test, and the text says so."""
+    if "lookup" not in report:
+        return ""
+    at_10, (_, low, high) = report["lookup"]["at_10"], report["lookup"]["board_minus_lookup"]
+    verdict = "clearly better than that" if low > 0 else "not clearly better than that"
+    return (
+        f"A tougher rival, added after the test, is a plain lookup of how NBIM voted before. With no AI it finds {pct(at_10)}, "
+        f"and the board is {verdict}: somewhere from {_range(low, high)}."
+    )
 
 
 # --- the pieces ------------------------------------------------------------------------------
@@ -91,9 +103,12 @@ def _card(x: dict) -> str:
 
 
 def _table(report: dict) -> str:
-    head = "".join(f"<th scope=col>{escape(label)}</th>" for _, label in SERIES)
+    curves = [(label, report["curve"][k]) for k, label in SERIES]
+    if "lookup" in report:
+        curves.append(("Past votes, no AI (added after the test)", report["lookup"]["curve"]))
+    head = "".join(f"<th scope=col>{escape(label)}</th>" for label, _ in curves)
     rows = "".join(
-        f"<tr><th scope=row>{b}%</th>" + "".join(f"<td>{pct(report['curve'][k][b])}</td>" for k, _ in SERIES) + "</tr>"
+        f"<tr><th scope=row>{b}%</th>" + "".join(f"<td>{pct(curve[b])}</td>" for _, curve in curves) + "</tr>"
         for b in (0, 5, 10, 15, 20, 25, 30)
     )
     return f"<table><thead><tr><th scope=col>A person reads</th>{head}</tr></thead><tbody>{rows}</tbody></table>"
@@ -116,7 +131,7 @@ def _predictions(rows: list[dict]) -> str:
 def _memory(report: dict) -> str:
     m = report["memory"]
     return (
-        f"Asked with only the company, date and title, the AI named {m['dissents_called_against']} objections but also "
+        f"Asked with only the company, date, title and the board’s recommendation, the AI named {m['dissents_called_against']} objections but also "
         f"{m['agreements_called_against']} agreements, so it knows which topics NBIM tends to object to. A person reading "
         f"10% of the votes that way sees {pct(report['title_only_at_10'])} of the objections (a check added after the test)."
     )
@@ -135,8 +150,9 @@ def _early(report: dict) -> str:
     if not ahead:
         return ""
     return (
-        f"When a person can read only {max(ahead)}% or less, the checklist does better. Each AI puts a few ordinary "
-        "director elections near the top of its list, and in this sample each of those stands for about 50 real votes."
+        f"When a person can read only {max(ahead)}% or less, the checklist does better than the board. Each AI puts a few ordinary "
+        "director elections near the top of its list, and in this sample each of those stands for about 50 real votes. "
+        "All of the board’s were for a CEO who also chairs the company’s board."
     )
 
 
@@ -150,6 +166,22 @@ def extras(cases: list[Case], results: dict[str, dict[str, Outcome]], recalled: 
     return {"caught_by_type": caught, "title_only_at_10": catch_rate(ranked(cases, titles), 0.10)}
 
 
+def _revealed(body: dict) -> str:
+    """What NBIM did, counting votes we never predicted, so a gap in our ballot cannot look like a clean result."""
+    ours = [i for i in body["items"] if i["nbim"] != "not matched"]
+    extra = body["not_on_our_ballot"]
+    against = [i for i in ours if i["nbim"] == "against"]
+    total = len(against) + sum(i["nbim"] == "against" for i in extra)
+    gaps = len(body["items"]) - len(ours) + len(extra)
+    text = f"objected to {total}, {sum(i['ours'] != 'with' for i in against)} of them flagged" if total else "no objections"
+    return text + (f" ({gaps} vote{'s' if gaps > 1 else ''} not covered)" if gaps else "")
+
+
+def checked(folder: Path = LIVE) -> str:
+    path = folder / "checked.json"
+    return f"NBIM’s votes last checked on {_day(date.fromisoformat(json.loads(path.read_text())['at'][:10]))}." if path.exists() else ""
+
+
 def locked(folder: Path = LIVE) -> list[dict]:
     """Predictions fixed before NBIM's vote was public, earliest meeting first."""
     rows = []
@@ -158,9 +190,7 @@ def locked(folder: Path = LIVE) -> list[dict]:
         entry, seen = body["entry"], path.with_suffix(".revealed")
         outcome = "not public yet"
         if seen.exists():
-            items = [i for i in json.loads(seen.read_text())["items"] if i["nbim"] != "not matched"]
-            against = [i for i in items if i["nbim"] == "against"]
-            outcome = f"objected to {len(against)}, {sum(i['ours'] != 'with' for i in against)} of them flagged" if against else "no objections"
+            outcome = _revealed(json.loads(seen.read_text()))
         rows.append({
             "company": re.sub(r"\[\d+\]", "", entry["company"]), "meeting": date.fromisoformat(entry["meeting_date"]),
             "locked": date.fromisoformat(entry["predicted_at"][:10]),
@@ -177,10 +207,13 @@ def render(report: dict, example: dict, rows: list[dict]) -> str:
     fill = {
         "title": escape(title),
         "detail": escape(detail),
+        "rival": escape(rival(report)),
         "card": _card(example),
         "chart": json.dumps(chart).replace("<", "\\u003c"),
         "table": _table(report),
         "predictions": _predictions(rows),
+        "checked": escape(checked()),
+        "meetings": str(report.get("meetings", "")),
         "memory": escape(_memory(report)),
         "early": escape(_early(report)),
         "misses": escape(_misses(report)),
@@ -201,7 +234,7 @@ def render(report: dict, example: dict, rows: list[dict]) -> str:
 
 def fill_readme(text: str, report: dict) -> str:
     title, detail = answer(report)
-    block = f"<!-- result -->\n**{title}** {detail}\n<!-- /result -->"
+    block = f"<!-- result -->\n**{title}** {detail}\n\n{rival(report)}\n<!-- /result -->"
     return re.sub(r"<!-- result -->.*?<!-- /result -->", lambda _: block, text, flags=re.S)
 
 
@@ -229,6 +262,8 @@ def main(argv: list[str]) -> int:
     recalled = {k: Answer(**a) for k, a in json.loads((RESULTS / "memory.json").read_text()).items()}
     report = json.loads((RESULTS / "report.json").read_text())
     report |= extras(_read_cases("sample"), _read_outcomes("full"), recalled)
+    report["meetings"] = json.loads((RESULTS / "sample.json").read_text())["with_a_usable_proxy"]
+    report["lookup"] = json.loads((RESULTS / "lookup.json").read_text())
     (PAGE / "index.html").write_text(render(report, json.loads(chosen.read_text()), locked()))
     readme = ROOT / "README.md"
     if readme.exists():

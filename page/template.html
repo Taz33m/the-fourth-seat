@@ -94,6 +94,7 @@ footer p + p { margin-top: 0.6rem; }
       <p>Split Vote gives each resolution to three AI seats. They argue from NBIM’s public voting rules, its past votes and the company’s own case, then read each other and vote again. If any seat objects at any point, a person decides.</p>
       <p class="result">{{title}}</p>
       <p>{{detail}}</p>
+      <p>{{rival}}</p>
     </div>
     <section class="card" aria-labelledby="card">{{card}}</section>
   </div>
@@ -108,8 +109,8 @@ footer p + p { margin-top: 0.6rem; }
   </section>
 
   <section class="live">
-    <h2>Predictions locked before NBIM voted</h2>
-    <p>Past votes can be looked up. These could not: each was fixed before NBIM’s vote was public, and its fingerprint was timestamped in the Bitcoin blockchain, so a later change would show.</p>
+    <h2>Predictions locked before NBIM’s votes were public</h2>
+    <p>Past votes can be looked up. These could not: each was fixed before NBIM’s vote was public, and its fingerprint was timestamped in the Bitcoin blockchain, so a later change would show. {{checked}}</p>
     <div class="scroll">{{predictions}}</div>
     <p class="note">Rockwell Automation covers only two votes because the ballot reader missed the board’s recommendation on four directors. The prediction was already locked, so it stays as it is.</p>
   </section>
@@ -118,9 +119,10 @@ footer p + p { margin-top: 0.6rem; }
     <section>
       <h2>How the test was kept fair</h2>
       <ul>
-        <li>{{cases}} real votes from April to June 2026: {{dissents}} where NBIM opposed the company’s board and {{agreements}} where it agreed, weighted to match all {{real}} votes in those months.</li>
+        <li>{{cases}} real votes from April to June 2026: {{dissents}} where NBIM opposed the company’s board and {{agreements}} where it agreed, weighted to match all {{real}} votes at {{meetings}} annual meetings of S&amp;P 500 and S&amp;P MidCap 400 companies in those months.</li>
         <li>The AI’s training data ends in January 2026, before any of these votes. {{memory}}</li>
         <li>Every AI method got the same documents and the same reading advice. The board and the six asks use the same number of calls.</li>
+        <li>The checklist reads nothing. It puts shareholder proposals first, then pay, then directors, then the rest. The tougher lookup ranks each vote by how often NBIM opposed similar ones before April 2026.</li>
         <li>The cases, prompts and scoring were frozen before the test ran, and it ran once.</li>
       </ul>
     </section>
@@ -129,7 +131,8 @@ footer p + p { margin-top: 0.6rem; }
       <ul>
         <li>NBIM’s vote is the yardstick, not proof of the right answer.</li>
         <li>Left to its own rule, the board sends {{sent}} of votes to a person and catches {{caught}} of NBIM’s objections. It would miss the other {{missed}}. {{misses}}</li>
-        <li>Only US annual meetings, and only one AI model.</li>
+        <li>NBIM’s practice moves. At these companies it gave combined chair and CEO roles as its reason for opposing a director 215 times in 2025 and 6 times in 2026. The seats were not told, and all three of the board’s false alarms on directors came from this.</li>
+        <li>Only large and mid-sized US companies, only annual meetings, and only one AI model.</li>
         <li>NBIM also talks to companies and knows things no public document says.</li>
       </ul>
     </section>
@@ -137,7 +140,7 @@ footer p + p { margin-top: 0.6rem; }
 </main>
 <footer>
   <p>Independent student project. Not affiliated with or endorsed by NBIM.</p>
-  <p>Votes from NBIM’s public voting records, company documents from SEC EDGAR. Built by Tazeem Mahashin with Claude Code.</p>
+  <p>Votes from <a href="https://www.nbim.no/en/responsible-investment/voting/our-voting-records/">NBIM’s public voting records</a>, company documents from <a href="https://www.sec.gov/edgar/search/">SEC EDGAR</a>. Built by Tazeem Mahashin with Claude Code. <a href="https://github.com/Taz33m/split-vote">Code and data</a>.</p>
 </footer>
 <script>
 const DATA = {{chart}};

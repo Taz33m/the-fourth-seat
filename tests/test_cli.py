@@ -34,7 +34,8 @@ def test_ballot_shows_split_and_question():
 def test_items_the_board_cannot_judge_are_named_not_hidden(tmp_path, monkeypatch, capsys):
     # Starbucks 2026, item 4: the company's board gave no recommendation, so there is nothing to agree or disagree with
     neutral = item("4", "Adopt Simple Majority Vote", rec="None")
-    monkeypatch.setattr(cli, "DEMO", tmp_path)
+    monkeypatch.setattr(cli, "DEMO", tmp_path / "demo")
+    monkeypatch.setattr(cli, "RUNS", tmp_path / "runs")
     monkeypatch.setattr(cli, "history", lambda: [(MEETING, [ROE, neutral])])
     monkeypatch.setattr(cli, "hold_meeting", lambda meeting, resolutions: [WITH] * len(resolutions))
     line = "Left out: 4 Adopt Simple Majority Vote (the company's board gave no recommendation)."
@@ -97,7 +98,8 @@ def test_unknown_ticker_is_explained(monkeypatch, capsys):
 
 
 def test_saved_run_needs_no_network_and_opens_one_item(tmp_path, monkeypatch, capsys):
-    monkeypatch.setattr(cli, "DEMO", tmp_path)
+    monkeypatch.setattr(cli, "DEMO", tmp_path / "demo")
+    monkeypatch.setattr(cli, "RUNS", tmp_path)
     monkeypatch.setattr(cli, "find_meeting", lambda ticker: pytest.fail("went to the network"))
     cli.save(MEETING, [ROE, PAY], [WITH, SPLIT], [])
     assert main(["acme", "--saved"]) == 0
@@ -118,3 +120,86 @@ def test_missing_sec_contact_is_explained(monkeypatch, capsys):
     monkeypatch.setattr("split_vote.packet.DATA", cli.DEMO / "nowhere")
     assert main(["ACME"]) == 1
     assert "SEC_CONTACT" in capsys.readouterr().out
+
+
+@pytest.fixture
+def desk(tmp_path, monkeypatch):
+    """A company with a shipped meeting, and a live run that answers whatever `state` says."""
+    state = {"outcomes": [WITH, SPLIT]}
+    monkeypatch.setattr(cli, "DEMO", tmp_path / "demo")
+    monkeypatch.setattr(cli, "RUNS", tmp_path / "runs")
+    monkeypatch.setattr(cli, "find_meeting", lambda ticker: (MEETING, [ROE, PAY]))
+    monkeypatch.setattr(cli, "hold_meeting", lambda meeting, resolutions: state["outcomes"])
+    cli.save(MEETING, [ROE, PAY], [WITH, WITH], [], folder=tmp_path / "demo")
+    return state
+
+
+def test_a_live_run_never_touches_the_shipped_meeting(desk, tmp_path, capsys):
+    before = (tmp_path / "demo" / "ACME.json").read_text()
+    assert main(["acme"]) == 0 and "SPLIT" in capsys.readouterr().out
+    assert (tmp_path / "demo" / "ACME.json").read_text() == before
+    assert main(["acme", "4"]) == 0 and "SPLIT" in capsys.readouterr().out  # an item opens from the run just held
+    assert main(["acme", "4", "--saved"]) == 0 and "SPLIT" not in capsys.readouterr().out
+
+
+def test_no_answers_at_all_is_an_error_not_a_ballot(desk, tmp_path, capsys):
+    silent = outcome(["with"] * 3, invalid=True)
+    silent.failures = 6
+    desk["outcomes"] = [silent, silent]
+    assert main(["acme"]) == 1
+    out = capsys.readouterr().out
+    assert "signed in" in out and "UNCLEAR" not in out
+    assert not (tmp_path / "runs").exists()
+
+
+def test_a_run_with_missing_answers_is_shown_but_not_saved(desk, tmp_path, capsys):
+    shaky = outcome(["with"] * 3, invalid=True)
+    shaky.failures = 1
+    desk["outcomes"] = [WITH, shaky]
+    assert main(["acme"]) == 0
+    out = capsys.readouterr().out
+    assert "UNCLEAR" in out and "not saved" in out
+    assert not (tmp_path / "runs").exists()
+
+
+def test_missing_claude_code_is_explained(desk, monkeypatch, capsys):
+    monkeypatch.undo()
+    monkeypatch.setattr(cli, "find_meeting", lambda ticker: (MEETING, [ROE]))
+    monkeypatch.setattr(cli.shutil, "which", lambda name: None)
+    assert main(["ACME"]) == 1
+    assert "Claude Code is not installed" in capsys.readouterr().out
+
+
+def test_a_meeting_asks_again_instead_of_replaying_old_answers(tmp_path, monkeypatch):
+    seen = []
+    monkeypatch.setattr(cli.shutil, "which", lambda name: "/bin/claude")
+    monkeypatch.setattr(cli, "proxy_text", lambda m: "text")
+    monkeypatch.setattr(cli, "history", lambda: [])
+    monkeypatch.setattr(cli, "build", lambda *a: None)
+    monkeypatch.setattr(cli, "settle", lambda *a: "")
+    monkeypatch.setattr(cli, "board", lambda packet, model_name: seen.append(cli.model.CALLS) or WITH)
+    before = cli.model.CALLS
+    cli.hold_meeting(MEETING, [ROE])
+    cli.hold_meeting(MEETING, [ROE])
+    assert len({*seen, before}) == 3 and cli.model.CALLS == before
+
+
+def test_an_outage_is_not_reported_as_a_bad_ticker(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(cli, "VOTES", tmp_path / "votes.jsonl")
+    monkeypatch.setattr(cli, "EXTRA", tmp_path / "extra.jsonl")
+    monkeypatch.setattr(cli, "collect", lambda companies, since, path: ["TSLA: nbim.no answered 0"])
+    assert main(["TSLA"]) == 1
+    out = capsys.readouterr().out
+    assert "nbim.no answered 0" in out and "Check the ticker" not in out
+
+
+def test_a_missing_saved_meeting_lists_the_ones_there_are(desk, capsys):
+    assert main(["ZZZZ", "--saved"]) == 1
+    out = capsys.readouterr().out
+    assert "ACME" in out and "uv run board ZZZZ" in out
+
+
+def test_text_that_is_not_a_ticker_is_refused(desk, monkeypatch, capsys):
+    monkeypatch.setattr(cli, "find_meeting", lambda ticker: pytest.fail("looked it up"))
+    assert main(["LLY --saved"]) == 1
+    assert "not a ticker" in capsys.readouterr().out

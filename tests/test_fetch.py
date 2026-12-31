@@ -37,3 +37,12 @@ def test_sec_needs_a_contact(tmp_path, monkeypatch):
         fetch.sec_headers()
     monkeypatch.setenv("SEC_CONTACT", "Split Vote someone@example.com")
     assert fetch.sec_headers() == {"User-Agent": "Split Vote someone@example.com"}
+
+
+def test_ordinary_downloads_do_not_name_the_project(tmp_path, monkeypatch):
+    monkeypatch.setattr(fetch, "CACHE", tmp_path)
+    monkeypatch.setattr(fetch, "PAUSE", 0)
+    sent = []
+    monkeypatch.setattr(fetch, "_download", lambda url, headers: sent.append(headers) or (200, "ok"))
+    fetch.get("https://example.com/a")
+    assert "split" not in str(sent).lower()

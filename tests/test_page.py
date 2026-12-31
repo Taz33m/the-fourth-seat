@@ -22,6 +22,7 @@ def report(headline="too close to call", board=0.52, six=0.50, diff=(0.02, -0.06
         "title_only_at_10": 0.68,
         "caught_by_type": {"pay": [22, 40], "shareholder": [72, 75], "director": [19, 34], "other": [1, 1]},
         "counts": {"cases": 500, "dissents": 150, "agreements": 350, "real_dissents": 311, "real_resolutions": 7486},
+        "lookup": {"at_10": 0.81, "board_minus_lookup": (0.026, -0.02, 0.09), "curve": [i / 30 for i in range(31)]},
         "memory": {"dissents_called_against": "4 of 150", "agreements_called_against": "2 of 350", "beats_always_agree": False},
     }
 
@@ -60,7 +61,7 @@ def test_page_says_where_the_board_misses_and_what_titles_alone_find():
     html = page.render(report(), EXAMPLE, [])
     assert "22 of 40" in html and "19 of 34" in html and "72 of 75" in html
     assert "68%" in html and "reciting" not in html
-    assert html.count("added after the test") == 1 and html.count("counted after the test") == 1
+    assert html.count("a check added after the test") == 1 and html.count("counted after the test") == 1
 
 
 def test_page_admits_where_the_checklist_is_ahead():
@@ -110,3 +111,37 @@ def test_readme_result_is_filled_from_the_same_numbers():
     text = "# Split Vote\n<!-- result -->\nold 99%\n<!-- /result -->\nrest"
     new = page.fill_readme(text, report())
     assert "99%" not in new and "52%" in new and new.endswith("rest") and new.startswith("# Split Vote")
+
+
+def test_the_answer_admits_how_close_a_plain_lookup_comes():
+    said = page.fill_readme("<!-- result -->\n<!-- /result -->", report())
+    assert "81%" in said and "added after the test" in said
+    assert "not clearly better" in said and "2 points behind to 9 ahead" in said
+    assert "81%" not in page.answer(report())[1]  # its own paragraph, on the page and in the README
+    won = report() | {"lookup": {"at_10": 0.5, "board_minus_lookup": (0.3, 0.2, 0.4), "curve": [0.0] * 31}}
+    assert "clearly better" in page.rival(won) and "not clearly" not in page.rival(won)
+    assert "Past votes, no AI" in page.render(report(), EXAMPLE, [])
+
+
+def _seen(tmp_path, body):
+    entry = {"company": "Rock", "ticker": "R", "meeting_date": "2027-02-11", "predicted_at": "2026-12-31T01:00:00+00:00",
+             "items": [{"result": "with"}, {"result": "split"}]}  # fmt: skip
+    (tmp_path / "R-2027-02-11.json").write_text(json.dumps({"fingerprint": "f" * 64, "salt": "s", "entry": entry}))
+    (tmp_path / "R-2027-02-11.revealed").write_text(json.dumps({"status": "revealed"} | body))
+    return page.locked(tmp_path)[0]["outcome"]
+
+
+def test_an_objection_we_never_predicted_still_counts_against_us(tmp_path):
+    ours = [{"number": "1", "ours": "with", "nbim": "with"}, {"number": "2", "ours": "split", "nbim": "against"}]
+    extra = [{"title": "Elect Director A", "nbim": "against"}, {"title": "Elect Director B", "nbim": "with"}]
+    assert _seen(tmp_path, {"items": ours, "not_on_our_ballot": extra}) == "objected to 2, 1 of them flagged (2 votes not covered)"
+    assert _seen(tmp_path, {"items": ours[:1], "not_on_our_ballot": extra[1:]}) == "no objections (1 vote not covered)"
+    assert _seen(tmp_path, {"items": ours[:1], "not_on_our_ballot": []}) == "no objections"
+    lost = [{"number": "1", "ours": "with", "nbim": "not matched"}]
+    assert _seen(tmp_path, {"items": ours[:1] + lost, "not_on_our_ballot": []}) == "no objections (1 vote not covered)"
+
+
+def test_predictions_say_when_nbims_votes_were_last_checked(tmp_path):
+    assert page.checked(tmp_path) == ""
+    (tmp_path / "checked.json").write_text('{"at": "2027-01-15T12:00:00+00:00"}')
+    assert page.checked(tmp_path) == "NBIM’s votes last checked on Jan 15, 2027."

@@ -2,19 +2,24 @@
 
 import argparse
 import json
+import re
+import shutil
 import sys
+import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
 from datetime import date
 from pathlib import Path
 
+from . import model
 from .fetch import FetchError, NoContact
 from .methods import SEATS, Outcome, board, settle
-from .model import MODEL, Answer, UsageLimit
+from .model import MODEL, Answer, CallFailed, UsageLimit
 from .nbim import VOTES, Meeting, Resolution, collect, load
 from .packet import NoProxy, build, proxy_text
 
-DEMO = Path(__file__).parent.parent / "data" / "demo"
+DEMO = Path(__file__).parent.parent / "data" / "demo"  # the meetings that come with the project
+RUNS = DEMO.with_name("runs")  # meetings held on this computer
 EXTRA = VOTES.with_name("votes_extra.jsonl")  # companies added later, so the frozen record never changes
 
 
@@ -90,8 +95,11 @@ def render_item(meeting: Meeting, r: Resolution, o: Outcome) -> str:
     return "\n".join(lines) + "\n"
 
 
-def save(meeting: Meeting, resolutions: list[Resolution], outcomes: list[Outcome], left_out: list[Resolution]) -> None:
-    DEMO.mkdir(parents=True, exist_ok=True)
+def save(
+    meeting: Meeting, resolutions: list[Resolution], outcomes: list[Outcome], left_out: list[Resolution], folder: Path | None = None
+) -> None:
+    folder = folder or RUNS
+    folder.mkdir(parents=True, exist_ok=True)
     body = {
         "model": MODEL,
         "meeting": asdict(meeting) | {"date": meeting.date.isoformat()},
@@ -99,12 +107,12 @@ def save(meeting: Meeting, resolutions: list[Resolution], outcomes: list[Outcome
         "outcomes": [asdict(o) for o in outcomes],
         "left_out": [asdict(r) for r in left_out],
     }
-    (DEMO / f"{meeting.ticker}.json").write_text(json.dumps(body, indent=1))
+    (folder / f"{meeting.ticker}.json").write_text(json.dumps(body, indent=1))
 
 
-def read_saved(ticker: str) -> tuple[Meeting, list[Resolution], list[Outcome], list[Resolution]] | None:
-    path = DEMO / f"{ticker}.json"
-    if not path.exists():
+def read_saved(ticker: str, folders: list[Path]) -> tuple[Meeting, list[Resolution], list[Outcome], list[Resolution]] | None:
+    path = next((f / f"{ticker}.json" for f in folders if (f / f"{ticker}.json").exists()), None)
+    if path is None:
         return None
     body = json.loads(path.read_text())
     outcomes = [Outcome(**o | {"answers": [Answer(**a) for a in o["answers"]]}) for o in body["outcomes"]]
@@ -126,12 +134,17 @@ def find_meeting(ticker: str) -> tuple[Meeting, list[Resolution]] | None:
 
     found = latest()
     if found is None:
-        collect([(ticker, ticker)], since=date(2024, 4, 1), path=EXTRA)
+        failed = collect([(ticker, ticker)], since=date(2024, 4, 1), path=EXTRA)
+        if failed:
+            raise FetchError(f"could not read NBIM's voting record. {failed[0]}")
         found = latest()
     return found
 
 
 def hold_meeting(meeting: Meeting, resolutions: list[Resolution]) -> list[Outcome]:
+    """Ask everything afresh. Answers kept from the test or an earlier run are never reused here."""
+    if not shutil.which("claude"):
+        raise CallFailed("Claude Code is not installed. Get it at https://claude.com/claude-code")
     proxy, past = proxy_text(meeting), history()
 
     def one(r: Resolution) -> Outcome:
@@ -140,21 +153,36 @@ def hold_meeting(meeting: Meeting, resolutions: list[Resolution]) -> list[Outcom
         o.question = settle(packet, o, MODEL)
         return o
 
-    with ThreadPoolExecutor(8) as pool:
-        return list(pool.map(one, resolutions))
+    kept = model.CALLS
+    with tempfile.TemporaryDirectory(prefix="board-") as empty:
+        model.CALLS = Path(empty)
+        try:
+            with ThreadPoolExecutor(8) as pool:
+                return list(pool.map(one, resolutions))
+        finally:
+            model.CALLS = kept
 
 
 def main(argv: list[str]) -> int:
     p = argparse.ArgumentParser(prog="board", description="Hold a three-seat board meeting on a company's ballot.")
     p.add_argument("ticker")
     p.add_argument("item", nargs="?", help="open one item, such as 4 or 1a")
-    p.add_argument("--saved", action="store_true", help="replay the last run, without the network")
+    p.add_argument("--saved", action="store_true", help="replay a saved meeting instead of holding a new one")
     args = p.parse_args(argv)
     ticker = args.ticker.upper()
 
-    saved = read_saved(ticker) if args.saved or args.item else None
+    if not re.fullmatch(r"[A-Z0-9][A-Z0-9.\-]{0,9}", ticker):
+        print(f"{args.ticker!r} is not a ticker. Try one like LLY.")
+        return 1
+
+    note = ""
+    if args.saved:
+        saved = read_saved(ticker, [DEMO, RUNS])
+    else:
+        saved = read_saved(ticker, [RUNS, DEMO]) if args.item else None
     if args.saved and saved is None:
-        print(f"No saved run for {ticker}. Run `board {ticker}` first.")
+        have = ", ".join(sorted({p.stem for f in (DEMO, RUNS) for p in f.glob("*.json")}))
+        print(f"No saved meeting for {ticker}. Saved ones: {have}.\nTo hold a new one: uv run board {ticker}")
         return 1
     if saved:
         meeting, resolutions, outcomes, left_out = saved
@@ -169,10 +197,17 @@ def main(argv: list[str]) -> int:
             left_out = [r for r in ballot if not r.votable]
             print(f"Asking three seats about {len(resolutions)} items...", file=sys.stderr)
             outcomes = hold_meeting(meeting, resolutions)
-        except (NoContact, NoProxy, FetchError, UsageLimit) as e:
+        except (NoContact, NoProxy, FetchError, UsageLimit, CallFailed) as e:
             print(f"Stopped: {e}")
             return 1
-        save(meeting, resolutions, outcomes, left_out)
+        silent = [r.number for r, o in zip(resolutions, outcomes) if o.failures]
+        if silent and len(silent) == len(outcomes):
+            print("Stopped: Claude did not answer. Check that Claude Code is signed in, then try again.")
+            return 1
+        if silent:
+            note = f"Some calls got no answer (items {', '.join(silent)}), so this meeting was not saved. Try again."
+        else:
+            save(meeting, resolutions, outcomes, left_out)
 
     if args.item:
         for r, o in zip(resolutions, outcomes):
@@ -181,7 +216,7 @@ def main(argv: list[str]) -> int:
                 return 0
         print(f"{ticker} has no item {args.item}. Items: {', '.join(r.number for r in resolutions)}")
         return 1
-    print(render(meeting, resolutions, outcomes, left_out))
+    print(render(meeting, resolutions, outcomes, left_out) + (f"\n{note}\n" if note else ""))
     return 0
 
 
