@@ -10,3 +10,4 @@ data/*
 !data/guidelines.txt
 !data/companies.csv
 !data/demo/
+docs/private/
