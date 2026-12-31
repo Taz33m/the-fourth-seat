@@ -97,6 +97,23 @@ def test_shareholder_proposals_are_asked_first_and_words_are_ready_early(asked, 
     assert order[0] == "7"
 
 
+def test_an_argument_that_was_settled_beats_one_that_never_happened(monkeypatch):
+    # Two live NVIDIA runs opened item 4, where all three agreed from the start, over item 7, where they had argued.
+    calm = Resolution("9", "4", "Adopt Simple Majority Vote", True, "Against", "For", "", [])
+    packets = {r.number: Packet(r.number, *[*PACKET.__dict__.values()][1:]) for r in (calm, LOBBY)}
+
+    def ask(system, user, model, tag):
+        return answer("with" if tag == "board-1-company" and "7" == now(system) else "against")
+
+    now = lambda system: "7" if "SEVEN" in system else "4"  # noqa: E731
+    packets["7"].passages = [*PACKET.passages, "SEVEN"]
+    monkeypatch.setattr(methods, "ask", ask)
+    monkeypatch.setattr(room, "ask_json", plain_lines)
+    r = room.Room(MEETING, [calm, LOBBY], lambda res: packets[res.number])
+    r.hold()
+    assert next(e for e in r.events if e["type"] == "open")["number"] == "7"
+
+
 def test_when_nobody_objects_there_is_nothing_to_open(monkeypatch):
     monkeypatch.setattr(methods, "ask", lambda *a: answer("with"))
     r = room.Room(MEETING, [ROE], lambda res: PACKET)

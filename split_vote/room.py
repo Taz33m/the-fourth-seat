@@ -165,11 +165,11 @@ class Room:
 
         with ThreadPoolExecutor(16) as pool:
             found = list(pool.map(one, sorted(self.ballot, key=lambda r: not r.by_shareholder)))  # the likely arguments first
-        # a real disagreement first, then a shareholder's proposal before a director
+        # a split first, then an argument that was settled, then a shareholder's proposal before a director
         person = [f for f in found if f[2].decision == "person"]
         if not person:
             return self.tell("agreed")
-        r, packet, outcome, said, lines = min(person, key=lambda f: (not f[2].split, not f[0].by_shareholder))
+        r, packet, outcome, said, lines = min(person, key=lambda f: (not f[2].split, len(set(f[2].first)) == 1, not f[0].by_shareholder))
         self.item, self.now = (r, packet), outcome.answers
         self.tell("open", number=r.number, title=r.title, board=r.rec, by_shareholder=r.by_shareholder)
         for i, (answer, line) in enumerate(zip(said, lines)):

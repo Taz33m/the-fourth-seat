@@ -12,7 +12,7 @@ import numpy as np
 FOLDER = Path(__file__).parent.parent / "data" / "voice"
 FROM = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 FILES = ("kokoro-v1.0.onnx", "voices-v1.0.bin")
-CAST = {"rule": ("bm_george", 1.06), "prec": ("am_michael", 1.08), "comp": ("af_heart", 1.08)}
+CAST = {"rule": ("bm_george", 1.12), "prec": ("am_onyx", 1.16), "comp": ("am_puck", 1.12)}  # high, low and middle, so you can tell who is talking
 SAY = {"NBIM's": "N B I M's", "NBIM": "N B I M", "GHG": "greenhouse gas", "CEO": "C E O"}
 BEAT = 30  # mouth positions a second
 
