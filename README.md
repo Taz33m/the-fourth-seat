@@ -47,10 +47,11 @@ You can [sit in the fourth seat for this vote](https://taz33m.github.io/the-four
    the seat gets one more try. After that, a person decides.
 4. **Read the others and vote again.** A seat may change its vote only if another seat found a fact or rule it had missed
    ([prompt](prompts/round2.md)).
-5. **Hand over or vote.** The whole rule is one line ([code](split_vote/methods.py#L47)):
+5. **Hand over or vote.** This is the whole rule ([code](split_vote/methods.py#L47)):
 
 ```python
-return "ai_votes" if not self.invalid and set(self.first + self.final) == {"with"} else "person"
+return "ai_votes" if not self.invalid and set(self.first + self.final) == {"with"} \
+    else "person"
 ```
 
 In words: the AI votes only if every quote checked out and every seat backed the company's board in both rounds. It never
@@ -87,6 +88,8 @@ What I take from this:
 - **Reading the documents helps.** All three AI methods beat sorting votes by type.
 - **The debate did not make the AI better at finding objections.** As far as this test can tell, one ask does as well with
   a sixth of the calls.
+- **The hand-over rule is useful, but not safe on its own.** It sends 8% of votes to a person, and those hold 76% of NBIM's
+  objections. The rest slip through, so I would also have a person check a random sample of the votes the AI casts alone.
 - **I would use both.** One ask sorts the pile. The board prepares the votes a person opens, because it hands over both
   sides, a checked quote from each and the question to settle. The test did not measure how much that helps the person.
 
