@@ -68,7 +68,7 @@ a { color: inherit; text-underline-offset: 0.2em; }
 .key { width: 1.3rem; height: 3px; border-radius: 2px; flex: none; }
 .tip { position: absolute; top: 0; pointer-events: none; background: var(--page); border: 1px solid var(--rule); padding: 0.6rem 0.8rem; font-size: 0.88rem; line-height: 1.5; width: 15rem; }
 .tip div { display: flex; align-items: center; gap: 0.5rem; } .tip b { color: var(--ink); min-width: 2.6rem; }
-.more { margin-top: 1.2rem; } .more > summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+.note:empty { display: none; } .chart > .note { margin-top: 1.4rem; } .more { margin-top: 1.2rem; } .more > summary { cursor: pointer; font-weight: 600; color: var(--ink); }
 .scroll { overflow-x: auto; margin-top: 1.4rem; }
 table { border-collapse: collapse; font-size: 0.95rem; font-variant-numeric: tabular-nums; min-width: 100%; }
 th, td { text-align: left; padding: 0.55rem 1.4rem 0.55rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
@@ -100,9 +100,10 @@ footer p + p { margin-top: 0.6rem; }
 
   <section class="chart">
     <h2>How many of NBIM’s objections does a person get to see?</h2>
-    <p>Each method ranks the votes it is least sure about first. The further a person reads down that list, the more of NBIM’s objections they reach.</p>
+    <p>Each method puts the votes that most need a person first. The further a person reads down that list, the more of NBIM’s objections they reach.</p>
     <ul class="legend" id="legend"></ul>
     <div id="plot"></div>
+    <p class="note">{{early}}</p>
     <details class="more"><summary>Show the numbers</summary><div class="scroll">{{table}}</div></details>
   </section>
 
@@ -126,7 +127,7 @@ footer p + p { margin-top: 0.6rem; }
       <h2>What it does not show</h2>
       <ul>
         <li>NBIM’s vote is the yardstick, not proof of the right answer.</li>
-        <li>Left to its own rule, the board sends {{sent}} of votes to a person and catches {{caught}} of NBIM’s objections. It would miss the other {{missed}}.</li>
+        <li>Left to its own rule, the board sends {{sent}} of votes to a person and catches {{caught}} of NBIM’s objections. It would miss the other {{missed}}. {{misses}}</li>
         <li>Only US annual meetings, and only one AI model.</li>
         <li>NBIM also talks to companies and knows things no public document says.</li>
       </ul>

@@ -1,0 +1,257 @@
+{
+ "fingerprint": "59cff9a6c024ed238b1d71f9a9d429c7308dd4507804cdb025bd07cc04658f36",
+ "salt": "53592450fdae71024d692f70528b728e",
+ "entry": {
+  "ticker": "COST",
+  "company": "Costco",
+  "meeting_date": "2027-01-21",
+  "predicted_at": "2026-12-31T01:03:55+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Hamilton E. James",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     90,
+     85
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Susan L. Decker",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     90,
+     90,
+     88
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Kenneth D. Denman",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     90,
+     90,
+     88
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director Sally Jewell",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     88,
+     87
+    ]
+   },
+   {
+    "number": "1e",
+    "title": "Elect Director Jeffrey S. Raikes",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     89,
+     90,
+     90
+    ]
+   },
+   {
+    "number": "1f",
+    "title": "Elect Director Gina M. Raimondo",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     90,
+     90
+    ]
+   },
+   {
+    "number": "1g",
+    "title": "Elect Director John W. Stanton",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     90,
+     88
+    ]
+   },
+   {
+    "number": "1h",
+    "title": "Elect Director Ron M. Vachris",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     90,
+     90,
+     90
+    ]
+   },
+   {
+    "number": "1i",
+    "title": "Elect Director Mary Agnes (Maggie) Wilderotter",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     90,
+     85
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Ratify KPMG LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     92,
+     92,
+     91
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     86,
+     80
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

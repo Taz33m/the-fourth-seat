@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Split Vote</title>
+<meta name="description" content="When should an AI vote, and when should it call a person? A test on 500 real shareholder votes.">
+<style>
+@font-face { font-family: "Public Sans"; src: url("PublicSans.woff2") format("woff2"); font-weight: 400 800; }
+:root {
+  color-scheme: light dark;
+  --page: #ffffff; --ink: #0f2a52; --text: #2b3a52; --quiet: #5c6b83; --rule: #d5dce6; --grid: #e6eaf0;
+  --board: #257de0; --six: #f47230; --one: #00b894; --checklist: #8a94a3;
+  --card: #f7dc7a; --card-ink: #0f2a52; --card-rule: #b99a2e; --pen: #1b3fae;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #10233f; --ink: #ffffff; --text: #d6deea; --quiet: #a3b1c6; --rule: #33496b; --grid: #223a5c;
+    --board: #338ced; --six: #e76624; --one: #00a888; --checklist: #93a0b3;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--text); font: 400 1.0625rem/1.6 "Public Sans", "Helvetica Neue", Arial, sans-serif; }
+main, footer { max-width: 70rem; margin: 0 auto; padding: 0 1.5rem; }
+h1, h2, h3 { color: var(--ink); text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.1rem, 1.3rem + 3.2vw, 3.6rem); line-height: 1.06; font-weight: 800; letter-spacing: -0.025em; }
+section > h2 { font-size: 1.65rem; line-height: 1.2; font-weight: 700; letter-spacing: -0.012em; }
+p { margin: 0; max-width: 38rem; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--board); outline-offset: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.open { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); gap: 2rem 4.5rem; padding-block: 4.5rem 5rem; align-items: start; }
+.open .words > * + * { margin-top: 1.5rem; }
+.open .result { color: var(--ink); font-size: 1.3rem; line-height: 1.4; font-weight: 700; }
+
+/* The ballot: a gold proxy card, with the scanner marks real ones carry down the edge. */
+.card {
+  background: linear-gradient(var(--card-ink) 0 0) 0 1.5rem / 0.9rem 0.3rem no-repeat, repeating-linear-gradient(transparent 0 1.5rem, var(--card-ink) 1.5rem 1.8rem) 0 0 / 0.9rem 100% no-repeat, var(--card);
+  color: var(--card-ink); padding: 1.6rem 1.6rem 1.5rem 2.3rem; font-size: 0.97rem; line-height: 1.5; transform: rotate(0.6deg);
+}
+.card h2 { color: inherit; font-size: 1.22rem; line-height: 1.28; margin: 0.35rem 0 0.5rem; }
+.heads, .seat summary { display: grid; grid-template-columns: 1fr 4rem 4rem; align-items: center; }
+.heads { margin-top: 1.1rem; font-weight: 600; font-size: 0.85rem; padding-bottom: 0.3rem; border-bottom: 2px solid var(--card-ink); }
+.heads span + span, .tick { text-align: center; }
+.seat { border-bottom: 1px solid var(--card-rule); }
+.seat summary { cursor: pointer; padding: 0.6rem 0; list-style: none; }
+.seat summary::-webkit-details-marker { display: none; }
+.who { font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--card-rule); text-underline-offset: 0.25em; }
+.seat summary:hover .who { text-decoration-color: currentColor; }
+.seat p { padding-bottom: 0.6rem; }
+.seat blockquote { margin: 0 0 0.9rem; padding-left: 0.9rem; border-left: 3px solid var(--card-ink); font-size: 0.92rem; }
+.seat blockquote::before { content: "“"; } .seat blockquote::after { content: "”"; }
+.box { width: 1.45rem; height: 1.45rem; display: block; margin: auto; overflow: visible; }
+.box rect { fill: #fff; stroke: var(--card-ink); stroke-width: 1.4; }
+.box path { fill: none; stroke: var(--pen); stroke-width: 3; stroke-linecap: round; }
+.verdict { margin-top: 1.1rem; font-weight: 800; font-size: 1.12rem; }
+.settle, .nbim { margin-top: 0.6rem; }
+
+.chart, .live, .fair { border-top: 1px solid var(--rule); padding-block: 3.5rem 4rem; }
+.chart > p, .live > p { margin-top: 0.8rem; }
+#plot { position: relative; margin-top: 2rem; }
+#plot svg { display: block; width: 100%; height: auto; font: 400 13px "Public Sans", sans-serif; }
+#plot text { fill: var(--quiet); font-variant-numeric: tabular-nums; }
+#plot .name { fill: var(--text); font-weight: 600; font-size: 14px; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; margin-top: 1.6rem; padding: 0; list-style: none; font-size: 0.95rem; }
+.legend li { display: flex; align-items: center; gap: 0.55rem; }
+.key { width: 1.3rem; height: 3px; border-radius: 2px; flex: none; }
+.tip { position: absolute; top: 0; pointer-events: none; background: var(--page); border: 1px solid var(--rule); padding: 0.6rem 0.8rem; font-size: 0.88rem; line-height: 1.5; width: 15rem; }
+.tip div { display: flex; align-items: center; gap: 0.5rem; } .tip b { color: var(--ink); min-width: 2.6rem; }
+.note:empty { display: none; } .chart > .note { margin-top: 1.4rem; } .more { margin-top: 1.2rem; } .more > summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+.scroll { overflow-x: auto; margin-top: 1.4rem; }
+table { border-collapse: collapse; font-size: 0.95rem; font-variant-numeric: tabular-nums; min-width: 100%; }
+th, td { text-align: left; padding: 0.55rem 1.4rem 0.55rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+thead th { color: var(--quiet); font-weight: 600; } tbody th { color: var(--ink); font-weight: 600; }
+code { font-size: 0.9em; } .day { white-space: nowrap; }
+.fair { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 4.5rem; }
+.fair ul { margin: 1.1rem 0 0; padding-left: 1.1rem; } .fair li + li { margin-top: 0.7rem; }
+footer { border-top: 1px solid var(--rule); padding-block: 2rem 4rem; font-size: 0.95rem; }
+footer p + p { margin-top: 0.6rem; }
+@media (max-width: 56rem) {
+  .open, .fair { grid-template-columns: minmax(0, 1fr); } .open { padding-block: 2.5rem 3.5rem; }
+  .card { transform: none; }
+}
+@media print { .card { print-color-adjust: exact; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="open">
+    <div class="words">
+      <h1>When should an AI vote, and when should it call a person?</h1>
+      <p>Norges Bank Investment Management (NBIM) votes on about 110,000 shareholder resolutions a year. In 2025 it backed the company’s board on 94% of them. The skill is in spotting the rest.</p>
+      <p>Split Vote gives each resolution to three AI seats. They argue from NBIM’s public voting rules, its past votes and the company’s own case, then read each other and vote again. If any seat objects at any point, a person decides.</p>
+      <p class="result">Debating or just asking again: too close to call.</p>
+      <p>When a person reads 10% of the votes, the board puts 84% of NBIM’s objections in front of them. The same AI asked six times manages 83%, asked once 86%, and a checklist with no AI 64%. Against six asks, the board is likely somewhere from 6 points behind to 10 ahead. Asking once takes a sixth of the calls, and the test cannot tell it apart from the board either.</p>
+    </div>
+    <section class="card" aria-labelledby="card"><p class="co">Eli Lilly and Company, May 4, 2026</p><h2 id="card">7. Report on Lobbying Payments and Policy</h2><p class="rec">The company’s board recommends voting against.</p><div class="heads" aria-hidden="true"><span>Seat</span><span>For</span><span>Against</span></div><details class="seat"><summary><span class="who">Rulebook</span><span class="tick"><svg class="box" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="19" height="19"/></svg></span><span class="tick"><svg class="box" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="19" height="19"/><path d="M4 5 L17 17 M17 4 L4 18"/></svg></span><span class="sr">voted against</span></summary><p>Precedent seat&#x27;s point is real, but the proxy shows Lilly&#x27;s disclosure enhancements (state locator chart, trade-association lobbying percentages, Tier 1 CPA-Zicklin for two straight years) occurred before this meeting, narrowing gaps since 2024. The governing test is current gap-significance, not repetition of a prior vote regardless of changed facts.</p><blockquote>We will not support a shareholder proposal where the company does not appear to have significant gaps in their management or reporting of the relevant sustainability risk.</blockquote></details><details class="seat"><summary><span class="who">Precedent</span><span class="tick"><svg class="box" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="19" height="19"/><path d="M4 5 L17 17 M17 4 L4 18"/></svg></span><span class="tick"><svg class="box" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="19" height="19"/></svg></span><span class="sr">voted for</span></summary><p>The company seat notes Lilly &quot;substantially enhanced&quot; disclosure since 2024, which could flip this from the 2024 For vote. But NBIM&#x27;s pattern shows it keeps supporting these lobbying-report proposals at large-cap peers (Goldman, RTX, IBM, Carrier) even against improved-disclosure defenses, and Lilly&#x27;s own exact precedent is For. Disclosure enhancement alone hasn&#x27;t been shown to change NBIM&#x27;s pattern at this specific company.</p><blockquote>2024-05-06, Eli Lilly and Company: Report on Lobbying Payments and Policy. Board said Against, NBIM voted For.</blockquote></details><details class="seat"><summary><span class="who">Company</span><span class="tick"><svg class="box" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="19" height="19"/><path d="M4 5 L17 17 M17 4 L4 18"/></svg></span><span class="tick"><svg class="box" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="19" height="19"/></svg></span><span class="sr">voted for</span></summary><p>Precedent seat is right that this is the identical proposal NBIM supported in 2024 against this same board, and the pattern held for nearly every peer (Goldman, RTX, IBM, Carrier) through 2025-26. While Lilly&#x27;s disclosure has improved (Tier 1 CPA-Zicklin, trade-association lobbying percentages), state-level gaps the proposal cites (25 of 48 states undisclosed) remain unaddressed, so I don&#x27;t see enough change to break the pattern.</p><blockquote>with an analysis of Lilly’s disclosures finding 25 out of 48 states did not disclose amounts spent</blockquote></details><p class="verdict">The seats disagree, so a person decides.</p><p class="settle"><b>To settle it:</b> Does Lilly&#x27;s current disclosure still leave significant gaps in state-level lobbying reporting, or have the 2026 enhancements meaningfully closed that specific gap?</p><p class="nbim">NBIM voted <b>for</b>.</p></section>
+  </div>
+
+  <section class="chart">
+    <h2>How many of NBIM’s objections does a person get to see?</h2>
+    <p>Each method puts the votes that most need a person first. The further a person reads down that list, the more of NBIM’s objections they reach.</p>
+    <ul class="legend" id="legend"></ul>
+    <div id="plot"></div>
+    <p class="note">When a person can read only 4% or less, the checklist does better. Each AI puts a few ordinary director elections near the top of its list, and in this sample each of those stands for about 50 real votes.</p>
+    <details class="more"><summary>Show the numbers</summary><div class="scroll"><table><thead><tr><th scope=col>A person reads</th><th scope=col>The board</th><th scope=col>One AI, asked six times</th><th scope=col>One AI, asked once</th><th scope=col>Checklist, no AI</th></tr></thead><tbody><tr><th scope=row>0%</th><td>0%</td><td>0%</td><td>0%</td><td>0%</td></tr><tr><th scope=row>5%</th><td>55%</td><td>46%</td><td>62%</td><td>52%</td></tr><tr><th scope=row>10%</th><td>84%</td><td>83%</td><td>86%</td><td>64%</td></tr><tr><th scope=row>15%</th><td>89%</td><td>89%</td><td>90%</td><td>76%</td></tr><tr><th scope=row>20%</th><td>89%</td><td>92%</td><td>93%</td><td>78%</td></tr><tr><th scope=row>25%</th><td>92%</td><td>93%</td><td>94%</td><td>80%</td></tr><tr><th scope=row>30%</th><td>92%</td><td>95%</td><td>95%</td><td>81%</td></tr></tbody></table></div></details>
+  </section>
+
+  <section class="live">
+    <h2>Predictions locked before NBIM voted</h2>
+    <p>Past votes can be looked up. These could not: each was fixed before NBIM’s vote was public, and its fingerprint was timestamped in the Bitcoin blockchain, so a later change would show.</p>
+    <div class="scroll"><table><thead><tr><th scope=col>Company</th><th scope=col>Meeting</th><th scope=col>Locked (UTC)</th><th scope=col>Votes</th><th scope=col>Sent to a person</th><th scope=col>Fingerprint</th><th scope=col>NBIM’s votes</th></tr></thead><tbody><tr><th scope=row>Costco</th><td class=day>Jan 21, 2027</td><td class=day>Dec 31, 2026</td><td>11</td><td>0</td><td><code>59cff9a6c024</code></td><td>not public yet</td></tr></tbody></table></div>
+  </section>
+
+  <div class="fair">
+    <section>
+      <h2>How the test was kept fair</h2>
+      <ul>
+        <li>500 real votes from April to June 2026: 150 where NBIM opposed the company’s board and 350 where it agreed, weighted to match all 7,486 votes in those months.</li>
+        <li>The AI’s training data ends in January 2026, before any of these votes. Asked with only the company, date and title, the AI named 94 of 150 objections but also 100 of 350 agreements, so it knows which topics NBIM tends to object to. A person reading 10% of the votes that way sees 68% of the objections.</li>
+        <li>Every AI method got the same documents and the same reading advice. The board and the six asks use the same number of calls.</li>
+        <li>The cases, prompts and scoring were frozen before the test ran, and it ran once.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>What it does not show</h2>
+      <ul>
+        <li>NBIM’s vote is the yardstick, not proof of the right answer.</li>
+        <li>Left to its own rule, the board sends 8% of votes to a person and catches 76% of NBIM’s objections. It would miss the other 24%. In the test it caught 72 of 75 objections on shareholder proposals, but only 19 of 34 on directors and 22 of 40 on pay.</li>
+        <li>Only US annual meetings, and only one AI model.</li>
+        <li>NBIM also talks to companies and knows things no public document says.</li>
+      </ul>
+    </section>
+  </div>
+</main>
+<footer>
+  <p>Independent student project. Not affiliated with or endorsed by NBIM.</p>
+  <p>Votes from NBIM’s public voting records, company documents from SEC EDGAR. Built by Tazeem Mahashin with Claude Code.</p>
+</footer>
+<script>
+const DATA = {"series": [{"key": "board", "label": "The board", "values": [0.0, 0.038254037386108254, 0.07249329642997804, 0.1521040855595829, 0.35275216795983605, 0.5497794005781234, 0.660000000000001, 0.7213479385364384, 0.7832466149399067, 0.8235315450509609, 0.8399760747489894, 0.8600000000000009, 0.8666666666666675, 0.8733333333333341, 0.885986260536753, 0.8866666666666673, 0.8866666666666673, 0.8866666666666673, 0.8866666666666673, 0.8890132045458907, 0.893317234902931, 0.8998500414008902, 0.9000000000000005, 0.9141328323839542, 0.9200000000000005, 0.9200000000000005, 0.9200000000000005, 0.9200000000000005, 0.9200000000000005, 0.9200000000000005, 0.9200000000000005]}, {"key": "six", "label": "One AI, asked six times", "values": [0.0, 0.04814544348090673, 0.06666666666666667, 0.08812569919899761, 0.261682641107561, 0.46348699224098644, 0.6327034839494909, 0.7400000000000013, 0.7792606115928811, 0.8000000000000015, 0.8266666666666681, 0.8533333333333345, 0.8666666666666677, 0.8733333333333343, 0.8866666666666677, 0.8866666666666677, 0.8933333333333342, 0.9008030249393327, 0.9082129190887933, 0.9200000000000006, 0.9228773863210776, 0.9266666666666672, 0.9266666666666672, 0.9266666666666672, 0.9266666666666672, 0.9266666666666672, 0.9266666666666672, 0.9321965860063829, 0.946666666666667, 0.946666666666667, 0.946666666666667]}, {"key": "one", "label": "One AI, asked once", "values": [0.0, 0.06699847854298117, 0.0866341873978279, 0.21353719762665468, 0.4236835793739407, 0.621120269431889, 0.7177349112228646, 0.7758291132787278, 0.8096507964978757, 0.832200027660878, 0.8632604271629822, 0.8728526330237457, 0.8800000000000003, 0.8809793061418372, 0.8880239113094761, 0.8953925431949079, 0.9037526523188849, 0.9121127614428619, 0.9204728705668388, 0.9266666666666671, 0.9266666666666671, 0.9266666666666671, 0.9287372166686413, 0.9308413893166455, 0.9329455619646497, 0.9350497346126541, 0.9371539072606583, 0.9392580799086625, 0.9413622525566667, 0.9434664252046709, 0.9455705978526752]}, {"key": "checklist", "label": "Checklist, no AI", "values": [0.0, 0.11939393939393891, 0.23878787878787783, 0.35818181818181677, 0.47757575757575566, 0.519290870151503, 0.5430427540255411, 0.5667946378995794, 0.5905465217736174, 0.6142984056476557, 0.638050289521694, 0.6618021733957321, 0.6855540572697703, 0.7093059411438085, 0.7330578250178467, 0.7568097088918848, 0.7684418067888108, 0.7714762181804311, 0.7745106295720514, 0.7775450409636717, 0.7805794523552921, 0.7836138637469124, 0.7866482751385327, 0.789682686530153, 0.7927170979217734, 0.7957515093133938, 0.798785920705014, 0.8018203320966344, 0.8048547434882547, 0.8078891548798751, 0.8109235662714954]}]};
+const plot = document.getElementById("plot"), NS = "http://www.w3.org/2000/svg";
+const ink = k => `var(--${k})`, pct = v => Math.round(v * 100) + "%";
+function el(name, at, parent, text) {
+  const e = document.createElementNS(NS, name);
+  for (const k in at) e.setAttribute(k, at[k]);
+  if (text) e.textContent = text;
+  return parent.appendChild(e);
+}
+for (const s of DATA.series) {
+  const li = document.createElement("li"), key = document.createElement("span");
+  key.className = "key"; key.style.background = ink(s.key);
+  li.append(key, s.label); document.getElementById("legend").append(li);
+}
+function draw() {
+  const W = plot.clientWidth, small = W < 640, H = small ? 340 : 440;
+  const L = 50, R = small ? 14 : 24, T = 26, B = 48, n = DATA.series[0].values.length - 1;
+  const top = Math.min(1, Math.ceil(Math.max(...DATA.series.flatMap(s => s.values)) * 5 + 0.25) / 5);
+  const x = i => L + (W - L - R) * i / n, y = v => T + (H - T - B) * (1 - v / top);
+  plot.replaceChildren();
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", tabindex: 0,
+    "aria-label": "Line chart of the share of NBIM’s objections found against the share of votes a person reads. The numbers are in the table below." }, plot);
+  for (let v = 0; v <= top + 1e-9; v += 0.2) {
+    el("line", { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: "var(--grid)" }, svg);
+    el("text", { x: L - 8, y: y(v) + 4, "text-anchor": "end" }, svg, pct(v));
+  }
+  for (let i = 0; i <= n; i += small ? 10 : 5) el("text", { x: x(i), y: H - B + 20, "text-anchor": "middle" }, svg, i + "%");
+  el("text", { x: L, y: 12 }, svg, "Share of NBIM’s objections found");
+  el("text", { x: W - R, y: H - 6, "text-anchor": "end" }, svg, "Share of all votes a person reads");
+  el("line", { x1: x(10), x2: x(10), y1: T, y2: H - B, stroke: "var(--quiet)", "stroke-width": 1.5, "stroke-dasharray": "6 4" }, svg);
+  el("text", { x: x(10) + 8, y: H - B - 10, class: "name" }, svg, small ? "10%, fixed in advance" : "10%, the comparison fixed in advance");
+  for (const s of [...DATA.series].reverse()) {
+    el("path", { d: s.values.map((v, i) => (i ? "L" : "M") + x(i) + " " + y(v)).join(""), fill: "none", stroke: ink(s.key),
+      "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
+    el("circle", { cx: x(10), cy: y(s.values[10]), r: 4.5, fill: ink(s.key), stroke: "var(--page)", "stroke-width": 2 }, svg);
+  }
+  const hair = el("line", { y1: T, y2: H - B, stroke: "var(--ink)", visibility: "hidden" }, svg);
+  const tip = document.createElement("div"); tip.className = "tip"; tip.hidden = true; plot.append(tip);
+  let at = 10;
+  function show(i) {
+    at = Math.max(0, Math.min(n, i));
+    hair.setAttribute("x1", x(at)); hair.setAttribute("x2", x(at)); hair.setAttribute("visibility", "visible");
+    const head = document.createElement("span"); head.textContent = `A person reads ${at}%`;
+    tip.replaceChildren(head, ...DATA.series.map(s => {
+      const row = document.createElement("div"), key = document.createElement("span"), b = document.createElement("b");
+      key.className = "key"; key.style.background = ink(s.key); b.textContent = pct(s.values[at]);
+      row.append(key, b, s.label); return row;
+    }));
+    tip.hidden = false;
+    const left = x(at) + 14 + tip.offsetWidth > W ? x(at) - tip.offsetWidth - 14 : x(at) + 14;
+    tip.style.left = Math.max(0, left) + "px";
+  }
+  const hide = () => { tip.hidden = true; hair.setAttribute("visibility", "hidden"); };
+  svg.addEventListener("pointermove", e => show(Math.round((e.clientX - svg.getBoundingClientRect().left - L) / (W - L - R) * n)));
+  svg.addEventListener("pointerleave", hide);
+  svg.addEventListener("focus", () => show(at)); svg.addEventListener("blur", hide);
+  svg.addEventListener("keydown", e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); show(at + d); } });
+}
+let width = 0;
+new ResizeObserver(() => { if (plot.clientWidth !== width) { width = plot.clientWidth; draw(); } }).observe(plot);
+</script>
+</body>
+</html>

@@ -1,6 +1,10 @@
 import json
 
 from split_vote import page
+from split_vote.model import Answer
+from split_vote.score import Case
+
+from .helpers import outcome
 
 
 def report(headline="too close to call", board=0.52, six=0.50, diff=(0.02, -0.06, 0.10)):
@@ -13,6 +17,10 @@ def report(headline="too close to call", board=0.52, six=0.50, diff=(0.02, -0.06
         "caught_with_no_cap": {"board": 0.55, "six": 0.5, "one": 0.4},
         "unreliable": {"board": 3, "six": 2, "one": 0},
         "failed_calls": 0,
+        "board_minus_one": (-0.02, -0.08, 0.03),
+        "board_minus_checklist": (0.20, 0.06, 0.28),
+        "title_only_at_10": 0.68,
+        "caught_by_type": {"pay": [22, 40], "shareholder": [72, 75], "director": [19, 34], "other": [1, 1]},
         "counts": {"cases": 500, "dissents": 150, "agreements": 350, "real_dissents": 311, "real_resolutions": 7486},
         "memory": {"dissents_called_against": "4 of 150", "agreements_called_against": "2 of 350", "beats_always_agree": False},
     }
@@ -40,6 +48,35 @@ def test_the_answer_says_when_the_board_loses():
 def test_the_answer_says_when_the_board_wins():
     title, _ = page.answer(report("board", 0.60, 0.45, (0.15, 0.05, 0.22)))
     assert "debate" in title.lower() and "too close" not in title.lower()
+
+
+def test_the_answer_says_when_asking_once_does_as_well():
+    assert "asking once" in page.answer(report())[1].lower()
+    clear = report() | {"board_minus_one": (0.2, 0.1, 0.3)}
+    assert "cannot tell" not in page.answer(clear)[1]
+
+
+def test_page_says_where_the_board_misses_and_what_titles_alone_find():
+    html = page.render(report(), EXAMPLE, [])
+    assert "22 of 40" in html and "19 of 34" in html and "72 of 75" in html
+    assert "68%" in html and "reciting" not in html
+
+
+def test_page_admits_where_the_checklist_is_ahead():
+    r = report()
+    r["curve"] = r["curve"] | {"checklist": [0, 0.1, 0.2, 0.3, 0.4, 0.4] + [0.4] * 25, "board": [0, 0, 0, 0.1, 0.2, 0.5] + [0.8] * 25}
+    assert "4% or less" in page.render(r, EXAMPLE, [])
+    r["curve"]["checklist"] = [0.0] * 31
+    assert "checklist does better" not in page.render(r, EXAMPLE, [])
+
+
+def test_extras_count_what_the_board_caught_and_rank_by_title_alone():
+    cases = [Case("a", "m1", True, 1.0, "pay"), Case("b", "m2", True, 1.0, "pay"), Case("c", "m3", False, 8.0, "director")]
+    boards = {"a": outcome(["with", "against", "with"]), "b": outcome(["with"] * 3), "c": outcome(["with"] * 3)}
+    recalled = {"a": Answer("against", 90, "", ""), "b": Answer("with", 90, "", ""), "c": Answer("with", 90, "", "")}
+    got = page.extras(cases, {"board": boards}, recalled)
+    assert got["caught_by_type"]["pay"] == [1, 2]
+    assert 0.5 <= got["title_only_at_10"] < 0.6
 
 
 def test_page_text_cannot_become_markup():

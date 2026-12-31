@@ -13,6 +13,7 @@ them objects, the AI votes with the company's board. If any seat objects, at any
 ## The result
 
 <!-- result -->
+**Debating or just asking again: too close to call.** When a person reads 10% of the votes, the board puts 84% of NBIM’s objections in front of them. The same AI asked six times manages 83%, asked once 86%, and a checklist with no AI 64%. Against six asks, the board is likely somewhere from 6 points behind to 10 ahead. Asking once takes a sixth of the calls, and the test cannot tell it apart from the board either.
 <!-- /result -->
 
 The main comparison, board against six asks, was fixed before the test ran. The full page is in `page/index.html`, and

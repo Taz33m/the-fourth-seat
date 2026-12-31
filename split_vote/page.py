@@ -8,10 +8,12 @@ from html import escape
 from pathlib import Path
 
 from .cli import _spoken
-from .methods import SEATS
+from .methods import SEATS, Outcome, settle
+from .model import MODEL, Answer
 from .nbim import load
-from .packet import case_id
-from .run import RESULTS, ROOT, _read_outcomes
+from .packet import build, case_id, proxy_text
+from .run import RESULTS, ROOT, _read_cases, _read_outcomes, headline, ranked
+from .score import Case, catch_rate
 
 PAGE = ROOT / "page"
 LIVE = ROOT / "data" / "live"
@@ -48,11 +50,13 @@ def answer(report: dict) -> tuple[str, str]:
         "too close to call": "Debating or just asking again: too close to call.",
     }[report["headline"]]
     catch, (_, low, high) = report["catch_at_10"], report["board_minus_six"]
+    same = headline(report["board_minus_one"]) == "too close to call"
     detail = (
         f"When a person reads 10% of the votes, the board puts {pct(catch['board'])} of NBIM’s objections in front of them. "
         f"The same AI asked six times manages {pct(catch['six'])}, asked once {pct(catch['one'])}, "
         f"and a checklist with no AI {pct(catch['checklist'])}. "
         f"Against six asks, the board is likely somewhere from {_range(low, high)}."
+        + (" Asking once takes a sixth of the calls, and the test cannot tell it apart from the board either." if same else "")
     )
     return title, detail
 
@@ -103,7 +107,7 @@ def _predictions(rows: list[dict]) -> str:
         f"<td>{r['person']}</td><td><code>{r['fingerprint'][:12]}</code></td><td>{escape(r['outcome'])}</td></tr>"
         for r in rows
     )
-    heads = ("Company", "Meeting", "Locked", "Votes", "Sent to a person", "Fingerprint", "NBIM’s votes")
+    heads = ("Company", "Meeting", "Locked (UTC)", "Votes", "Sent to a person", "Fingerprint", "NBIM’s votes")
     return (
         "<table><thead><tr>" + "".join(f"<th scope=col>{h}</th>" for h in heads) + f"</tr></thead><tbody>{body}</tbody></table>"
     )
@@ -111,13 +115,39 @@ def _predictions(rows: list[dict]) -> str:
 
 def _memory(report: dict) -> str:
     m = report["memory"]
-    said = (
-        f"Asked with no documents at all, it named {m['dissents_called_against']} objections, "
-        f"and wrongly named {m['agreements_called_against']} agreements as objections. "
+    return (
+        f"Asked with only the company, date and title, the AI named {m['dissents_called_against']} objections but also "
+        f"{m['agreements_called_against']} agreements, so it knows which topics NBIM tends to object to. A person reading "
+        f"10% of the votes that way sees {pct(report['title_only_at_10'])} of the objections."
     )
-    if m["beats_always_agree"]:
-        return said + "That beats always agreeing, so the result was also checked without the votes it seemed to know."
-    return said + "That is no better than always agreeing, so it was not reciting answers."
+
+
+def _misses(report: dict) -> str:
+    caught = {k: f"{a} of {b}" for k, (a, b) in report["caught_by_type"].items()}
+    return (
+        f"In the test it caught {caught['shareholder']} objections on shareholder proposals, but only "
+        f"{caught['director']} on directors and {caught['pay']} on pay."
+    )
+
+
+def _early(report: dict) -> str:
+    ahead = [b for b in range(1, 11) if report["curve"]["checklist"][b] > report["curve"]["board"][b]]
+    if not ahead:
+        return ""
+    return (
+        f"When a person can read only {max(ahead)}% or less, the checklist does better. Each AI puts a few ordinary "
+        "director elections near the top of its list, and in this sample each of those stands for about 50 real votes."
+    )
+
+
+def extras(cases: list[Case], results: dict[str, dict[str, Outcome]], recalled: dict[str, Answer]) -> dict:
+    """Two looks added after the test: which objections the board catches, and how far titles alone get."""
+    caught = {}
+    for kind in ("shareholder", "director", "pay", "other"):
+        mine = [results["board"][c.case_id] for c in cases if c.dissent and c.category == kind]
+        caught[kind] = [sum(o.decision == "person" for o in mine), len(mine)]
+    titles = {k: Outcome(k, "titles", [a.vote], [a.vote], [True], [a]) for k, a in recalled.items()}
+    return {"caught_by_type": caught, "title_only_at_10": catch_rate(ranked(cases, titles), 0.10)}
 
 
 def locked(folder: Path = LIVE) -> list[dict]:
@@ -152,16 +182,16 @@ def render(report: dict, example: dict, rows: list[dict]) -> str:
         "table": _table(report),
         "predictions": _predictions(rows),
         "memory": escape(_memory(report)),
+        "early": escape(_early(report)),
+        "misses": escape(_misses(report)),
         "cases": str(n["cases"]),
         "dissents": str(n["dissents"]),
         "agreements": str(n["agreements"]),
         "real": f"{n['real_resolutions']:,}",
         "real_dissents": str(n["real_dissents"]),
         "sent": pct(sent["board"]),
-        "sent_six": pct(sent["six"]),
         "caught": pct(report["caught_with_no_cap"]["board"]),
         "missed": pct(1 - report["caught_with_no_cap"]["board"]),
-        "caught_six": pct(report["caught_with_no_cap"]["six"]),
     }
     html = (PAGE / "template.html").read_text()
     for key, value in fill.items():
@@ -180,8 +210,10 @@ def fill_readme(text: str, report: dict) -> str:
 
 def pick(cid: str) -> dict:
     """Save one real split from the test, to print on the ballot card."""
-    m, r = next((m, r) for m, items in load() for r in items if case_id(m, r) == cid)
+    rows = load()
+    m, r = next((m, r) for m, items in rows for r in items if case_id(m, r) == cid)
     o = _read_outcomes("full")["board"][cid]
+    o.question = settle(build(m, r, rows, proxy_text(m)), o, MODEL)
     return {
         "case_id": cid, "company": m.company, "date": f"{m.date:%B} {m.date.day}, {m.date.year}",
         "number": r.number, "title": r.title, "rec": r.rec, "nbim": r.vote, "reason": r.reason, "question": o.question,
@@ -194,7 +226,9 @@ def main(argv: list[str]) -> int:
     chosen = RESULTS / "example.json"
     if argv[:1] == ["pick"] and len(argv) == 2:
         chosen.write_text(json.dumps(pick(argv[1]), indent=1))
+    recalled = {k: Answer(**a) for k, a in json.loads((RESULTS / "memory.json").read_text()).items()}
     report = json.loads((RESULTS / "report.json").read_text())
+    report |= extras(_read_cases("sample"), _read_outcomes("full"), recalled)
     (PAGE / "index.html").write_text(render(report, json.loads(chosen.read_text()), locked()))
     readme = ROOT / "README.md"
     if readme.exists():
