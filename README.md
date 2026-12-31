@@ -2,6 +2,11 @@
 
 https://github.com/user-attachments/assets/4bf6f21d-e0ca-4425-b0f1-b7f7fe99ffec
 
+**Turn the sound on:** GitHub starts videos muted.
+
+<sub>The film is a real run on NVIDIA's June 2026 ballot, shortened: the waits and the second round of argument are cut, the
+lines were recorded again in new voices, and the command line is redrawn so you can read it.</sub>
+
 ## When should an AI vote, and when should it call a person?
 
 Norges Bank Investment Management (NBIM) votes on about 110,000 shareholder resolutions a year. In 2025 it backed the
@@ -14,9 +19,6 @@ If any seat objects, at any point, the fourth seat decides. That one is yours.
 **[Play it in your browser](https://taz33m.github.io/the-fourth-seat/)** or **[see the test results](https://taz33m.github.io/the-fourth-seat/results/)**.
 
 *Independent student project. Not affiliated with or endorsed by NBIM.*
-
-<sub>The film is a real run on NVIDIA's June 2026 ballot, shortened: the waits and the second round of argument are cut, the
-lines were recorded again in new voices, and the command line is redrawn so you can read it.</sub>
 
 ## The result
 
