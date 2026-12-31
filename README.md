@@ -1,8 +1,6 @@
 # The Fourth Seat
 
-[![The Fourth Seat: /board NVDA is typed, a council room above Manhattan lights up, and three AI board members argue until they can't agree](film/preview.webp)](https://taz33m.github.io/the-fourth-seat/film.mp4)
-
-**[Watch the 40-second film, with sound](https://taz33m.github.io/the-fourth-seat/film.mp4)**
+https://github.com/user-attachments/assets/4bf6f21d-e0ca-4425-b0f1-b7f7fe99ffec
 
 ## When should an AI vote, and when should it call a person?
 
