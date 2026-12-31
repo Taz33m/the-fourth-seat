@@ -1,0 +1,125 @@
+{
+ "fingerprint": "d66f9fc59dc99291d01994a623c3fab717bd158922a82d6277279d4ca34f71ab",
+ "salt": "8c4d87205c7b4a596b44c360c7bd76d2",
+ "entry": {
+  "ticker": "WWD",
+  "company": "Woodward, Inc.",
+  "meeting_date": "2027-01-27",
+  "predicted_at": "2026-12-31T01:17:01+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "0d14b7974a508fbeeff7c1057a7e545cfd5284f2f67b8ca0005a0d7d2b37e635",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Charles Blankenship, Jr.",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "against",
+    "first": [
+     "against",
+     "against",
+     "against"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against"
+    ],
+    "sure": [
+     60,
+     62,
+     60
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Frederico Curado",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     75,
+     80
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Daniel Korte",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     80,
+     80
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     83,
+     81
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Ratify Deloitte & Touche LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     92,
+     92,
+     92
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

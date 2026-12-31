@@ -1,0 +1,389 @@
+{
+ "fingerprint": "6e2ab47a370049d016cf09cc839502b0a4526808537e17c7de14d2d650233b1b",
+ "salt": "0fe39953b1e1464579208d4387ec2f01",
+ "entry": {
+  "ticker": "TSN",
+  "company": "Tyson Foods",
+  "meeting_date": "2027-02-11",
+  "predicted_at": "2026-12-31T01:13:04+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "282ae044313290b37c502816f89aab4e53ae6bc4b3284892b268f2034a775257",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director John H. Tyson",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     78,
+     82,
+     80
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Les R. Baledge",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     89,
+     85
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Sarah Bond",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     90,
+     88,
+     87
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director Maria Claudia Borras",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     90,
+     88
+    ]
+   },
+   {
+    "number": "1e",
+    "title": "Elect Director David J. Bronczek",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     85,
+     85
+    ]
+   },
+   {
+    "number": "1f",
+    "title": "Elect Director Donnie King",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     76,
+     80
+    ]
+   },
+   {
+    "number": "1g",
+    "title": "Elect Director Maria N. Martinez",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     90,
+     90
+    ]
+   },
+   {
+    "number": "1h",
+    "title": "Elect Director Cheryl S. Miller",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     91,
+     85
+    ]
+   },
+   {
+    "number": "1i",
+    "title": "Elect Director Sudhanshu Priyadarshi",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     68,
+     82
+    ]
+   },
+   {
+    "number": "1j",
+    "title": "Elect Director Kate B. Quinn",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     88,
+     87
+    ]
+   },
+   {
+    "number": "1k",
+    "title": "Elect Director Jeffrey K. Schomburger",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     77,
+     68,
+     75
+    ]
+   },
+   {
+    "number": "1l",
+    "title": "Elect Director John R. Tyson",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     87,
+     80
+    ]
+   },
+   {
+    "number": "1m",
+    "title": "Elect Director Olivia L. Tyson",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     65,
+     85,
+     78
+    ]
+   },
+   {
+    "number": "1n",
+    "title": "Elect Director Noel White",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     88,
+     78
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Ratify PricewaterhouseCoopers LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     92,
+     90,
+     91
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Amend Omnibus Stock Plan",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     78,
+     78
+    ]
+   },
+   {
+    "number": "4",
+    "title": "Approve Reincorporation from Delaware to Texas",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "against",
+    "first": [
+     "against",
+     "against",
+     "against"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against"
+    ],
+    "sure": [
+     65,
+     62,
+     62
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

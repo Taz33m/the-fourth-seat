@@ -1,0 +1,323 @@
+{
+ "fingerprint": "892ef07407cb8cde6295cd379e9c4d9f02c6b3f063387c27afe195c474c04cc9",
+ "salt": "00a344249ba99e2a2e304e51bc2617a0",
+ "entry": {
+  "ticker": "BDX",
+  "company": "Becton Dickinson",
+  "meeting_date": "2027-01-26",
+  "predicted_at": "2026-12-31T01:07:44+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "c2b2c9644ec2407e343c5f563ef97c0acd14d6ec94ae6068e2ec48b3670e021a",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director William M. Brown",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     90,
+     88
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Carrie L. Byington, M.D.",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     82,
+     85
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director R. Andrew Eckert",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     90,
+     88
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director Gregory J. Hayes",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     89,
+     85
+    ]
+   },
+   {
+    "number": "1e",
+    "title": "Elect Director Jeffrey W. Henderson",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     90,
+     92
+    ]
+   },
+   {
+    "number": "1f",
+    "title": "Elect Director Robert L. Huffines",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     90,
+     88
+    ]
+   },
+   {
+    "number": "1g",
+    "title": "Elect Director Christopher Jones",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     88,
+     90
+    ]
+   },
+   {
+    "number": "1h",
+    "title": "Elect Director Thomas E. Polen",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "split",
+    "first": [
+     "against",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     58,
+     66,
+     62
+    ]
+   },
+   {
+    "number": "1i",
+    "title": "Elect Director Timothy M. Ring",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     85,
+     85
+    ]
+   },
+   {
+    "number": "1j",
+    "title": "Elect Director Joanne Waldstreicher, M.D.",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     75,
+     82
+    ]
+   },
+   {
+    "number": "1k",
+    "title": "Elect Director Jacqueline Wright",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     88,
+     87
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Ratify Ernst & Young LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     91,
+     92,
+     91
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     78,
+     82,
+     80
+    ]
+   },
+   {
+    "number": "4",
+    "title": "Approve Qualified Employee Stock Purchase Plan",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     90,
+     91
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

@@ -1,0 +1,279 @@
+{
+ "fingerprint": "fb7ab44002c0f3622a1b391e9481ed5ef7217ecb6f75227170f8e26517866509",
+ "salt": "5e17f52476e952846e625da66cea1333",
+ "entry": {
+  "ticker": "MSM",
+  "company": "MSC Industrial Direct",
+  "meeting_date": "2027-01-20",
+  "predicted_at": "2026-12-31T01:15:24+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "8a81a29cd195bf90a5d4facb6d8ad51009b62cbe21e31be4e78056780b28e14f",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Erik Gershwind",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     89,
+     85
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Martina McIsaac",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     87,
+     87
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Mitchell Jacobson",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     78,
+     85,
+     85
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director Michael Kaufmann",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     88,
+     90
+    ]
+   },
+   {
+    "number": "1e",
+    "title": "Elect Director Robert Aarnes",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     90,
+     90
+    ]
+   },
+   {
+    "number": "1f",
+    "title": "Elect Director Steven Paladino",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     88,
+     90
+    ]
+   },
+   {
+    "number": "1g",
+    "title": "Elect Director Philip Peller",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     88,
+     80
+    ]
+   },
+   {
+    "number": "1h",
+    "title": "Elect Director Rahquel Purcell",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     91,
+     90
+    ]
+   },
+   {
+    "number": "1i",
+    "title": "Elect Director Rudina Seseri",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     92,
+     87
+    ]
+   },
+   {
+    "number": "1j",
+    "title": "Elect Director Reuben Slone",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     80,
+     82
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Ratify Ernst & Young LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     93,
+     92,
+     91
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     72,
+     80,
+     78
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

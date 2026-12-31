@@ -1,0 +1,147 @@
+{
+ "fingerprint": "ccc3e1d716ee0f77898adb51d109e834483dcac982d707f859858fa427d9ff35",
+ "salt": "36142fb90f346581887b56a2240f0395",
+ "entry": {
+  "ticker": "SR",
+  "company": "Spire",
+  "meeting_date": "2027-01-28",
+  "predicted_at": "2026-12-31T01:18:31+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "fd0e69e749909a0b6ec4cebf9f42963030fc2dc6e135b89cf663f473ebfd9cc9",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Mark A. Borer",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     78,
+     80
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Maria V. Fogarty",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     85,
+     85
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Scott E. Doyle",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "unclear",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     80,
+     82
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     83,
+     80,
+     82
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Increase Authorized Common Stock",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     85,
+     87
+    ]
+   },
+   {
+    "number": "4",
+    "title": "Ratify Deloitte & Touche LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     92,
+     93,
+     91
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

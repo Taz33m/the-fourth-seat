@@ -1,0 +1,345 @@
+{
+ "fingerprint": "282ae044313290b37c502816f89aab4e53ae6bc4b3284892b268f2034a775257",
+ "salt": "6e535bba92d0125f5c376a9c19cd2df9",
+ "entry": {
+  "ticker": "ATO",
+  "company": "Atmos Energy",
+  "meeting_date": "2027-02-10",
+  "predicted_at": "2026-12-31T01:12:12+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "fdca13f26f650e7fa6e06cd142bdc689b146dc4f9ce3eeb21a0389e384dd9aed",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director J. Kevin Akers",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "against",
+    "first": [
+     "against",
+     "with",
+     "with"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against"
+    ],
+    "sure": [
+     60,
+     58,
+     58
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director John C. Ale",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     90,
+     89
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Kelly H. Compton",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     90,
+     90,
+     87
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director Mitzi H. Coogler",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     85,
+     87
+    ]
+   },
+   {
+    "number": "1e",
+    "title": "Elect Director Sean Donohue",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     87,
+     87
+    ]
+   },
+   {
+    "number": "1f",
+    "title": "Elect Director Rafael G. Garza",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     88,
+     88
+    ]
+   },
+   {
+    "number": "1g",
+    "title": "Elect Director Edward J. Geiser",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     87,
+     85
+    ]
+   },
+   {
+    "number": "1h",
+    "title": "Elect Director Matthew R. Gibson",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     78,
+     73,
+     78
+    ]
+   },
+   {
+    "number": "1i",
+    "title": "Elect Director James H. Jeffries IV",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     75,
+     85
+    ]
+   },
+   {
+    "number": "1j",
+    "title": "Elect Director Nancy K. Quinn",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     82,
+     85
+    ]
+   },
+   {
+    "number": "1k",
+    "title": "Elect Director Telisa Toliver",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     87,
+     88
+    ]
+   },
+   {
+    "number": "1l",
+    "title": "Elect Director William J. Ware",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     90,
+     85
+    ]
+   },
+   {
+    "number": "1m",
+    "title": "Elect Director Frank Yoho",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     88,
+     89
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Ratify Ernst & Young LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     93,
+     92,
+     92
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     85,
+     85
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

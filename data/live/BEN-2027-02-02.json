@@ -1,0 +1,279 @@
+{
+ "fingerprint": "f9b9feb66c0ea91ff0bb6043f89b22d40f20bd68d1cf4d0d372d911b5631bbae",
+ "salt": "4bd44a80478c9f77df99145828af50bc",
+ "entry": {
+  "ticker": "BEN",
+  "company": "Franklin Resources",
+  "meeting_date": "2027-02-02",
+  "predicted_at": "2026-12-31T01:10:54+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "adba8a45cf5805f9876cafeb2ea86577d6152edb96325f530b7541dfd83bce86",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Mariann Byerwalter",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     89,
+     88
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Alexander S. Friedman",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     90,
+     88
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Gregory E. Johnson",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     87,
+     82
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director Jennifer M. Johnson",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     86,
+     80
+    ]
+   },
+   {
+    "number": "1e",
+    "title": "Elect Director Rupert H. Johnson, Jr.",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     88,
+     80
+    ]
+   },
+   {
+    "number": "1f",
+    "title": "Elect Director John Y. Kim",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     92,
+     88
+    ]
+   },
+   {
+    "number": "1g",
+    "title": "Elect Director Karen M. King",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     90,
+     83
+    ]
+   },
+   {
+    "number": "1h",
+    "title": "Elect Director Anthony J. Noto",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     90,
+     87
+    ]
+   },
+   {
+    "number": "1i",
+    "title": "Elect Director John W. Thiel",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     90,
+     88
+    ]
+   },
+   {
+    "number": "1j",
+    "title": "Elect Director Seth H. Waugh",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     89,
+     90,
+     87
+    ]
+   },
+   {
+    "number": "1k",
+    "title": "Elect Director Geoffrey Y. Yang",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     68,
+     87,
+     78
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Ratify PricewaterhouseCoopers LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "split",
+    "first": [
+     "against",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     75,
+     68
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "fingerprint": "b49920ec197893d275b461e3c3787e70f6d9a430189deb63f4812857b8ff815f",
+ "salt": "69693532bd73fe631646475fb256a412",
+ "entry": {
+  "ticker": "CMC",
+  "company": "Commercial Metals",
+  "meeting_date": "2027-01-13",
+  "predicted_at": "2026-12-31T01:14:02+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "235b1288efba83f9dfa0da2ddc3f2d33cbcd264a78cf6499b5d658caed9a5e2e",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Dennis V. Arriola",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     75,
+     80
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Michael R. Dumais",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     76,
+     82
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director John R. McPherson",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     80,
+     85
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director Tandra C. Perkins",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     72,
+     85
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Ratify Deloitte & Touche LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     92,
+     93,
+     91
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     83,
+     83
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

@@ -1,0 +1,279 @@
+{
+ "fingerprint": "8a81a29cd195bf90a5d4facb6d8ad51009b62cbe21e31be4e78056780b28e14f",
+ "salt": "9bb8e169b444710f30b9e1072b9ba6d2",
+ "entry": {
+  "ticker": "AYI",
+  "company": "Acuity Inc.[3]",
+  "meeting_date": "2027-01-20",
+  "predicted_at": "2026-12-31T01:14:42+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "b49920ec197893d275b461e3c3787e70f6d9a430189deb63f4812857b8ff815f",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Neil M. Ashe",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "split",
+    "first": [
+     "against",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     58,
+     64,
+     60
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Marcia J. Avedon, Ph.D.",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     78,
+     85
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director W. Patrick Battle",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     92,
+     86
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director Michael J. Bender",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     90,
+     85
+    ]
+   },
+   {
+    "number": "1e",
+    "title": "Elect Director G. Douglas Dillard, Jr.",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     90,
+     88
+    ]
+   },
+   {
+    "number": "1f",
+    "title": "Elect Director James H. Hance, Jr.",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "against",
+    "first": [
+     "against",
+     "with",
+     "against"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against"
+    ],
+    "sure": [
+     58,
+     62,
+     62
+    ]
+   },
+   {
+    "number": "1g",
+    "title": "Elect Director Maya Leibman",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     88,
+     88
+    ]
+   },
+   {
+    "number": "1h",
+    "title": "Elect Director Laura G. O'Shaughnessy",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     89,
+     90,
+     89
+    ]
+   },
+   {
+    "number": "1i",
+    "title": "Elect Director Mark J. Sachleben",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     90,
+     89
+    ]
+   },
+   {
+    "number": "1j",
+    "title": "Elect Director Nicholas J. Tzitzon",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     72,
+     80
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Ratify Independent Registered Public Accounting Firm as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     90,
+     90,
+     92
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     80,
+     85
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

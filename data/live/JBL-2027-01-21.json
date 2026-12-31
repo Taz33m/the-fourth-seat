@@ -1,0 +1,279 @@
+{
+ "fingerprint": "c2b2c9644ec2407e343c5f563ef97c0acd14d6ec94ae6068e2ec48b3670e021a",
+ "salt": "34e906b831baab347392bd040952dcc9",
+ "entry": {
+  "ticker": "JBL",
+  "company": "Jabil",
+  "meeting_date": "2027-01-21",
+  "predicted_at": "2026-12-31T01:06:58+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "873858d15bf048054168834cb7371120e1004e8939e363dc171d253962f040f6",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Anousheh Ansari",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     63,
+     78,
+     70
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Sujatha Chandrasekaran",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     85,
+     87
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Michael Dastoor",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     85,
+     85
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director Thomas T. Edman",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     75,
+     82
+    ]
+   },
+   {
+    "number": "1e",
+    "title": "Elect Director Christopher S. Holland",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     90,
+     88
+    ]
+   },
+   {
+    "number": "1f",
+    "title": "Elect Director John C. Plant",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "against",
+    "first": [
+     "against",
+     "against",
+     "against"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against"
+    ],
+    "sure": [
+     66,
+     68,
+     66
+    ]
+   },
+   {
+    "number": "1g",
+    "title": "Elect Director Steven A. Raymund",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     76,
+     78,
+     76
+    ]
+   },
+   {
+    "number": "1h",
+    "title": "Elect Director Raejeanne Skillern",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     78,
+     75,
+     80
+    ]
+   },
+   {
+    "number": "1i",
+    "title": "Elect Director N.V. \"Tiger\" Tyagarajan",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     65,
+     70,
+     68
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Ratify Ernst & Young LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     92,
+     92,
+     90
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "split",
+    "first": [
+     "against",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "against"
+    ],
+    "sure": [
+     58,
+     62,
+     55
+    ]
+   },
+   {
+    "number": "4",
+    "title": "Reduce Ownership Threshold for Shareholders to Call Special Meeting to 10%",
+    "by_shareholder": true,
+    "rec": "Against",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     63,
+     63,
+     62
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

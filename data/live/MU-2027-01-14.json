@@ -1,0 +1,323 @@
+{
+ "fingerprint": "8d81a6abe4148b708b65f3786d4caca84e64997356eaeb42caf608873a1f02f3",
+ "salt": "9239e529998892ce1d8d344136124ddd",
+ "entry": {
+  "ticker": "MU",
+  "company": "Micron Technology",
+  "meeting_date": "2027-01-14",
+  "predicted_at": "2026-12-31T01:05:18+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "3be415fabc4ed02efa4509edc3624bd091de7054671a0ad17f2b29fbbfc01ab6",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Alexis Black Bj\u00f6rlin",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     80,
+     85
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Lynn A. Dugle",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     87,
+     88
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Steven J. Gomo",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     90,
+     90,
+     88
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director T. Mark Liu",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     90,
+     87
+    ]
+   },
+   {
+    "number": "1e",
+    "title": "Elect Director Sanjay Mehrotra",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     63,
+     70,
+     66
+    ]
+   },
+   {
+    "number": "1f",
+    "title": "Elect Director A. Christine Simons",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     90,
+     87
+    ]
+   },
+   {
+    "number": "1g",
+    "title": "Elect Director Robert H. Swan",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     89,
+     90
+    ]
+   },
+   {
+    "number": "1h",
+    "title": "Elect Director MaryAnn Wright",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     92,
+     90
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     78,
+     74,
+     78
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Approve Qualified Employee Stock Purchase Plan",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     88,
+     90
+    ]
+   },
+   {
+    "number": "4",
+    "title": "Approve Omnibus Stock Plan",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     68,
+     76,
+     72
+    ]
+   },
+   {
+    "number": "5",
+    "title": "Ratify PricewaterhouseCoopers LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     92,
+     92,
+     90
+    ]
+   },
+   {
+    "number": "6",
+    "title": "Reduce Ownership Threshold for Shareholders to Call Special Meeting to 10%",
+    "by_shareholder": true,
+    "rec": "Against",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     82,
+     80
+    ]
+   },
+   {
+    "number": "7",
+    "title": "Report on Just Transition of Critical Minerals Supply Chain",
+    "by_shareholder": true,
+    "rec": "Against",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     65,
+     62,
+     63
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

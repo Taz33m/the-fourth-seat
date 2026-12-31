@@ -1,0 +1,169 @@
+{
+ "fingerprint": "fdca13f26f650e7fa6e06cd142bdc689b146dc4f9ce3eeb21a0389e384dd9aed",
+ "salt": "8986a6a2ad88575d2b3c73ad9beacf54",
+ "entry": {
+  "ticker": "EMR",
+  "company": "Emerson Electric",
+  "meeting_date": "2027-02-02",
+  "predicted_at": "2026-12-31T01:11:26+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "f9b9feb66c0ea91ff0bb6043f89b22d40f20bd68d1cf4d0d372d911b5631bbae",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Mark A. Blinn",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     85,
+     84
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director James M. McKelvey",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     75,
+     80
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Jennifer G. Newstead",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     84,
+     78,
+     85
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director James S. Turley",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     80,
+     85
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     76,
+     76,
+     72
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Ratify KPMG LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     93,
+     96,
+     91
+    ]
+   },
+   {
+    "number": "4",
+    "title": "Amend Omnibus Stock Plan",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     75,
+     72,
+     80
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

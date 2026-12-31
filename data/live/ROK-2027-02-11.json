@@ -1,0 +1,65 @@
+{
+ "fingerprint": "235b1288efba83f9dfa0da2ddc3f2d33cbcd264a78cf6499b5d658caed9a5e2e",
+ "salt": "e231d06969c6cfe2075071638ce99018",
+ "entry": {
+  "ticker": "ROK",
+  "company": "Rockwell Automation",
+  "meeting_date": "2027-02-11",
+  "predicted_at": "2026-12-31T01:13:26+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "6e2ab47a370049d016cf09cc839502b0a4526808537e17c7de14d2d650233b1b",
+  "items": [
+   {
+    "number": "2",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     78,
+     82,
+     85
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Ratify Deloitte & Touche LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     91,
+     92,
+     92
+    ]
+   }
+  ],
+  "left_out": [
+   "1a Elect Director William P. Gipson",
+   "1b Elect Director Timothy M. Knavish",
+   "1c Elect Director Robert W. Soderbery",
+   "1d Elect Director David A. Zapico",
+   "4 Adopt Simple Majority Vote"
+  ]
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "fingerprint": "873858d15bf048054168834cb7371120e1004e8939e363dc171d253962f040f6",
+ "salt": "64a17709a530bea99f77684bba53fa6f",
+ "entry": {
+  "ticker": "INTU",
+  "company": "Intuit",
+  "meeting_date": "2027-01-20",
+  "predicted_at": "2026-12-31T01:06:11+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "8d81a6abe4148b708b65f3786d4caca84e64997356eaeb42caf608873a1f02f3",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Eve Burton",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     90,
+     89
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Scott D. Cook",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     89,
+     87
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Richard L. Dalzell",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     90,
+     90
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director Adena T. Friedman",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     75,
+     82
+    ]
+   },
+   {
+    "number": "1e",
+    "title": "Elect Director Sasan K. Goodarzi",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     65,
+     76,
+     75
+    ]
+   },
+   {
+    "number": "1f",
+    "title": "Elect Director Deborah Liu",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     90,
+     92,
+     88
+    ]
+   },
+   {
+    "number": "1g",
+    "title": "Elect Director William R. McDermott",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     70,
+     68,
+     70
+    ]
+   },
+   {
+    "number": "1h",
+    "title": "Elect Director Forrest Norrod",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     90,
+     89,
+     89
+    ]
+   },
+   {
+    "number": "1i",
+    "title": "Elect Director Vasant Prabhu",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     91,
+     90
+    ]
+   },
+   {
+    "number": "1j",
+    "title": "Elect Director Thomas Szkutak",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     90,
+     90
+    ]
+   },
+   {
+    "number": "1k",
+    "title": "Elect Director Raul Vazquez",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     89,
+     89
+    ]
+   },
+   {
+    "number": "1l",
+    "title": "Elect Director Eric S. Yuan",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     88,
+     85
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     80,
+     82
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Ratify Ernst & Young LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     93,
+     96,
+     92
+    ]
+   },
+   {
+    "number": "4",
+    "title": "Amend Omnibus Stock Plan",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "against",
+    "first": [
+     "against",
+     "with",
+     "with"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against"
+    ],
+    "sure": [
+     55,
+     52,
+     58
+    ]
+   },
+   {
+    "number": "5",
+    "title": "Report on True North Goals Expected Value and ROI Monitoring",
+    "by_shareholder": true,
+    "rec": "Against",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     78,
+     78,
+     75
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

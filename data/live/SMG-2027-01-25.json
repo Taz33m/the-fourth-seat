@@ -1,0 +1,191 @@
+{
+ "fingerprint": "0d14b7974a508fbeeff7c1057a7e545cfd5284f2f67b8ca0005a0d7d2b37e635",
+ "salt": "e49f83c11080ace975289a2dbc849ba7",
+ "entry": {
+  "ticker": "SMG",
+  "company": "Scotts Miracle-Gro Company",
+  "meeting_date": "2027-01-25",
+  "predicted_at": "2026-12-31T01:16:30+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "7b681863090ccd4bd1eb4ef8e73e5c86610647ae36d66918d38d1cd9cee0deba",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Austin Scott Miller",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     78,
+     76,
+     78
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Brian E. Sandoval",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "unclear",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     80,
+     80
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Peter E. Shumlin",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     78,
+     72,
+     75
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     78,
+     80,
+     78
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Ratify Deloitte & Touche LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     91,
+     92,
+     92
+    ]
+   },
+   {
+    "number": "4(a)",
+    "title": "Adopt Advance Notice Procedures for Director Nominations and Other Business Proposals",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     76,
+     78,
+     78
+    ]
+   },
+   {
+    "number": "4(b)",
+    "title": "Authorize the Board to Amend the Code of Regulations to the Extent Permitted by the Ohio Revised Code",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "against",
+    "first": [
+     "against",
+     "against",
+     "with"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against"
+    ],
+    "sure": [
+     57,
+     58,
+     58
+    ]
+   },
+   {
+    "number": "5",
+    "title": "Advisory Vote on Say on Pay Frequency",
+    "by_shareholder": false,
+    "rec": "One year",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     92,
+     92
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

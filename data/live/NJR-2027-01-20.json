@@ -1,0 +1,125 @@
+{
+ "fingerprint": "7b681863090ccd4bd1eb4ef8e73e5c86610647ae36d66918d38d1cd9cee0deba",
+ "salt": "553e3f421316df7e7dd61ba3db36f07d",
+ "entry": {
+  "ticker": "NJR",
+  "company": "New Jersey Resources",
+  "meeting_date": "2027-01-20",
+  "predicted_at": "2026-12-31T01:15:55+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "fb7ab44002c0f3622a1b391e9481ed5ef7217ecb6f75227170f8e26517866509",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director James H. DeGraffenreidt, Jr.",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     80,
+     80
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director M. Susan Hardwick",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     75,
+     80
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Peter C. Harvey",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "split",
+    "first": [
+     "against",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     62,
+     68,
+     68
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     82,
+     82
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Ratify Deloitte & Touche LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     91,
+     93,
+     91
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

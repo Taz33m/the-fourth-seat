@@ -1,0 +1,389 @@
+{
+ "fingerprint": "c421a2e49ae3f13e1abe9ddd5b6af91bce342ebada26292e7b5cbd98daf41031",
+ "salt": "0b3c79c823615573437910b92a8af8e1",
+ "entry": {
+  "ticker": "V",
+  "company": "Visa Inc.",
+  "meeting_date": "2027-01-26",
+  "predicted_at": "2026-12-31T01:09:22+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "a5421607ea7c948fbc0744f94681902515a5f40e959a68fc8adbb621e215cf2a",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Lloyd A. Carney",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     87,
+     90
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Kermit R. Crawford",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     90,
+     89,
+     88
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Francisco Javier Fern\u00e1ndez-Carbajal",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     87,
+     87
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director Teri L. List",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     75,
+     85,
+     80
+    ]
+   },
+   {
+    "number": "1e",
+    "title": "Elect Director Ryan McInerney",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "against",
+    "first": [
+     "against",
+     "against",
+     "against"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against"
+    ],
+    "sure": [
+     58,
+     63,
+     60
+    ]
+   },
+   {
+    "number": "1f",
+    "title": "Elect Director Denise M. Morrison",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     89,
+     87
+    ]
+   },
+   {
+    "number": "1g",
+    "title": "Elect Director Pamela Murphy",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     89,
+     90,
+     91
+    ]
+   },
+   {
+    "number": "1h",
+    "title": "Elect Director William Ready",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "split",
+    "first": [
+     "against",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     60,
+     75,
+     63
+    ]
+   },
+   {
+    "number": "1i",
+    "title": "Elect Director Linda J. Rendle",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     89,
+     90
+    ]
+   },
+   {
+    "number": "1j",
+    "title": "Elect Director Maynard G. Webb, Jr.",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     80,
+     78,
+     78
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     75,
+     78,
+     80
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Ratify KPMG LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     90,
+     92,
+     92
+    ]
+   },
+   {
+    "number": "4",
+    "title": "Report on Cost and Benefits and Relevant Risks of the Company's Charitable Support",
+    "by_shareholder": true,
+    "rec": "Against",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     88,
+     88
+    ]
+   },
+   {
+    "number": "5",
+    "title": "Report on Cost and Benefits of ESG Spending and Programs",
+    "by_shareholder": true,
+    "rec": "Against",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     83,
+     80
+    ]
+   },
+   {
+    "number": "6",
+    "title": "Report on AI-Driven Online Sexual Exploitation",
+    "by_shareholder": true,
+    "rec": "Against",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     87,
+     82
+    ]
+   },
+   {
+    "number": "7",
+    "title": "Preservation of Shareholder Proposal Access Rights",
+    "by_shareholder": true,
+    "rec": "Against",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     68,
+     72,
+     70
+    ]
+   },
+   {
+    "number": "8",
+    "title": "Reduce Ownership Threshold for Shareholders to Call Special Meeting",
+    "by_shareholder": true,
+    "rec": "Against",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     62,
+     60,
+     58
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}

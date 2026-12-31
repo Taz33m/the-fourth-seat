@@ -1,0 +1,323 @@
+{
+ "fingerprint": "fd0e69e749909a0b6ec4cebf9f42963030fc2dc6e135b89cf663f473ebfd9cc9",
+ "salt": "d3f2cc08273fcf83ed838676716099ef",
+ "entry": {
+  "ticker": "POST",
+  "company": "Post Holdings",
+  "meeting_date": "2027-01-28",
+  "predicted_at": "2026-12-31T01:17:57+00:00",
+  "model": "claude-sonnet-5",
+  "previous": "d66f9fc59dc99291d01994a623c3fab717bd158922a82d6277279d4ca34f71ab",
+  "items": [
+   {
+    "number": "1a",
+    "title": "Elect Director Michelle M. Atkinson",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     82,
+     75,
+     85
+    ]
+   },
+   {
+    "number": "1b",
+    "title": "Elect Director Dorothy M. Burwell",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     88,
+     92,
+     88
+    ]
+   },
+   {
+    "number": "1c",
+    "title": "Elect Director Gregory L. Curl",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     88,
+     88
+    ]
+   },
+   {
+    "number": "1d",
+    "title": "Elect Director Thomas C. Erb",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     89,
+     88
+    ]
+   },
+   {
+    "number": "1e",
+    "title": "Elect Director Christopher R. Growe",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     80,
+     82
+    ]
+   },
+   {
+    "number": "1f",
+    "title": "Elect Director David W. Kemper",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     85,
+     87,
+     88
+    ]
+   },
+   {
+    "number": "1g",
+    "title": "Elect Director Jennifer Kuperman",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     87,
+     90,
+     87
+    ]
+   },
+   {
+    "number": "1h",
+    "title": "Elect Director Nicholas P. Stiritz",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     75,
+     68,
+     82
+    ]
+   },
+   {
+    "number": "1i",
+    "title": "Elect Director Robert V. Vitale",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     70,
+     75,
+     73
+    ]
+   },
+   {
+    "number": "1j",
+    "title": "Elect Director Jeff A. Zadoks",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     58,
+     72,
+     72
+    ]
+   },
+   {
+    "number": "2",
+    "title": "Ratify PricewaterhouseCoopers LLP as Auditors",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     92,
+     90,
+     91
+    ]
+   },
+   {
+    "number": "3",
+    "title": "Advisory Vote to Ratify Named Executive Officers' Compensation",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "split",
+    "first": [
+     "against",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     58,
+     68,
+     58
+    ]
+   },
+   {
+    "number": "4",
+    "title": "Approve Omnibus Stock Plan",
+    "by_shareholder": false,
+    "rec": "For",
+    "result": "with",
+    "first": [
+     "with",
+     "with",
+     "with"
+    ],
+    "final": [
+     "with",
+     "with",
+     "with"
+    ],
+    "sure": [
+     63,
+     68,
+     64
+    ]
+   },
+   {
+    "number": "5",
+    "title": "Eliminate Supermajority Vote Requirements",
+    "by_shareholder": true,
+    "rec": "Against",
+    "result": "against",
+    "first": [
+     "against",
+     "against",
+     "against"
+    ],
+    "final": [
+     "against",
+     "against",
+     "against"
+    ],
+    "sure": [
+     80,
+     72,
+     72
+    ]
+   }
+  ],
+  "left_out": []
+ }
+}
