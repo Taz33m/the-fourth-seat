@@ -90,7 +90,7 @@ What I take from this:
   a sixth of the calls.
 - **The hand-over rule is useful, but not safe on its own.** It sends 8% of votes to a person, and those hold 76% of NBIM's
   objections. The rest slip through, so I would also have a person check a random sample of the votes the AI casts alone.
-- **I would use both.** One ask sorts the pile. The board prepares the votes a person opens, because it hands over both
+- **I would use one ask and the board together.** One ask sorts the pile. The board prepares the votes a person opens, because it hands over both
   sides, a checked quote from each and the question to settle. The test did not measure how much that helps the person.
 
 ## The main choices
