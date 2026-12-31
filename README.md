@@ -30,7 +30,9 @@ the test numbers on it are built from `data/results/`.
 | Company | The company's own case in its proxy statement |
 
 1. Each seat votes alone and must quote the documents word for word. If the quote is not there, the seat gets one more
-   try, and after that a person decides.
+   try, and after that a person decides. This checks each seat's one main quote. Words in quote marks inside its longer
+   argument are not checked in the test or the saved meetings, and a few turned out to be loose or credited to the wrong
+   side. In the live room below they are checked, and nothing unverified is spoken as a quote.
 2. Each seat reads the other two and votes again.
 3. No objection in either round: the AI votes with the company's board. Anything else goes to a person, with the
    arguments side by side and the one question that would settle it.
@@ -49,7 +51,13 @@ uv run board LLY               # hold the meeting live, in about half a minute
 
 Saved meetings: AAPL, CIEN, COST, DIS, JPM, LLY, MCD, NVDA, PEP, SBUX.
 
-Inside Claude Code, `/board LLY` does the same. A live run downloads the proxy statement from the SEC, which asks for a
+Inside Claude Code, open this folder and type `/board NVDA`. The meeting opens in a 3D council room in your browser. While
+it is open, whatever you type in Claude Code is said in the room: all three seats reread the documents and answer you. Type
+`for` or `against` to vote. A full ballot takes about a minute to reach the first argument; `/board NVDA 7` opens one item
+and is faster. The short lines the seats speak are written by the AI from their full arguments. The room is a demonstration:
+nothing said in it counts in the test. For voices: `uv sync --group voice`, then `uv run python -m split_vote.voice` (350 MB).
+
+A live run downloads the proxy statement from the SEC, which asks for a
 contact address: set `SEC_CONTACT` to your email first. It also uses your Claude plan.
 
 A fresh copy knows only the past votes of the company you ask about, because NBIM's full record is not included here. The

@@ -1,0 +1,6 @@
+{
+  "name": "the-fourth-seat-room",
+  "private": true,
+  "scripts": { "build": "./build.sh" },
+  "devDependencies": { "esbuild": "0.28.2", "three": "0.188.0" }
+}

@@ -168,12 +168,18 @@ def main(argv: list[str]) -> int:
     p.add_argument("ticker")
     p.add_argument("item", nargs="?", help="open one item, such as 4 or 1a")
     p.add_argument("--saved", action="store_true", help="replay a saved meeting instead of holding a new one")
+    p.add_argument("--room", action="store_true", help="watch the meeting live in the council room, speak in it and vote")
     args = p.parse_args(argv)
     ticker = args.ticker.upper()
 
     if not re.fullmatch(r"[A-Z0-9][A-Z0-9.\-]{0,9}", ticker):
         print(f"{args.ticker!r} is not a ticker. Try one like LLY.")
         return 1
+
+    if args.room and not args.saved:
+        from .room import open_room
+
+        return open_room(ticker, args.item)
 
     note = ""
     if args.saved:

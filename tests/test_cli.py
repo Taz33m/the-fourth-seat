@@ -203,3 +203,13 @@ def test_text_that_is_not_a_ticker_is_refused(desk, monkeypatch, capsys):
     monkeypatch.setattr(cli, "find_meeting", lambda ticker: pytest.fail("looked it up"))
     assert main(["LLY --saved"]) == 1
     assert "not a ticker" in capsys.readouterr().out
+
+
+def test_room_opens_the_live_meeting_and_nothing_else(monkeypatch):
+    from split_vote import room
+
+    opened = []
+    monkeypatch.setattr(room, "open_room", lambda *a: opened.append(a) or 0)
+    monkeypatch.setattr(cli, "hold_meeting", lambda *a: pytest.fail("the room holds the meeting itself"))
+    assert main(["acme", "7", "--room"]) == 0
+    assert opened == [("ACME", "7")]

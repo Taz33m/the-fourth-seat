@@ -11,3 +11,4 @@ data/*
 !data/companies.csv
 !data/demo/
 docs/private/
+room/node_modules/
