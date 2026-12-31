@@ -66,14 +66,14 @@ a { color: inherit; text-underline-offset: 0.2em; }
 .legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; margin-top: 1.6rem; padding: 0; list-style: none; font-size: 0.95rem; }
 .legend li { display: flex; align-items: center; gap: 0.55rem; }
 .key { width: 1.3rem; height: 3px; border-radius: 2px; flex: none; }
-.tip { position: absolute; top: 0; pointer-events: none; background: var(--page); border: 1px solid var(--rule); padding: 0.6rem 0.8rem; font-size: 0.88rem; line-height: 1.5; width: 15rem; }
+.tip { position: absolute; top: 0; pointer-events: none; background: var(--page); border: 1px solid var(--rule); padding: 0.6rem 0.8rem; font-size: 0.88rem; line-height: 1.5; width: 17rem; }
 .tip div { display: flex; align-items: center; gap: 0.5rem; } .tip b { color: var(--ink); min-width: 2.6rem; }
-.note:empty { display: none; } .chart > .note { margin-top: 1.4rem; } .more { margin-top: 1.2rem; } .more > summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+.note:empty { display: none; } .chart > .note, .live > .note { margin-top: 1.4rem; } .more { margin-top: 1.2rem; } .more > summary { cursor: pointer; font-weight: 600; color: var(--ink); }
 .scroll { overflow-x: auto; margin-top: 1.4rem; }
 table { border-collapse: collapse; font-size: 0.95rem; font-variant-numeric: tabular-nums; min-width: 100%; }
 th, td { text-align: left; padding: 0.55rem 1.4rem 0.55rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
 thead th { color: var(--quiet); font-weight: 600; } tbody th { color: var(--ink); font-weight: 600; }
-code { font-size: 0.9em; } .day { white-space: nowrap; }
+code { font-size: 0.9em; } .live th, .live td { white-space: nowrap; }
 .fair { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 4.5rem; }
 .fair ul { margin: 1.1rem 0 0; padding-left: 1.1rem; } .fair li + li { margin-top: 0.7rem; }
 footer { border-top: 1px solid var(--rule); padding-block: 2rem 4rem; font-size: 0.95rem; }
@@ -111,6 +111,7 @@ footer p + p { margin-top: 0.6rem; }
     <h2>Predictions locked before NBIM voted</h2>
     <p>Past votes can be looked up. These could not: each was fixed before NBIM’s vote was public, and its fingerprint was timestamped in the Bitcoin blockchain, so a later change would show.</p>
     <div class="scroll">{{predictions}}</div>
+    <p class="note">Rockwell Automation covers only two votes because the ballot reader missed the board’s recommendation on four directors. The prediction was already locked, so it stays as it is.</p>
   </section>
 
   <div class="fair">

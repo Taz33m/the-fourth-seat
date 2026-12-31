@@ -97,7 +97,7 @@ def test_locked_predictions_are_listed_by_meeting_day_with_what_a_person_gets(tm
         (tmp_path / f"{name}-{day}.json").write_text(json.dumps({"fingerprint": "f" * 64, "salt": "s", "entry": entry}))
 
     put("B", "2027-01-20", ["with", "split", "against"])
-    put("A", "2027-01-13", ["with", "with"])
+    put("A[3]", "2027-01-13", ["with", "with"])
     (tmp_path / "meetings.json").write_text("[]")
     rows = page.locked(tmp_path)
     assert [(r["company"], r["items"], r["person"]) for r in rows] == [("A", 2, 0), ("B", 3, 2)]

@@ -103,7 +103,7 @@ def _predictions(rows: list[dict]) -> str:
     if not rows:
         return "<p>No predictions are locked yet.</p>"
     body = "".join(
-        f"<tr><th scope=row>{escape(r['company'])}</th><td class=day>{_day(r['meeting'])}</td><td class=day>{_day(r['locked'])}</td><td>{r['items']}</td>"
+        f"<tr><th scope=row>{escape(r['company'])}</th><td>{_day(r['meeting'])}</td><td>{_day(r['locked'])}</td><td>{r['items']}</td>"
         f"<td>{r['person']}</td><td><code>{r['fingerprint'][:12]}</code></td><td>{escape(r['outcome'])}</td></tr>"
         for r in rows
     )
@@ -162,7 +162,7 @@ def locked(folder: Path = LIVE) -> list[dict]:
             against = [i for i in items if i["nbim"] == "against"]
             outcome = f"objected to {len(against)}, {sum(i['ours'] != 'with' for i in against)} of them flagged" if against else "no objections"
         rows.append({
-            "company": entry["company"], "meeting": date.fromisoformat(entry["meeting_date"]),
+            "company": re.sub(r"\[\d+\]", "", entry["company"]), "meeting": date.fromisoformat(entry["meeting_date"]),
             "locked": date.fromisoformat(entry["predicted_at"][:10]),
             "items": len(entry["items"]), "person": sum(i["result"] != "with" for i in entry["items"]),
             "fingerprint": body["fingerprint"], "outcome": outcome,

@@ -69,7 +69,9 @@ uv run python -m split_vote.live reveal     # do the predictions still match the
 uvx --python 3.12 --from opentimestamps-client ots verify data/live/FILE.sha256.ots   # when was it stamped?
 ```
 
-`data/live/log.jsonl` also lists every company that was skipped and why.
+`data/live/log.jsonl` also lists every company that was skipped and why. One known slip: for Rockwell Automation the
+ballot reader missed the board's recommendation on four directors, so they were left out. The prediction was already
+locked, so it stays as it is.
 
 ## Limits
 
