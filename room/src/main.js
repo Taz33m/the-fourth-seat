@@ -21,6 +21,7 @@ const VIEW = { door: [[-1.9, -8.7, 3.05], [-1.75, 1.4, 1.45], 65], talk: [[0, -4
 const eye = { from: VIEW.door, to: VIEW.door, t: 1, secs: 1, az: new Spring(0, 1.1, 1), el: new Spring(0, 1.1, 1), zoom: new Spring(1, 1.1, 1), turn: new Spring(0, .55, 1), near: new Spring(0, .5, 1), seated: false };
 function go(name, secs) { eye.from = [cam.userData.p.toArray(), cam.userData.q.toArray(), cam.userData.w]; eye.to = VIEW[name]; eye.t = 0; eye.secs = calm ? .01 : secs; eye.az.to = eye.el.to = 0; eye.zoom.to = 1; eye.seated = name === 'seat'; }
 function place(dt, t) {
+  if (eye.film) return eye.film(t);   // a film moves the camera itself
   eye.t = Math.min(1, eye.t + dt / eye.secs); const k = ease(eye.t), mix = (a, b) => new V(...a).lerp(new V(...b), k), p = mix(eye.from[0], eye.to[0]), at = mix(eye.from[1], eye.to[1]), w = eye.from[2] + (eye.to[2] - eye.from[2]) * k; cam.userData.p = p.clone(); cam.userData.q = at.clone(); cam.userData.w = w;
   const az = eye.az.step(dt) + (calm ? 0 : .5 * Math.sin(t * .21)), el = eye.el.step(dt) + (calm ? 0 : .3 * Math.sin(t * .17 + 1)), z = eye.zoom.step(dt);
   if (eye.seated) { const d = at.clone().sub(p), a = Math.atan2(d.y, d.x) - az * R * 1.0, e = clamp(Math.atan2(d.z, Math.hypot(d.x, d.y)) + el * R, -.75, .6); at.set(p.x + Math.cos(a) * Math.cos(e), p.y + Math.sin(a) * Math.cos(e), p.z + Math.sin(e)); }
@@ -109,16 +110,17 @@ function mirror() {   // the polished table shows whoever sits at it
   const h = TZ - .004, f = p => new V(p.x, p.y, 2 * h - p.z), d = new V(); cam.getWorldDirection(d); mir.position.copy(f(cam.position)); mir.up.set(0, 0, -1); mir.lookAt(f(cam.position.clone().add(d))); mir.projectionMatrix.copy(cam.projectionMatrix); mir.projectionMatrixInverse.copy(cam.projectionMatrixInverse); mir.updateMatrixWorld();
   shared.mirrorPV.value.multiplyMatrices(mir.projectionMatrix, mir.matrixWorldInverse); shared.mirrorOn.value = 0; shared.clipZ.value = TZ; gl.setRenderTarget(fit.m); gl.setClearColor(0, 0); gl.render(scene, mir); shared.clipZ.value = -10; shared.mirrorOn.value = 1;
 }
-function frame(dt) {
+function step(dt) {
   now += dt; chime(); fit(); place(dt, now); for (const s of Object.values(seats)) s.step(now, dt, cam.position); shared.spot.value = Math.max(0, spot.step(dt)); cards.step(dt, shared.spot.value); const w = swivel.step(dt) * R, p = edge(270, .62), c = Math.cos(w), s = Math.sin(w); room.gold.matrixAutoUpdate = false; room.gold.matrix.set(c, -s, 0, p.x - c * p.x + s * p.y, s, c, 0, p.y - s * p.x - c * p.y, 0, 0, 1, 0, 0, 0, 0, 1); room.gold.visible = cam.position.distanceTo(new V(p.x, p.y, 1)) > 1.25;
-  crack.v += clamp(crack.to - crack.v, -dt * 3.6, dt * 3.6); room.cut.value = crack.v; mirror(); film.render(scene, cam, now); float(seats);
+  crack.v += clamp(crack.to - crack.v, -dt * 3.6, dt * 3.6); room.cut.value = crack.v;
 }
+function frame(dt) { step(dt); mirror(); film.render(scene, cam, now); float(seats); }
 let then = 0; function loop(t) { requestAnimationFrame(loop); const dt = Math.min(.05, (t - then) / 1000 || .016); then = t; frame(dt); if (++frames > 40) { slow += (dt > .026 ? 1 : -.5); slow = Math.max(0, slow); if (slow > 45 && px > .8) { px = Math.max(.8, px * .8); slow = 0; frames = 0; } } }   // a slower computer gets fewer pixels, not a choppy picture
 (async () => {
   try {
     await Promise.all([document.fonts.load('700 40px "Public Sans"'), document.fonts.load('500 40px "Public Sans"')]); kit = await load(q.get('art') || 'art/', f => { $('#bar i').style.transform = `scaleX(${f})`; }); const b = build(gl, kit); scene = b.scene; room = b.room; film = new Film(gl, kit.look);
     ['rule', 'prec', 'comp'].forEach((k, n) => { const s = seats[k] = new Seat(k, kit, n); scene.add(s.root); s.look('you', 1, n ? -3 : 3); s.mood('happy', 'smile'); }); cards = new Cards(scene, seats.prec.light); panel('item'); state = live ? 'live' : 'title'; if (live) { film.last.uniforms.dim.value = 1; room.panel.write([]); } frame(.016); frame(.016); document.body.classList.add('ready'); if (!live) show('title');
     kit.live = live && join({ seats, cards, room, film, eye, spot, crack, swivel, go, speak, hush, wait, later, show, split, sit, vote, rest, others, stacks, CHAIR, set: x => { state = x; }, get state() { return state; }, get now() { return now; }, tell: t => { talk = t; }, get talk() { return talk; }, wall: new V(0, BACK, 3.7), feed: q.get('feed') });
-    window.fourth = { frame, go, seats, cards, eye, cam, gl, scene, room, shared, spot, crack, swivel, film, vote, sit, split, again, rest, talk, show, get state() { return state; }, run(secs, step = 1 / 60) { for (let i = 0; i < secs / step; i++) frame(step); }, get now() { return now; } }; if (!q.has('still')) requestAnimationFrame(loop);
+    window.fourth = { frame, step, mirror, Vector3: V, T, go, seats, cards, eye, cam, gl, scene, room, shared, spot, crack, swivel, film, vote, sit, split, again, rest, talk, show, get state() { return state; }, run(secs, step = 1 / 60) { for (let i = 0; i < secs / step; i++) frame(step); }, get now() { return now; } }; if (!q.has('still')) requestAnimationFrame(loop);
   } catch (e) { console.error(e); $('#bar').hidden = true; $('#title p').textContent = 'The room could not load here. It needs a browser with WebGL 2, which most have. Try the latest Chrome, Safari or Firefox.'; document.body.classList.add('ready', 'broken'); }
 })();

@@ -24,7 +24,10 @@ export class Film {
   free() { for (const r of [this.main, ...(this.a || []), ...(this.b || [])]) r && r.dispose(); }
   pass(m, to) { this.quad.material = m; this.gl.setRenderTarget(to); this.gl.render(this.scene, this.cam); }
   render(scene, camera, time) {
-    const { gl, a, b, down, up, last } = this; gl.setRenderTarget(this.main); gl.render(scene, camera); let src = this.main;
+    const { gl } = this; gl.setRenderTarget(this.main); gl.render(scene, camera); this.finish(time);
+  }
+  finish(time) {
+    const { a, b, down, up, last } = this; let src = this.main;
     a.forEach((r, i) => { down.uniforms.t.value = src.texture; down.uniforms.px.value.set(1 / src.width, 1 / src.height); down.uniforms.first.value = i ? 0 : 1; this.pass(down, r); src = r; });
     for (let i = a.length - 2; i >= 0; i--) { up.uniforms.t.value = src.texture; up.uniforms.b.value = a[i].texture; up.uniforms.px.value.set(1 / src.width, 1 / src.height); up.uniforms.k.value = .85; this.pass(up, b[i]); src = b[i]; }
     last.uniforms.t.value = this.main.texture; last.uniforms.b.value = src.texture; last.uniforms.time.value = time % 7; this.pass(last, null);
